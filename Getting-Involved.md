@@ -1,0 +1,30 @@
+So you want to get involved with the creation of new exercises? Awesome! We're very early in the process and the framework is being updated nearly every day so it's important to keep in active communication with everyone else.
+
+# Communication
+
+The team that's working on exercises lives in the ["Exercises" Hipchat chat room](http://www.hipchat.com/g2m3UVDtY). We're in there most of the time and always read the backlogs - it's, by far, the best way to keep in communication with everyone else.
+
+# Who's Working on What?
+
+The best way to keep track of what's being worked on is to, first, see [what exercises are flagged for porting](https://spreadsheets.google.com/a/khanacademy.org/pub?hl=en&hl=en&key=0AsgWawUKHSJldGlvX3RUX2FyMEpMdzdRRWlOLXg3TVE&single=true&gid=3&output=html) in our Google Docs Spreadsheet.
+
+If you're interested in working on the code behind the framework, please make sure you [look at the issues in the Issue Tracker](https://github.com/Khan/khan-exercises/issues) and see who is working on what.
+
+Again, please be sure to actively communicate with everyone else so that we're aware of what's going on and so that there's no duplicate efforts.
+
+# Porting Exercises
+
+After you've located an old exercise that you'd like to port from the old system to the new framework, and communicated as such to the rest of the team, you can begin to dig in to the code!
+
+To start, [create an account on Github](https://github.com/signup/free) (if you haven't done so already).
+
+Create a fork of the [Khan Exercise Framework](https://github.com/khan/khan-exercises) ([More details of forking](http://help.github.com/forking/)).
+
+Before you write any code be sure to create a new branch in your repository in which all the changes will be committed. More details about Git branches can be found in the [Pro Git chapter on branches](http://progit.org/book/ch3-1.html) and in the chapter on [remote branches](http://progit.org/book/ch3-5.html).
+
+After your new branch has been pushed to your repository you can now send a [pull request](http://help.github.com/pull-requests/). Be sure to reference the bug(s) that you're fixing in the commit messages and in the pull request description (this helps us to track the changes easier).
+
+# Coding Best Practices
+
+* Make sure you include as little JavaScript code inside your exercises as possible. Try to strip out un-needed methods and move extraneous (but reusable) code into the utility modules (located in `utils/`).
+* Be sure to use good code formatting when writing your script. We tend to follow the [jQuery Core Styling Guidelines](http://docs.jquery.com/JQuery_Core_Style_Guidelines).
