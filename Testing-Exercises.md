@@ -1,0 +1,5 @@
+At the moment the testing facilities for exercises is rather limited - but rapidly improving. They're mostly in place so that you can reproduce specific styles of problems or even specific problems themselves.
+
+Right now you can do some configuration via the query string. Properties that can be configured include:
+
+* `?problem=2` only display problems of the 3rd type, defined within an exercise. You can change the number to correspond to the specific type of problem that you wish to view. Useful for when you're adding new problem types and you wish to test them explicitly. (Additionally, you can specify the ID of the problem type that you wish to view, if it has an ID, for example: `problem=median`.)
