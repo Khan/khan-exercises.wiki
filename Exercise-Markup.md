@@ -49,8 +49,10 @@ To start you'll want to populate some variables inside the `<div class="vars">..
 
 For example to make a variable named `SPEED1` that is a number from 11 to 20 you would do:
 
+```html
 	<!-- Random number 11 to 20. -->
 	<var id="SPEED1">11 + rand(9)</var>
+```
 
 Note that you have access to all the properties and methods provided by that JavaScript Math object. The full list of which can be found here:
 
@@ -58,30 +60,38 @@ https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Math
 
 Also note that you have full access to all the regular syntax afforded to you by JavaScript, giving you the ability to do something slightly more complicated:
 
+```html
 	<!-- Random number -10 to -1, 1 to 10. -->
 	<var id="A">(random() > 0.5 ? -1 : 1) * (rand(9) + 1)</var>
+```
 
 Inside of a `<var>...</var>` you can refer to other variables that you've already defined by simply referencing their name. For example in the following we define two variables (`AVG` and `TIME`) and then multiply them together and store them in a third variable (`DIST`).
 
+```html
 	<!-- Compute one value based upon two others. -->
 	<var id="AVG">31 + rand(9)</var>
 	<var id="TIME">1 + rand(9)</var>
 	<var id="DIST">AVG * TIME</var>
+```
 
 Another common use case is for when you want to pick a random word. To do this you would use an unordered list instead of a var element.
 
+```html
 	<ul id="VEHICLE1">
 		<li>bike</li>
 		<li>bus</li>
 		<li>camel</li>
 		<li>elephant</li>
 	</ul>
+```
 
 This will give you a variable `VEHICLE1` that will contain one of the previously-specified words.
 
 At any point in your problems, solutions, or hints you can reference any variable that you've previously defined using the same syntax as before. For example if you wanted to mention a vehicle and speed in your problem you can do:
 
+```html
 	<p>Alice traveled by <var>VEHICLE1</var> at an average speed of <var>SPEED1</var> miles per hour.</p>
+```
 
 And the variables will be substituted as you would expect them to be.
 
@@ -97,15 +107,21 @@ A full book explaining all the commands and how to write Math using LaTeX can be
 
 Inside the Khan Exercise markup we use a `<code>...</code>` block to delineate where a formula will go. For example the following code block will be hidden and replaced with a MathJax-rendered formula. 
 
+```html
 	<code>x^2</code>
+```
 
 Naturally you can place `<var>...</var>` blocks inside of code blocks, giving you a nicely-rendered final result, for example:
 
+```html
 	<code><var>A</var>x + <var>B</var></code>
+```
 
 Additionally you can feel free to provide class names on the code block itself. Those classes will be moved to a span and will be wrapped around the final MathJax-generated formula. For example:
 
+```html
 	<code class="hint_orange"><var>A</var>x</code> <code class="hint_blue">+ <var>B</var></code>
+```
 
 You can feel free to put formulas in your problems, questions, hints, solution, and even multiple choices.
 
@@ -115,11 +131,13 @@ Problems are a collection of a problem overview, a question, and a solution. All
 
 The basic structure of a problem looks something like this:
 
+```html
 	<div>
 		<div class="problem"><!-- An overview of the problem. --></div>
 		<p class="question"><!-- The question to ask the student. --></p>
 		<p class="solution"><!-- The correct answer expected of the student. --></p>
 	</div>
+```
 
 The exact elements that you use aren't important (they could be divs or paragraphs or something else entirely). In the case of the above markup the problem is defined by a div with a class of "problem" (the class name is the important part). You could populate the problem div with a number of paragraphs, or an image, or some other markup.
 
@@ -131,13 +149,17 @@ The contents of both the problem and question are completely left at the discret
 
 On the other hand, solutions do have a very specific form of markup. Solutions are generally defined with an element that has a class of "solution", like so:
 
+```html
 	<p class="solution"><!-- The correct answer expect of the student. --></p>
+```
 
 The text contents of the element is what is used to check the user's answer to the problem. By default, if all you specify is a solution, then a fill-in-the-blank style problem will be provided to the user. If you wish to do a fill-in-the-blank style problem then you should only put text inside of the solution that a user can easily enter using a keyboard (this means no formulas or other math).
 
 For example, a valid solution that is dynamically-generated from a previously-created variable would be:
 
+```html
 	<p class="solution"><var>round(DIST1)</var></p>
+```
 
 The user would then need to enter a number into the fill-in-the-blank form that matches the rounded-off `DIST1` number.
 
@@ -145,12 +167,15 @@ The user would then need to enter a number into the fill-in-the-blank form that 
 
 If you want the user to provide another style of solution, such as picking an answer from a list, you can provide the possible choices that you want the user to select from, using an un-ordered list. You'll need to add an UL with a class of "choices" inside of your main problem container.
 
+```html
 	<ul class="choices">
 		<!-- Choices go here, remove UL if you want "fill in the blank". -->
 	</ul>
+```
 
 And this would be a valid multiple-choice problem:
 
+```html
 	<p class="solution"><code><var>A</var>x <var>BP + B</var></code></p>
 	<ul class="choices">
 		<li><code><var>-1 * A</var>x <var>BP + B</var></code></li>
@@ -158,16 +183,21 @@ And this would be a valid multiple-choice problem:
 		<li><code><var>B</var>x <var>AP + A</var></code></li>
 		<li><code><var>-1 * B</var>x <var>AN + (-1 * A)</var></code></li>
 	</ul>
+```
 
 The above markup will generate a problem that has 5 possible choices to choose from, one of which is the valid solution. Note that when you use multiple choice formatting you can let the user pick from more-complicated answers (such as formulas).
 
 The framework also gives you the ability to provide more possible choices than what may actually be displayed. For example you could provide a total of 5 choices (1 solution + 4 choices) but only show 3 of them (1 of which would be the valid answer, guaranteed).
 
+```html
 	<ul class="choices" data-show="3"> ... </ul>
+```
 
 Additionally the framework provides a mechanism for supplying a "None of the Above" choice as a viable option. All you would need to do is supply a `data-none="true"` attribute on your choices UL to enable it, like so:
 
+```html
 	<ul class="choices" data-show="5" data-none="true"> ... </ul>
+```
 
 This addition will make it such that only 5 possible choices will be displayed - one of which will be replaced with a "None of the Above" choice. It's possible that the valid solution will be replaced with a "None of the Above" choice and in that case, selecting that solution, will result in a valid answer.
 
@@ -179,6 +209,7 @@ Thankfully you won't have to re-write the entire problem from scratch, you'll on
 
 For example in the following markup we create two types of problems. One is the base, core, problem (with the ID of "original") and the other is the problem that inherits from the original.
 
+```html
 	<div id="original">
 		<div class="problem">
 			<p>Alice traveled by <var>VEHICLE1</var> at an average speed of <var>SPEED1</var> miles per hour.</p>
@@ -192,6 +223,7 @@ For example in the following markup we create two types of problems. One is the 
 		<p class="question">How many miles did Alice travel by <var>VEHICLE2</var>? (Round to the nearest mile.)</p>
 		<p class="solution"><var>round(DIST2)</var></p>
 	</div>
+```
 
 Note how the second problem doesn't provide a problem definition. This problem definition is inherited directly from the original problem. Any markup provided by a subsequent problem will override the original. For example providing a "question" in a follow-up problem will override the "question" coming from the original.
 
@@ -203,9 +235,11 @@ WARNING: This API is very much in flux and is still being defined, use with caut
 
 It's possible to include graphs in your problems, hints, and solution/answers. A basic graph is defined with a class of "graph" and a width and height specified as CSS in a style attribute, like so:
 
+```html
 	<div class="graph" style="width: 200px; height: 200px;">
 		<!-- Graph-related commands here. -->
 	</div>
+```
 
 You can then use graph-related commands to do rendering. At the moment the exact API for rendering is very much in flux. We're currently using a variation of the ASCIIsvg API but are looking to switch to something better.
 
@@ -214,26 +248,32 @@ http://www1.chapman.edu/~jipsen/svg/asciisvgcommands.html
 
 If you wish to set the styling for how drawing should look you can currently do this in the style attribute on the graph element, for example:
 
+```html
 	<div class="graph" style="width: 400px; height: 400px; font-size: 15px;
 		font-family: sans-serif; font-style: bold; stroke: blue;">
 	</div>
+```
 
 Additionally there are built-in styles of graphs. At the moment the only built-in style is "plane" (which gives you a -10 - 10 x/y coordinate grid). This can be set using the `data-graph-type` attribute.
 
 An example full graph definition is as follows:
 
+```html
 	<div class="graph" style="width: 400px; height: 400px; font-size: 15px;
 			font-family: sans-serif; font-style: bold; stroke: blue;" data-graph-type="plane">
 		plot('(' + quadratic + line + ')/' + line);
 		ASdot([a, limtoa], 4, "black", "white");
 	</div>
+```
 
 #### Templating
 
 The exercise framework also includes some basic templating support as well. At the moment it only supports conditionals (if/else). You can use them like so:
 
+```html
 	<p data-if="NUM === 2">The number is 2!</p>
 	<p data-else>The number is not 2!</p>
+```
 
 Inside the `data-if` attribute value you specify the condition that you wish to meet for the associated element to display. The `data-else` attribute does the opposite of the last `data-if` condition.
 
@@ -243,6 +283,7 @@ A common need of students that are still learning is to have frequent hints that
 
 Hints are contained within a `<div class="hints"> ... </div>` block. The markup that you use inside the block is completely at your discretion.
 
+```html
 	<div class="hints">
 		<p>Remember that <code>d = r * t</code>, or written another way, <code>t = d / r</code></p>
 		<div>
@@ -253,6 +294,7 @@ Hints are contained within a `<div class="hints"> ... </div>` block. The markup 
 		<p>Total time: <code class="hint_blue">t_<var>V1</var> + t_<var>V2</var> = <var>TIME</var></code></p>
 		...
 	</div>
+```
 
 How the hints are displayed will depend upon the overall framework - but the default that's provided here will make it such that each child of the hints div will be displayed one-at-a-time when the user clicks the "Hint" button. (For example: The "Remember that..." paragraph will be display, then the div with the 3 inner paragraphs, then the "Total time: ..." paragraph, and so on.)
 
@@ -262,6 +304,7 @@ If you wish to provide hints that are specific to the problem that the user is w
 
 For example, in this particular exercise there is a hint block that contains two placeholders: "hint1" and "hint2". These placeholders to not contain any hints and will be populated later by specific problems.
 
+```html
 	<div class="hints">
 		<p>Let's break this problem into smaller and easier pieces.</p>
 		<p class="hint1"></p>
@@ -280,5 +323,6 @@ Inside a problem the author may write something like the following:
 			<p class="hint2">What is <span class="hint_blue">the sum of <var>B</var></span> and <code class="hint_orange"><var>A</var>x</code>?</p>
 		</div>
 	</div>
+```
 
 The framework will take the above markup contained within the `<div class="hints"> ... </div>`, go through each of the child elements (in this case, the paragraphs), and replace the associated paragraphs in the main "hints" block (thus "hint1" will replace "hint1", "hint2" will replace "hint2" and so on). What class names you wish to use can be completely at your discretion.
