@@ -4,6 +4,7 @@ Exercises are specified entirely using HTML and are contained within a simple HT
 
 Exercises are designed to contained within a single HTML file. The basic layout for a single, simple, exercise can be found below.
 
+```html
 	<!DOCTYPE html>
 	<html data-require="math">
 	<head>
@@ -30,6 +31,7 @@ Exercises are designed to contained within a single HTML file. The basic layout 
 		</div>
 	</body>
 	</html>
+```
 
 You can copy this markup into an HTML file and start building an exercise right away.
 
