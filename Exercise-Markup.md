@@ -244,9 +244,9 @@ In this example, the first problem will appear 3 times as often as the second.
 
 #### Graphs
 
-WARNING: This API is very much in flux and is still being defined, use with caution.
+*WARNING:* This API is very much in flux and is still being defined, use with caution.
 
-It's possible to include graphs in your problems, hints, and solution/answers. A basic graph is defined with a class of "graph" and a width and height specified as CSS in a style attribute, like so:
+It's possible to include graphs in your problems, hints, and solution/answers. A basic graph is defined with a `class` of `graph`. Width and height are specified as CSS in a `style` attribute like so:
 
 ```html
 	<div class="graph" style="width: 200px; height: 200px;">
@@ -259,11 +259,11 @@ You can then use graph-related commands to do rendering. At the moment the exact
 For a current list of commands see the following:  
 http://www1.chapman.edu/~jipsen/svg/asciisvgcommands.html
 
-If you wish to set the styling for how drawing should look you can currently do this in the style attribute on the graph element, for example:
+If you wish to set the styling for how drawing should look you can currently do this in the `data-style` attribute on the graph element. For example:
 
 ```html
-	<div class="graph" style="width: 400px; height: 400px; font-size: 15px;
-		font-family: sans-serif; font-style: bold; stroke: blue;">
+	<div class="graph" style="width: 400px; height: 400px;"
+		data-style="font-size: 15px; font-family: sans-serif; font-style: bold; stroke: blue;">
 	</div>
 ```
 
@@ -272,8 +272,9 @@ Additionally there are built-in styles of graphs. At the moment the only built-i
 An example full graph definition is as follows:
 
 ```html
-	<div class="graph" style="width: 400px; height: 400px; font-size: 15px;
-			font-family: sans-serif; font-style: bold; stroke: blue;" data-graph-type="plane">
+	<div class="graph" style="width: 400px; height: 400px;"
+			data-style="font-size: 15px; font-family: sans-serif; font-style: bold; stroke: blue;"
+			data-graph-type="plane">
 		plot('(' + quadratic + line + ')/' + line);
 		ASdot([a, limtoa], 4, "black", "white");
 	</div>
