@@ -229,6 +229,19 @@ Note how the second problem doesn't provide a problem definition. This problem d
 
 Using this technique you can easily generate many different styles of problems with only minimal amounts of typing.
 
+If you want to have one problem come up more frequently than another, add a `data-weight` attribute to its containing `<div>`:
+
+```html
+	<div id="original" data-weight="3">
+		...
+	</div>
+	<div data-type="original">
+		...
+	</div>
+```
+
+In this example, the first problem will appear 3 times as often as the second.
+
 #### Graphs
 
 WARNING: This API is very much in flux and is still being defined, use with caution.
