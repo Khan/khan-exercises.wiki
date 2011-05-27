@@ -330,7 +330,7 @@ For example, in this particular exercise there is a hint block that contains two
 
 Inside a problem the author may write something like the following:
 
-	<div class="problem">
+	<div data-type="original">
 		...
 		<div class="hints">
 			<p class="hint1">What is <span class="hint_orange">the product of <var>A</var> and x</span>?</p>
