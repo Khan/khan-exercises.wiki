@@ -302,7 +302,14 @@ The exercise framework also includes some basic templating support as well. At t
 	<p data-else>The number is not 2!</p>
 ```
 
-Inside the `data-if` attribute value you specify the condition that you wish to meet for the associated element to display. The `data-else` attribute does the opposite of the last `data-if` condition.
+Inside the `data-if` attribute value you specify the condition that you wish to meet for the associated element to display. The `data-else` attribute applies the inverse of the preceding `data-if` on the same block level (i.e., the two elements with `data-if` and `data-else` attributes must be siblings). You can also nest `data-if` blocks:
+
+```html
+	<div data-if="NUM1 === 2">
+		<div data-if="NUM2 === 2">Both numbers are 2!</div>
+		<div data-else>The first number is 2, but the second is not.</div>
+	</div>
+```
 
 ### Hints
 
