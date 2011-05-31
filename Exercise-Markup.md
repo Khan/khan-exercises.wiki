@@ -2,7 +2,7 @@ Exercises are specified entirely using HTML and are contained within a simple HT
 
 ### Basic Page Layout
 
-Exercises are designed to contained within a single HTML file. The basic layout for a single, simple, exercise can be found below.
+Exercises are designed to be contained within a single HTML file. The basic layout for a single, simple exercise can be found below.
 
 ```html
 	<!DOCTYPE html>
@@ -160,35 +160,27 @@ The contents of both the problem and question are completely left at the discret
 
 #### Solutions
 
-On the other hand, solutions do have a very specific form of markup. Solutions are generally defined with an element that has a class of "solution", like so:
-
-```html
-	<p class="solution"><!-- The correct answer expect of the student. --></p>
-```
-
-The text contents of the element is what is used to check the user's answer to the problem. By default, if all you specify is a solution, then a fill-in-the-blank style problem will be provided to the user. If you wish to do a fill-in-the-blank style problem then you should only put text inside of the solution that a user can easily enter using a keyboard (this means no formulas or other math).
-
-For example, a valid solution that is dynamically-generated from a previously-created variable would be:
+On the other hand, solutions do have a very specific form of markup. Solutions are generally defined with an element that has a class of "solution". For example, a valid solution that is dynamically-generated from a previously-created variable would be:
 
 ```html
 	<p class="solution"><var>round(DIST1)</var></p>
 ```
 
-The user would then need to enter a number into the fill-in-the-blank form that matches the rounded-off `DIST1` number.
+The user would then need to enter a number into the fill-in-the-blank form that matches the `DIST1` variable, rounded to the nearest integer.
 
-#### Multiple Choice Problems
+#### Forms of Answers
 
-If you want the user to provide another style of solution, such as picking an answer from a list, you can provide the possible choices that you want the user to select from, using an un-ordered list. You'll need to add an UL with a class of "choices" inside of your main problem container.
+There are a few answer types available. You can specify what type of answer is expected by using the `data-type` attribute on the `.solution` element.
 
-```html
-	<ul class="choices">
-		<!-- Choices go here, remove UL if you want "fill in the blank". -->
-	</ul>
-```
+*	**text** (default)
 
-And this would be a valid multiple-choice problem:
+	This is the default form. It compares the answer strings literally; no numerical interpretation is done at all (e.g., `1.0` would not be marked correct if the answer was `1`, even though they're numerically equal). The only text transformation is to strip leading and trailing whitespace before comparison.
 
-```html
+*	**radio** (default if `ul.choices` present)
+
+	If you want the user to pick an answer from a list, you can provide the possible choices that you want the user to select from, using an un-ordered list. You'll need to add an UL with a class of `choices` inside of your main problem container.
+
+	```html
 	<p class="solution"><code><var>A</var>x <var>BP + B</var></code></p>
 	<ul class="choices">
 		<li><code><var>-1 * A</var>x <var>BP + B</var></code></li>
@@ -196,23 +188,41 @@ And this would be a valid multiple-choice problem:
 		<li><code><var>B</var>x <var>AP + A</var></code></li>
 		<li><code><var>-1 * B</var>x <var>AN + (-1 * A)</var></code></li>
 	</ul>
-```
+	```
 
-The above markup will generate a problem that has 5 possible choices to choose from, one of which is the valid solution. Note that when you use multiple choice formatting you can let the user pick from more-complicated answers (such as formulas).
+	The above markup will generate a problem that has 5 possible choices to choose from, one of which is the valid solution. Note that when you use multiple choice formatting you can let the user pick from more-complicated answers (such as formulas).
 
-The framework also gives you the ability to provide more possible choices than what may actually be displayed. For example you could provide a total of 5 choices (1 solution + 4 choices) but only show 3 of them (1 of which would be the valid answer, guaranteed).
+	The framework also gives you the ability to provide more possible choices than what may actually be displayed. For example you could provide a total of 5 choices (1 solution + 4 other choices) but only show 3 of them (1 of which will always be the valid answer).
 
-```html
+	```html
 	<ul class="choices" data-show="3"> ... </ul>
-```
+	```
 
-Additionally the framework provides a mechanism for supplying a "None of the Above" choice as a viable option. All you would need to do is supply a `data-none="true"` attribute on your choices UL to enable it, like so:
+	Additionally the framework provides a mechanism for supplying a "None of the above" choice as a viable option. All you would need to do is supply a `data-none="true"` attribute on your choices UL to enable it, like so:
 
-```html
+	```html
 	<ul class="choices" data-show="5" data-none="true"> ... </ul>
-```
+	```
 
-This addition will make it such that only 5 possible choices will be displayed - one of which will be replaced with a "None of the Above" choice. It's possible that the valid solution will be replaced with a "None of the Above" choice and in that case, selecting that solution, will result in a valid answer.
+	In this example, 5 possible choices will be displayed - one of which will be the "None of the above" choice. It's possible that the valid solution will be hidden and that "None of the above" will be the correct answer.
+
+*	**decimal**
+
+	Just like **text** except it compares numerical equality. With `decimal`, `1.0` is the same as `1` is the same as `1`, but no other evaluation is done so fractions and the like don't work.
+
+	```html
+	<p class="solution" data-type="decimal">1.0</p>
+	```
+
+*	**rational**
+
+	Compares two fractions for equality. Under the hood, it converts both to decimals so the contents of `p.solution` should actually be a decimal version of the correct answer. You can accomplish this using `var`:
+
+	```html
+	<p class="solution" data-type="rational"><var>2/3</var></p>
+	```
+
+	By default, answers must be reduced to be considered correct. (`4/6` would not be a correct answer.) If you want to specifically allow unsimplified answers, add `data-simplify="optional"` to the element containing the solution.
 
 #### Multiple Types of Problems
 
