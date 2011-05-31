@@ -14,7 +14,7 @@ Again, please be sure to actively communicate with everyone else so that we're a
 
 # Porting Exercises
 
-After you've located an old exercise that you'd like to port from the old system to the new framework, and communicated as such to the rest of the team, you can begin to dig in to the code!
+After you've located an old exercise that you'd like to port from the [old system](https://khanacademy.kilnhg.com/Repo/Website/Group/stable/Files) to the new framework, and communicated as such to the rest of the team, you can begin to dig in to the code!
 
 To start, [create an account on Github](https://github.com/signup/free) (if you haven't done so already).
 
@@ -24,7 +24,9 @@ Before you write any code be sure to create a new branch in your repository in w
 
 After your new branch has been pushed to your repository you can now send a [pull request](http://help.github.com/pull-requests/). Be sure to reference the bug(s) that you're fixing in the commit messages and in the pull request description (this helps us to track the changes easier).
 
-# Coding Best Practices
+# Best Practices
 
 * Make sure you include as little JavaScript code inside your exercises as possible. Try to strip out un-needed methods and move extraneous (but reusable) code into the utility modules (located in `utils/`).
 * Be sure to use good code formatting when writing your script. We tend to follow the [jQuery Core Styling Guidelines](http://docs.jquery.com/JQuery_Core_Style_Guidelines).
+* Convert exercises from multiple choice to free answer where possible. 
+* Focus on both question and hint clarity. Exercises do not have to match relevant videos' content word for word, but they should be on par in terms of quality.
