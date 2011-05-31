@@ -125,6 +125,19 @@ Additionally you can feel free to provide class names on the code block itself. 
 
 You can feel free to put formulas in your problems, questions, hints, solution, and even multiple choices.
 
+#### Variable Constraints
+
+If you want to make sure certain conditions are met when choosing variables, add a `data-ensure` attribute to the vars block. For example, if you want to make sure two variables have different values, you can write:
+
+```html
+	<div class="vars" data-ensure="A !=== B">
+		<var id="A">randRange(1, 10)</var>
+		<var id="B">randRange(1, 10)</var>
+	</div>
+```
+
+If the condition in the `data-ensure` block evaluates to false, all of the variables will be re-chosen and the `data-ensure` will be re-evaluated. Make sure that the condition doesn't fail too often; if it's does, the variables will have to be re-chosen many times, which slows down the browser.
+
 ### Problems
 
 Problems are a collection of a problem overview, a question, and a solution. All problems are contained within an element with a class of "problems".
