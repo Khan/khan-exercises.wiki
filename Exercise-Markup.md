@@ -130,7 +130,7 @@ You can feel free to put formulas in your problems, questions, hints, solution, 
 If you want to make sure certain conditions are met when choosing variables, add a `data-ensure` attribute to the vars block. For example, if you want to make sure two variables have different values, you can write:
 
 ```html
-	<div class="vars" data-ensure="A !=== B">
+	<div class="vars" data-ensure="A !== B">
 		<var id="A">randRange(1, 10)</var>
 		<var id="B">randRange(1, 10)</var>
 	</div>
@@ -359,9 +359,11 @@ If there are both generic and problem-specific hints, the class-based inheritanc
 		<p><code class="hint_orange"><var>A</var>x</code><code class="hint_blue"> + <var>B</var></code></p>
 		<p>So, the original phrase can be written as <code><var>A</var>x + <var>B</var></code></p>
 	</div>
+```
 
 Inside a problem the author may write something like the following:
 
+```html
 	<div data-type="original">
 		...
 		<div class="hints">
