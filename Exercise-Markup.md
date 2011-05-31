@@ -325,13 +325,13 @@ Hints are contained within a `<div class="hints"> ... </div>` block. The markup 
 
 How the hints are displayed will depend upon the overall framework - but the default that's provided here will make it such that each child of the hints div will be displayed one-at-a-time when the user clicks the "Hint" button. (For example: The "Remember that..." paragraph will be display, then the div with the 3 inner paragraphs, then the "Total time: ..." paragraph, and so on.)
 
-#### Problem-specific Hints
+#### Problem-Specific Hints
 
 If you wish to provide hints that are specific to the problem that the user is working on (rather than generic to the overall problem). You can do this by providing hints within a problem itself. These hints will override hints in the base "hints" block.
 
 If there are no generic hints, but there are problem-specific hints, the problem-specific hints will be used wholesale.
 
-If there are both generic and problem-specific hints, the class-based inheritance system kicks in.  For example, in this particular exercise there is a hint block that contains two placeholders: "hint1" and "hint2". These placeholders to not contain any hints and will be populated later by specific problems.
+If there are both generic and problem-specific hints, the class-based inheritance system kicks in.  For example, in this particular exercise there is a hint block that contains two placeholders: "hint1" and "hint2". These placeholders do not contain any hints and will be populated later by specific problems.
 
 ```html
 	<div class="hints">
