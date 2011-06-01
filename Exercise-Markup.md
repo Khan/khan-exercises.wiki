@@ -224,6 +224,21 @@ There are a few answer types available. You can specify what type of answer is e
 
 	By default, answers must be reduced to be considered correct. (`4/6` would not be a correct answer.) If you want to specifically allow unsimplified answers, add `data-simplify="optional"` to the element containing the solution.
 
+*	**multiple**
+
+	This special type allows you to have a composite of other answer forms as an answer. The "Equation of a line" exercise uses this to ask the user for the slope `m` and y-intercept `b` of a line:
+
+	```html
+	<div class="solution" data-type="multiple">
+		<p><code>m</code> = <span class="sol" data-type="rational"><var>M</var></span></p>
+		<p><code>b</code> = <span class="sol" data-type="rational"><var>B</var></span></p>
+	</div>
+	```
+
+	The code inside the solution will be copied into the solution area and each `.sol` element will be interpreted as if it was its own answer. In this case, you'll get a form that asks for `m` and `b` and gives two separate text entry boxes. Since `data-type="rational"` was specified on each `.sol` element, each text box acts like a single rational answer.
+
+	Answers are marked correct only if all of the parts are correct. Having a radio input as a part of an answer has not been tested. (You probably don't need more than one radio input, anyway.)
+
 #### Multiple Types of Problems
 
 While it's totally possible that you might create an exercise with a single type of problem it's very likely that you'll want to provide students with multiple styles of problems to challenge them. For example one problem could ask for total distance travelled, another could ask for how long it took the travel the distance, etc.
