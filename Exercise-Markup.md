@@ -224,6 +224,14 @@ There are a few answer types available. You can specify what type of answer is e
 
 	By default, answers must be reduced to be considered correct. (`4/6` would not be a correct answer.) If you want to specifically allow unsimplified answers, add `data-simplify="optional"` to the element containing the solution.
 
+*	**regex**
+
+	Just what it sounds like. Omit the delimiting slashes but include `^` and `$` if appropriate. To match the four smilies `:)`, `;)`, `:P`, `;P`:
+
+	```html
+	<p class="solution" data-type="regex">^[:;][\)P]$</p>
+	```
+
 *	**multiple**
 
 	This special type allows you to have a composite of other answer forms as an answer. The "Equation of a line" exercise uses this to ask the user for the slope `m` and y-intercept `b` of a line:
