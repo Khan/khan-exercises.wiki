@@ -2,5 +2,6 @@ At the moment the testing facilities for exercises is rather limited - but rapid
 
 Right now you can do some configuration via the query string. Properties that can be configured include:
 
+* `?debug` shows a useful debug view that lists all the vars and gives a link back to the specific problem that you're viewing as well as the problem type
 * `?problem=2` only display problems of the 3rd type, defined within an exercise. You can change the number to correspond to the specific type of problem that you wish to view. Useful for when you're adding new problem types and you wish to test them explicitly. (Additionally, you can specify the ID of the problem type that you wish to view, if it has an ID, for example: `problem=median`.)
-* `?seed=5` sets the seed of the random number generator to 5. If you reopen an exercise with the same seed, you can reproduce a problem. Useful if a specific problem is giving you trouble.
+* `?seed=5` sets the seed of the random number generator to 5. If you reopen an exercise with the same seed, you can reproduce a problem.
