@@ -206,6 +206,19 @@ There are a few answer types available. You can specify what type of answer is e
 
 	In this example, 5 possible choices will be displayed - one of which will be the "None of the above" choice. It's possible that the valid solution will be hidden and that "None of the above" will be the correct answer.
 
+*	**category** (a type of radio)
+
+	If your exercise involves asking the user to choose from the same set of choices displayed in the same order every time, supply a `data-category="true"` attribute. Note that you should supply the solution in the unordered list as well (Normal radio answers only have wrong answers in the unordered list.).
+
+	```html
+	<div class="solution">Acute</div>
+	<ul class="choices" data-category="true">
+		<li>Acute</li>
+		<li>Right</li>
+		<li>Obtuse</li>
+	</ul>
+	```
+
 *	**decimal**
 
 	Just like **text** except it compares numerical equality. With `decimal`, `1.0` is the same as `1` is the same as `1`, but no other evaluation is done so fractions and the like don't work.
