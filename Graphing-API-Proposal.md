@@ -26,6 +26,7 @@ path([ pol(0, 0), pol(1, 0), pol(1, 60), true ]);
 label(pol(0, 0), "A", "below left");
 label(pol(1, 0), "B", "below right");
 label(pol(1, 60), "C", "above");
+label(pol(1, 60), "C", 90); // same as "above"
 
 label([-3, 4], "marcia", "left", {
     // hmm, need a better name for this distance away from (-3, 4)?
