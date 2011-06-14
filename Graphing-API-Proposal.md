@@ -27,6 +27,15 @@ label(pol(0, 0), "A", "below left");
 label(pol(1, 0), "B", "below right");
 label(pol(1, 60), "C", "above");
 
+label([-3, 4], "marcia", "left", {
+    // hmm, need a better name for this distance away from (-3, 4)?
+    labelDistance: "4px",
+
+    // this is CSS style, not SVG
+    color: "#fff",
+    background: "cornflowerblue"
+});
+
 // A big semitransparent purple circle at the origin (radius 17) with a thick
 // red stroke
 circle([0, 0], 17, {
