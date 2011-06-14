@@ -1,4 +1,3 @@
-
 ## Some Usage Examples
 
 All of this is within a `div.graph` that takes no attributes.
@@ -21,14 +20,14 @@ path([ [0, 0], [1, 0], [0, 1] ]);
 
 // A (closed) equilateral triangle
 // These are polar coordinates; maybe this is superfluous feature-adding
-path([ pol(0, 0), pol(1, 0), pol(1, 60), true ]);
+path([ polar(0, 0), polar(1, 0), pol(1, 60), true ]);
 
 // Labels for that triangle!
 // These are TeXed and pretty
-label(pol(0, 0), "A", "below left");
-label(pol(1, 0), "B", "below right");
-label(pol(1, 60), "C", "above");
-label(pol(1, 60), "C", 90); // same as "above"
+label(polar(0, 0), "A", "below left");
+label(polar(1, 0), "B", "below right");
+label(polar(1, 60), "C", "above");
+label(polar(1, 60), "C", 90); // same as "above"
 
 label([-3, 4], "marcia", "left", {
     // hmm, maybe need a better name for this distance away from (-3, 4)?
