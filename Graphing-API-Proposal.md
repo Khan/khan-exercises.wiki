@@ -1,9 +1,10 @@
+
 ## Some Usage Examples
 
 All of this is within a `div.graph` that takes no attributes.
 
 ```javascript
-set({
+style({
     // 1 drawing-unit = 20 px; can also do [xs, ys] to change the aspect ratio
     scale: 20,
 
@@ -19,6 +20,7 @@ set({
 path([ [0, 0], [1, 0], [0, 1] ]);
 
 // A (closed) equilateral triangle
+// These are polar coordinates; maybe this is superfluous feature-adding
 path([ pol(0, 0), pol(1, 0), pol(1, 60), true ]);
 
 // Labels for that triangle!
@@ -29,7 +31,7 @@ label(pol(1, 60), "C", "above");
 label(pol(1, 60), "C", 90); // same as "above"
 
 label([-3, 4], "marcia", "left", {
-    // hmm, need a better name for this distance away from (-3, 4)?
+    // hmm, maybe need a better name for this distance away from (-3, 4)?
     labelDistance: "4px",
 
     // this is CSS style, not SVG
@@ -46,16 +48,13 @@ circle([0, 0], 17, {
     opacity: 0.6
 });
 
-scope(function() {
-    set({
-        stroke: false,
-        fill: "yellow",
+style({
+    stroke: false,
+    fill: "yellow",
 
-        clipRect: [[-7, 7], [-4, 4]]
-
-        // scale, range are illegal here
-    });
-
+    clipRect: [[-7, 7], [-4, 4]]
+    // scale, range are probably illegal right here
+}, function() {
     // Both of these will be filled with yellow and have no stroke
     // Two tall (8:1 semiaxis ratio) ellipses clipped at the top and bottom
     ellipse([-6, 0], [1, 8]);
@@ -78,9 +77,10 @@ line([0, 1], [1, 3], {
     arrows: "->" // or "<-" or "<->" or maybe "-|>" for a different shape
 });
 
-// Shorthand color specifiers? This is probably the most common option.
+// Maybe add shorthand color specifiers later? This is probably the most common option.
+// We'll wait and see.
 line(a, b, { stroke: "red" });
-line(a, b, "red");
+// line(a, b, "red");
 
 // Grids always go through the origin
 grid([-17, 17], [-13, 13], {
@@ -89,9 +89,9 @@ grid([-17, 17], [-13, 13], {
 });
 
 // That grid is the same as:
-scope(function() {
-    set( "gray" );
-
+scope({
+    stroke: "gray"
+}, function() {
     var x = 4 * Math.ceil(-17 / 4); // -16
     for ( ; x <= 17; x += 4 ) {
         line([x, -13], [x, 13]);
@@ -107,16 +107,22 @@ scope(function() {
 plot(function( x ) {
     // javascript Math is already imported
     return x * sqrt(x);
-}, [-6, 6], "red");
+}, [-6, 6], {
+    stroke: "red"
+});
 
 plotPolar(function( th ) {
     return 2 * sin(4 * th);
-}, [0, 2 * PI], "blue");
+}, [0, 2 * PI], {
+    stroke: "blue"
+});
 
 plotParametric(function( t ) {
     // [x, y]
     return [ sin(t), sin(2 * t) ];
-}, [0, 2 * PI], "green");
+}, [0, 2 * PI], {
+    stroke: "green"
+});
 
 // Event handlers are basically the same as in Raphaël but use our nice coordinates for animations
 circle([0, 0], 1).click(function( e ) {
@@ -129,8 +135,7 @@ circle([0, 0], 1).click(function( e ) {
 
 ## Thoughts and Questions
 
-* I think KhanUtil should not be imported by default into .graphs as it's not useful for anything inside a graph?
 * How to translate (combine rectangular and) polar coordinates? Also it's plausible that other types of math on coordinates could be useful.
 * Syntax for quadratic and curvy bezier curves and other things possible in SVG that are not straight lines (do we need this?)
 * When to use degrees, when to use radians?
-* It would be nice if specifying a size wasn't necessary but was figured out automatically to fit the objects within, but I don't know if it's possible.
+* It would be nice if specifying a size for the drawing wasn't necessary but was figured out automatically to fit the objects within, but I don't know if it's possible.
