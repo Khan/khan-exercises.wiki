@@ -20,7 +20,7 @@ path([ [0, 0], [1, 0], [0, 1] ]);
 
 // A (closed) equilateral triangle
 // These are polar coordinates; maybe this is superfluous feature-adding
-path([ polar(0, 0), polar(1, 0), pol(1, 60), true ]);
+path([ polar(0, 0), polar(1, 0), polar(1, 60), true ]);
 
 // Labels for that triangle!
 // These are TeXed and pretty
@@ -88,7 +88,7 @@ grid([-17, 17], [-13, 13], {
 });
 
 // That grid is the same as:
-scope({
+style({
     stroke: "gray"
 }, function() {
     var x = 4 * Math.ceil(-17 / 4); // -16
