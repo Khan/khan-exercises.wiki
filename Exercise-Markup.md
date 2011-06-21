@@ -334,7 +334,7 @@ Color is advised when modifying previously-displayed hints through hint template
 
 ### Hint Coloring
 
-You can color various parts of your hints by using provided CSS classes. The provided classes are `hint_blue`, `hint_red`, `hint_orange`, `hint_gray', and `hint_green`.
+You can color various parts of your hints by using provided CSS classes. The provided classes are `hint_blue`, `hint_red`, `hint_orange`, `hint_gray`, and `hint_green`.
 
 # Multiple Problems
 
