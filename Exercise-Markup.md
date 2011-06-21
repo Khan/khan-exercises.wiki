@@ -311,6 +311,8 @@ Hints are contained within a `<div class="hints"> ... </div>` block. The markup 
 
 The first hint will be the "Remember that..." paragraph; the second hint will be the 3 inner paragraphs, and the third hint will be the "Total time: ..." paragraph.
 
+The last hint of every problem should be the problem's answer. The hints should guide the user to this answer.
+
 ### Hint Template Inheritance
 
 It may also be useful to display a hint, and then replace certain values or append contents to it later. In these cases, you can make use of hint template inheritance. For example, if you want to replace a value, you could do something like this:
@@ -319,13 +321,16 @@ It may also be useful to display a hint, and then replace certain values or appe
 <div class="hints">
     ...
     <p><code><span id="expand">?</span>^2=25</code></p>
-    <span id="expand" data-apply="hint-replace">5</span>
+    <span id="expand" data-apply="hint-replace">\color{blue}{5}</span>
     ...
 </div>
 ```
 
 In this example, the first hint will display "?^2=25". Then, once the user hits the "Get hint" button again, the `span` containing "5" will replace the `span` containing "?". The template inheritance mechanism is triggered because the two `span` elements share the same id. With normal template inheritance (ie, if the `span` had used `data-apply="replace"`), the second `span` would replace the first before anything is displayed to the page; the result would just be *one* hint that says "5^2=25". Since we specified hint template inheritance, the template inheritance won't be triggered until the triggering element is displayed by hitting the "Get hint" button. Hint template inheritance works exactly like normal template inheritance, except that it will not be applied until the hint is shown. For a full list of template inheritance methods, see the section on Template Inheritance in Formatting; the corresponding hint template inheritance methods can be used by just prepending "hint-" on to the name (ie, "append" becomes "hint-append", "appendContents" becomes "hint-appendContents", etc.)
 
+Note that in most cases it is beneficial to display separate hints, so the user has a "trail" of hints to look at and understand the thought process. The goal is for a user who doesn't understand the problem to be able see the trail of hints and understand better how to try the next problem. 
+
+Color is advised when modifying previously-displayed hints through hint template inheritance; it will make it clear to the user that a hint has been updated.
 
 
 # Multiple Problems
