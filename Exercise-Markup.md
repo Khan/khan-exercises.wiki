@@ -109,7 +109,7 @@ This will give you a variable `VEHICLE1` that will contain one of the previously
 If you want to make sure certain conditions are met when choosing variables, add a `data-ensure` attribute to the vars block. For example, if you want to choose two variables such that the first is greater than the second, you can write:
 
 ```html
-  <div classs="vars" data-ensure="A > B">
+  <div class="vars" data-ensure="A > B">
       <var id="A">randRange(1, 10)</div>
       <var id="B">randRange(1, 10)</div>
   </div>
