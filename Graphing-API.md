@@ -1,6 +1,6 @@
 ## Some Usage Examples
 
-All of this is within a `div.graph` that takes no attributes, unless you want to update another graph with `data-update="previousid"`.
+All of this is within a `div.graphie` that takes no attributes, unless you want to update another graph with `data-update="previousid"`.
 
 ```javascript
 init({
