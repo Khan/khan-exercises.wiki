@@ -477,7 +477,9 @@ You can feel free to put formulas in your problems, questions, hints, solution, 
 
 ### Graphing
 
-*WARNING:* This API is very much in flux and is still being defined, use with caution.
+We are currently transitioning to the new "graphie" library, which has some documentation on the [Graphing API page](https://github.com/Khan/khan-exercises/wiki/Graphing-API).
+
+For those who are curious, info about the old "graph" library follows (only for reference; don't use it when porting new exercises):
 
 It's possible to include graphs in your problems, hints, and solution/answers. A basic graph is defined with a `class` of `graph`. Width and height are specified as CSS in a `style` attribute like so:
 
