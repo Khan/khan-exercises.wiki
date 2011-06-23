@@ -545,7 +545,7 @@ You can also nest `data-if` blocks and do more interesting things.
 Looping over arrays and objects is possible with the templating system, the syntax you would use is:
 
 ```html
-<div data-each="someArray" style="width: 10px; height: 10px; margin: 2px; background: blue;></div>
+<div data-each="someArray" style="width: 10px; height: 10px; margin: 2px; background: blue;"></div>
 ```
 
 The above will create a number of squares on the page equal to the number of items in the array named `someArray`.
@@ -553,11 +553,11 @@ The above will create a number of squares on the page equal to the number of ite
 If you want more information about the contents of an array you can use:
 
 ```html
-<div data-each"someArray as value"><var>value</var>
+<div data-each="someArray as value"><var>value</var>
 ```
 
 ```html
-<div data-each"someArray as key, value"><var>key</var>: <var>value</var></div>
+<div data-each="someArray as key, value"><var>key</var>: <var>value</var></div>
 ```
 
 This will create a number of divs that hold object values and key value pairs, respectively.
