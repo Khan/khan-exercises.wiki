@@ -35,15 +35,11 @@ Exercises are designed to be contained within a single HTML file. The basic layo
 
 You can copy this markup into an HTML file and start building an exercise right away.
 
-
-
 # Modules
 
 Depending upon the type of exercise that you're writing you'll likely need to load one or more utility modules in order to render the exercise correctly. This can be done by specifying a `data-require="..."` attribute on the HTML element of the page.
 
 There are an ever-increasing number of modules (you can find them in the `utils/` directory) but the ones that you'll most-likely need are: `math` (for math-related formulas and utility methods) and `graph` (for rendering graphs and charts).
-
-
 
 # Variables
 
@@ -64,7 +60,6 @@ Since the content of `<var>...</var>` blocks is executed as JavaScript, you also
   <!-- Random number -10 to -1, 1 to 10. -->
   <var id="A">(random() > 0.5 ? -1 : 1) * (rand(9) + 1)</var>
 ```
-
 
 ### Generating Random Numbers
 
@@ -103,7 +98,6 @@ Another common use case is for when you want to pick a random word. To do this y
 
 This will give you a variable `VEHICLE1` that will contain one of the previously-specified words.
 
-
 ### Variable Constraints
 
 If you want to make sure certain conditions are met when choosing variables, add a `data-ensure` attribute to the vars block. For example, if you want to choose two variables such that the first is greater than the second, you can write:
@@ -115,7 +109,7 @@ If you want to make sure certain conditions are met when choosing variables, add
   </div>
 ```
 
-If the condition in the `data-ensure` block evaluates to false, the entire block will be re-evaluated until the `data-ensure` condition evaluates to true. Make sure the condition does not fail too often; if it does, then the variables will have to be re-chosen many times, slowing down the browser, and this is usually a sign that the variables could have been chosen more efficiently. 
+If the condition in the `data-ensure` block evaluates to false, the entire block will be re-evaluated until the `data-ensure` condition evaluates to true. Make sure the condition does not fail too often; if it does, then the variables will have to be re-chosen many times, slowing down the browser, and this is usually a sign that the variables could have been chosen more efficiently.
 
 If only a certain subset of variables need to meet a condition, then you can use a `data-ensure` on a subset of variables with a `div` element.
 
@@ -141,8 +135,6 @@ There may also be cases where you want to make sure a certain condition is met w
 ```
 
 If you can, place `data-ensure`s as deep into the tree of elements as you can; that is, avoid placing `data-ensure`s on large groups of variables if it's not necessary. Not all behavior can be achieved by placing `data-ensure`s on single variables (for example, choosing A and B such that A < B will produced a skewed distribution if you only place the condition only when choosing B). The idea is to have no "wasted" computation inside `data-ensure`s, since all thoes computations must be repeated each time the `data-ensure` fails.
-
-
 
 # Problems
 
@@ -185,7 +177,7 @@ Unlike problem introductions and questions, solutions do have a very specific fo
 <p class="solution"><var>round(DIST1)</var></p>
 ```
 
-The user would then need to enter a number into the fill-in-the-blank form that matches the `DIST1` variable, rounded to the nearest integer. 
+The user would then need to enter a number into the fill-in-the-blank form that matches the `DIST1` variable, rounded to the nearest integer.
 
 ##### Forms of Answers
 
@@ -289,7 +281,6 @@ There are a few answer types available. You can specify what type of answer is e
 
 	Answers are marked correct only if all of the parts are correct. Having a radio input as a part of an answer has not been tested. (You probably don't need more than one radio input, anyway.)
 
-
 # Hints
 
 Hints are a very important part of exercises. Hints should never be *required* for a user to complete an exercise; they should only be provided to help students that are stuck. But it is important to carefully think through what hints to display; if a student is stuck and cannot figure out a problem, the hints should be able to provide a fundamental improvement to their understanding of the problem and how to solve it. How hints are integrated with the site will be left up to the framework; as the writer of the exercise, all you need to do is provide a bunch of individual hints.
@@ -328,7 +319,7 @@ It may also be useful to display a hint, and then replace certain values or appe
 
 In this example, the first hint will display "?^2=25". Then, once the user hits the "Get hint" button again, the `span` containing "5" will replace the `span` containing "?". The template inheritance mechanism is triggered because the two `span` elements share the same id. With normal template inheritance (ie, if the `span` had used `data-apply="replace"`), the second `span` would replace the first before anything is displayed to the page; the result would just be *one* hint that says "5^2=25". Since we specified hint template inheritance, the template inheritance won't be triggered until the triggering element is displayed by hitting the "Get hint" button. Hint template inheritance works exactly like normal template inheritance, except that it will not be applied until the hint is shown. For a full list of template inheritance methods, see the section on Template Inheritance in Formatting; the corresponding hint template inheritance methods can be used by just prepending "hint-" on to the name (ie, "append" becomes "hint-append", "appendContents" becomes "hint-appendContents", etc.)
 
-Note that in most cases it is beneficial to display separate hints, so the user has a "trail" of hints to look at and understand the thought process. The goal is for a user who doesn't understand the problem to be able see the trail of hints and understand better how to try the next problem. 
+Note that in most cases it is beneficial to display separate hints, so the user has a "trail" of hints to look at and understand the thought process. The goal is for a user who doesn't understand the problem to be able see the trail of hints and understand better how to try the next problem.
 
 Color is advised when modifying previously-displayed hints through hint template inheritance; it will make it clear to the user that a hint has been updated.
 
@@ -378,7 +369,6 @@ If you want to have one problem come up more frequently than another, add a `dat
 
 In this example, the first problem will appear 3 times as often as the second.
 
-
 ### Problem-Specific Variables
 
 If the different problems you are considering have different variables, then you can declare variables individually for each problem. You can also declare any shared variables globally, and only define the ones that differ in each problem. For example, an exercise using word problems will probably require very different variables for each problem type. Here is the structure that would be used to define problem-specific variables:
@@ -388,9 +378,9 @@ If the different problems you are considering have different variables, then you
     <!-- global variables used by all problem types -->
     <!-- this div is OPTIONAL -->
 </div>
- 
+
 <div class="problems">
-		
+
     <div id="original">
         <div class="vars">
             <!-- variables specific to problem "original" -->
@@ -409,7 +399,6 @@ If the different problems you are considering have different variables, then you
 ```
 
 You could also attach a `data-apply="original"` attribute to the second problem, and then all the variables declared in the first problem would be accessible in the second problem.
-
 
 ### Problem-Specific Hints
 
@@ -444,9 +433,6 @@ Inside a problem the author may write something like the following:
 
 The framework will take the above markup contained within the `<div class="hints"> ... </div>`, go through each of the child elements (in this case, the paragraphs), and replace the associated paragraphs in the main "hints" block (thus "hint1" will replace "hint1", "hint2" will replace "hint2" and so on). What class names you wish to use can be completely at your discretion.
 
-
-
-
 # Formatting
 
 ### Var Blocks
@@ -469,7 +455,7 @@ A full book explaining all the commands and how to write Math using LaTeX can be
 
 * http://www.ctan.org/tex-archive/info/mil/mil.pdf
 
-Inside the Khan Exercise markup we use a `<code>...</code>` block to delineate where a formula will go. For example the following code block will be hidden and replaced with a MathJax-rendered formula. 
+Inside the Khan Exercise markup we use a `<code>...</code>` block to delineate where a formula will go. For example the following code block will be hidden and replaced with a MathJax-rendered formula.
 
 ```html
 <code>x^2</code>
@@ -503,7 +489,7 @@ It's possible to include graphs in your problems, hints, and solution/answers. A
 
 You can then use graph-related commands to do rendering. At the moment the exact API for rendering is very much in flux. We're currently using a variation of the ASCIIsvg API but are looking to switch to something better.
 
-For a current list of commands see the following:  
+For a current list of commands see the following:
 http://www1.chapman.edu/~jipsen/svg/asciisvgcommands.html
 
 If you wish to set the styling for how drawing should look you can currently do this in the `data-style` attribute on the graph element. For example:
@@ -529,7 +515,7 @@ An example full graph definition is as follows:
 
 ### Templating
 
-The exercise framework also includes some basic templating support as well. 
+The exercise framework also includes some basic templating support as well.
 
 ##### Conditionals
 

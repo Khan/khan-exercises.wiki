@@ -4,16 +4,16 @@ Some possible solutions for how inheritance templating could work.
 
 ```html
 <div class="exercise">
-  <!-- 
-    Global problem problem definition. 
+  <!--
+    Global problem problem definition.
     All problems will inherit from anything defined here.
     Typically, vars is defined here but you can also define anything else like hints or question
   -->
   <div class="problems">
     <div>
-      <!-- 
+      <!--
         Problem definition here. Inherits from parent or global problem definition if none defined.
-        Inheritance does chain and the global problem definition will always be at the root. 
+        Inheritance does chain and the global problem definition will always be at the root.
       -->
     </div>
   </div>
