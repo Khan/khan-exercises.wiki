@@ -49,7 +49,9 @@ style({
     stroke: false,
     fill: "yellow",
 
-    clipRect: [[-7, 7], [-4, 4]]
+    //        [point   , size   ]
+    clipRect: [[-7, -4], [14, 8]]
+
     // scale, range are probably illegal right here
 }, function() {
     // Both of these will be filled with yellow and have no stroke
