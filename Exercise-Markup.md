@@ -217,7 +217,7 @@ There are a few answer types available. You can specify what type of answer is e
 
 	In this example, 5 possible choices will be displayed - one of which will be the "None of the above" choice. It's possible that the valid solution will be hidden and that "None of the above" will be the correct answer.
 
-*       **list**
+*	**list**
 TODO: document this.
 
 *	**category** (a type of radio)
