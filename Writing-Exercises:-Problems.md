@@ -18,9 +18,27 @@ The exact elements that you use aren't important (they could be divs or paragrap
 
 When defining the various parts of the problem, it will be necessary to refer to refer to the variables you defined in the vars block. When defining the introduction, question, and solution, you can always refer to previously-defined variables with a `<var></var>` block; for the full list of formatting options (which are all available when defining the introduction and question), see the Formatting section of this wiki.
 
-### Intro
+### Note on `div class="problems"` and `p class="problem"`
+
+You will see that at the top, we have a `<div class="problems">` markup.  This is a wrapper which contains all the code that generates the problem - the question, the solution, the hints, multiple types of problems, everything except globally declared variables.
+
+In contrast, the `<p class="problem">` markup indicates that you are generating the intro or overview part of the problem. We want to use the class `"problem"` here for consistency but you can can think of it as "introduction" or "overview" or "needed info."
+
+### Problem or Introduction
 
 The problem overview/introduction is optional and is defined with a class of "problem." It is mainly useful for word problems or any kind of problem that has important text or information that isn't explicitly part of the statement of the question. For example, a Physics problem may describe the situation and the various objects in the world before asking about a certain quality of a certain object.
+
+You could also put information in after the question if you want to provide clarity on how to answer the question.  For example:
+
+```html
+
+    <p class="question">Express <var>DECIMAL</var> as a fraction.</p>
+    <p class="extra-info"><i>(Extra Info: You can express this as any fraction -
+      you don't have to "reduce to lowest terms" for the correct answer)</i></p>
+
+```
+
+will let the user know what kind of answer is acceptable.  If you are doing this, `extra-info` can be used for consistency.
 
 ### Question
 
