@@ -23,3 +23,5 @@ There are also utils for angles, calculus, exponents, kinematics, probability, e
 	<script src="../khan-exercise.js"></script>
 </head>
 ```
+
+Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
