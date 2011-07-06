@@ -1,4 +1,4 @@
-##### Forms of Answers
+# Answer Types
 
 There are a few answer types available. You can specify what type of answer is expected by using the `data-type` attribute on the `.solution` element.
 
