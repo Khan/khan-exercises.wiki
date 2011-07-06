@@ -29,7 +29,7 @@ Different pages of this wiki will go into more details of each section. The basi
 
                 <div class="problems">
                     <div id="problem-type-or-description">
-                        <p class="overview"><!-- An overview of the problem including all needed info. --></p>
+                        <p class="problem"><!-- An overview of the problem including all needed info. --></p>
                         <p class="question"><!-- The question to ask the student. --></p>
                         <p class="solution"><!-- The correct answer expected of the student. --></p>
                     </div>
