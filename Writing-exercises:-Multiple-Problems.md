@@ -1,10 +1,49 @@
 # Multiple Problems
 
-While it's totally possible that you might create an exercise with a single type of problem, it's very likely that you'll want to provide students with multiple styles of problems to challenge them. For example one problem could ask for total distance travelled, another could ask for how long it took the travel the distance, etc. We would like exercises to be as modular as possible, so consider creating multiple separate exercises unless the problems you are considering are fundamentally very similar.
+While it's totally possible that you might create an exercise with a single type of problem, it's very likely that you'll want to provide students with multiple styles of problems to challenge them.
 
-Thankfully you won't have to re-write the entire problem from scratch, you'll only have to write the new portions of the problem that differ from the original. The way you do this is by adding a unique ID to one of your problems and then referencing it from subsequent problems using a `data-type="ID"` attribute.
+You will recall that the problem section of an exercise looks like this:
 
-For example in the following markup we create two types of problems. One is the base, core, problem (with the ID of "original") and the other is the problem that inherits from the original.
+```html
+                <div class="problems">
+                    <div id="problem-type-or-description">
+                        <p class="problem"><!-- An overview of the problem including all needed info. --></p>
+                        <p class="question"><!-- The question to ask the student. --></p>
+                        <p class="solution"><!-- The correct answer expected of the student. --></p>
+                    </div>
+                </div>
+```
+
+When building an exercise with multiple problems, the problems part of the code will look like:
+
+```html
+                <div class="problems">
+                    <div id="problem-type-or-description-ONE">
+                        <p class="problem"><!-- An overview of the problem including all needed info. --></p>
+                        <p class="question"><!-- The question to ask the student. --></p>
+                        <p class="solution"><!-- The correct answer expected of the student. --></p>
+                    </div>
+
+                    <div id="problem-type-or-description-TWO">
+                        <p class="problem"><!-- An overview of the problem including all needed info. --></p>
+                        <p class="question"><!-- The question to ask the student. --></p>
+                        <p class="solution"><!-- The correct answer expected of the student. --></p>
+                    </div>
+
+                </div>
+```
+
+So all the problems exist between the `<div class="problems">` wrapper and each different type of problem should have its own unique ID (examples below). Thankfully, you won't have to re-write the entire problem from scratch.  You'll only have to write the new portions of the problem that differ from the original.
+
+OR: If you are doing word problems and you do have similar problems that have completely different structures (e.g. multiplication word problems involving money and multiplication word problems involving objects), then this structure also allows you to change everything within unique problem ID: variables, overview, question, solution, hints, everything.
+
+Let's go through each of these two examples of create multiple problem.
+
+### Expanding / Extending a base or core problem
+
+For expanding and extending an existing problem, the way you do it is by adding a unique ID to one of your problems and then referencing it from subsequent problems using a `data-type="ID"` attribute.
+
+For example one problem could ask for total distance travelled, another could ask for how long it took the travel the distance, etc. In the following markup we create two types of problems. One is the base or core problem (with the ID of "original") and the other is the problem that inherits from the original.
 
 ```html
     <div id="original">
@@ -26,6 +65,8 @@ For example in the following markup we create two types of problems. One is the 
 Note how the second problem doesn't provide a problem definition. This problem definition is inherited directly from the original problem. Any markup provided by a subsequent problem will override the original. For example providing a "question" in a follow-up problem will override the "question" coming from the original.
 
 Using this technique you can easily generate many different styles of problems with only minimal amounts of typing.
+
+In general, we would like exercises to be as modular as possible, so consider creating multiple separate exercises unless the problems you are considering are fundamentally very similar. 
 
 If you want to have one problem come up more frequently than another, add a `data-weight` attribute to its containing `<div>`:
 
