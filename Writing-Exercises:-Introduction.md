@@ -1,6 +1,8 @@
+# Exercise Page Intro
+
 Exercises are specified entirely using HTML and are contained within a simple HTML page. You can specify a series of problems (which contain a problem introduction, a question, and a valid solution). Additionally you can specify a series of hints that will be provided to the user upon request.
 
-# Basic Page Layout
+### Basic Layout
 
 Exercises are designed to be contained within a single HTML file. 
 
