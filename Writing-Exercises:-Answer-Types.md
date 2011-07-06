@@ -1,0 +1,106 @@
+##### Forms of Answers
+
+There are a few answer types available. You can specify what type of answer is expected by using the `data-type` attribute on the `.solution` element.
+
+*	**text** (default)
+
+	This is the default form. It compares the answer strings literally; no numerical interpretation is done at all (e.g., `1.0` would not be marked correct if the answer was `1`, even though they're numerically equal). The only text transformation is to strip leading and trailing whitespace before comparison.
+
+*	**radio** (default if `ul.choices` present)
+
+	If you want the user to pick an answer from a list, you can provide the possible choices that you want the user to select from, using an un-ordered list. You'll need to add an UL with a class of `choices` inside of your main problem container.
+
+	```html
+	<p class="solution"><code><var>A</var>x <var>BP + B</var></code></p>
+	<ul class="choices">
+	    <li><code><var>-1 * A</var>x <var>BP + B</var></code></li>
+	    <li><code><var>A</var>x <var>BN + (-1 * B)</var></code></li>
+	    <li><code><var>B</var>x <var>AP + A</var></code></li>
+	    <li><code><var>-1 * B</var>x <var>AN + (-1 * A)</var></code></li>
+	</ul>
+	```
+
+	The above markup will generate a problem that has 5 possible choices to choose from, one of which is the valid solution. Note that when you use multiple choice formatting you can let the user pick from more-complicated answers (such as formulas).
+
+	The framework also gives you the ability to provide more possible choices than what may actually be displayed. For example you could provide a total of 5 choices (1 solution + 4 other choices) but only show 3 of them (1 of which will always be the valid answer).
+
+	```html
+	<ul class="choices" data-show="3"> ... </ul>
+	```
+
+	Additionally the framework provides a mechanism for supplying a "None of the above" choice as a viable option. All you would need to do is supply a `data-none="true"` attribute on your choices UL to enable it, like so:
+
+	```html
+	<ul class="choices" data-show="5" data-none="true"> ... </ul>
+	```
+
+	In this example, 5 possible choices will be displayed - one of which will be the "None of the above" choice. It's possible that the valid solution will be hidden and that "None of the above" will be the correct answer.
+
+*	**list**
+TODO: document this.
+
+*	**category** (a type of radio)
+
+	If your exercise involves asking the user to choose from the same set of choices displayed in the same order every time, supply a `data-category="true"` attribute. Note that you should supply the solution in the unordered list as well (Normal radio answers only have wrong answers in the unordered list.).
+
+	```html
+	<div class="solution">Acute</div>
+	<ul class="choices" data-category="true">
+	    <li>Acute</li>
+	    <li>Right</li>
+	    <li>Obtuse</li>
+	</ul>
+	```
+
+*	**decimal**
+
+	Just like **text** except it compares numerical equality. With `decimal`, `1.0` is the same as `1` is the same as `1`, but no other evaluation is done so fractions and the like don't work.
+
+	```html
+	<p class="solution" data-type="decimal">1.0</p>
+	```
+
+*	**rational**
+
+	Compares two fractions for equality. Under the hood, it converts both to decimals so the contents of `p.solution` should actually be a decimal version of the correct answer. You can accomplish this using `var`:
+
+	```html
+	<p class="solution" data-type="rational"><var>2/3</var></p>
+	```
+
+	By default, answers must be reduced to be considered correct. (`4/6` would not be a correct answer.) If you want to specifically allow unsimplified answers, add `data-simplify="optional"` to the element containing the solution.
+
+*	**radical**
+
+	Use this type if your answer involves a radical, like in the Simplifying Radicals exercise. Specify the coefficient and the part under the radical in separate `span` tags.
+
+	```html
+	<div class="solution" data-type="radical">
+	    <span><var>COEFFICIENT</var></span><span><var>RADICAL</var></span>
+	</div>
+	```
+
+*	**regex**
+
+	Just what it sounds like. Omit the delimiting slashes but include `^` and `$` if appropriate. To match the four smilies `:)`, `;)`, `:P`, `;P`:
+
+	```html
+	<p class="solution" data-type="regex">^[:;][\)P]$</p>
+	```
+
+*	**multiple**
+
+	This special type allows you to have a composite of other answer forms as an answer. The "Equation of a line" exercise uses this to ask the user for the slope `m` and y-intercept `b` of a line:
+
+	```html
+	<div class="solution" data-type="multiple">
+	    <p><code>m</code> = <span class="sol" data-type="rational"><var>M</var></span></p>
+	    <p><code>b</code> = <span class="sol" data-type="rational"><var>B</var></span></p>
+	</div>
+	```
+
+	The code inside the solution will be copied into the solution area and each `.sol` element will be interpreted as if it was its own answer. In this case, you'll get a form that asks for `m` and `b` and gives two separate text entry boxes. Since `data-type="rational"` was specified on each `.sol` element, each text box acts like a single rational answer.
+
+	Answers are marked correct only if all of the parts are correct. Having a radio input as a part of an answer has not been tested. (You probably don't need more than one radio input, anyway.)
+
+Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
