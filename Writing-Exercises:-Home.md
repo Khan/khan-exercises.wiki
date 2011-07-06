@@ -1,4 +1,4 @@
-* [Basic Page Layout](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Basic-Page-Layout)
+* [Introduction](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Introduction)
 * [Modules] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Modules)
 * [Variables] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Variables)
 * [Problems] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Problems)
