@@ -2,17 +2,16 @@
 
 Problems are a collection of a problem overview (or introduction), a question, and a solution. All problems are contained within an element with a class of "problems".
 
-The basic structure of a problem looks something like this:
+The basic structure of a problem looks something like this (indents will be appropriate for copy and paste):
 
 ```html
-  <div class="problems">
-      <div>
-          <div class="problem"><!-- An overview of the problem. --></div>
-              <p class="question"><!-- The question to ask the student. --></p>
-              <p class="solution"><!-- The correct answer expected of the student. --></p>
-          </div>
-      </div>
-  </div>
+                <div class="problems">
+                    <div id="problem-type-or-description">
+                        <p class="problem"><!-- An overview of the problem including all needed info. --></p>
+                        <p class="question"><!-- The question to ask the student. --></p>
+                        <p class="solution"><!-- The correct answer expected of the student. --></p>
+                    </div>
+                </div>
 ```
 
 The exact elements that you use aren't important (they could be divs or paragraphs or something else entirely); all that matters is that they have the proper classes ("problem", "question", and "solution").
