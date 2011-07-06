@@ -91,6 +91,6 @@ There may also be cases where you want to make sure a certain condition is met w
   </div>
 ```
 
-If you can, place `data-ensure`s as deep into the tree of elements as you can; that is, avoid placing `data-ensure`s on large groups of variables if it's not necessary. Not all behavior can be achieved by placing `data-ensure`s on single variables (for example, choosing A and B such that A < B will produced a skewed distribution if you only place the condition only when choosing B). The idea is to have no "wasted" computation inside `data-ensure`s, since all thoes computations must be repeated each time the `data-ensure` fails.
+If you can, place `data-ensure`s as deep into the tree of elements as you can; that is, avoid placing `data-ensure` blocks on large groups of variables if it's not necessary. Not all behavior can be achieved by placing `data-ensure` blocks on single variables (for example, choosing A and B such that A < B will produced a skewed distribution if you only place the condition only when choosing B). The idea is to have no "wasted" computation inside `data-ensure`s, since all thoes computations must be repeated each time the `data-ensure` fails.
 
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
