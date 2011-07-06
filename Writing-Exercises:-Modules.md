@@ -1,4 +1,4 @@
-### Modules
+# Using Modules
 
 Depending upon the type of exercise that you're writing you'll likely need to load one or more utility modules in order to render the exercise correctly. This can be done by specifying a `data-require="..."` attribute on the HTML element of the page.
 
