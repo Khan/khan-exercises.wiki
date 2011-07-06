@@ -1,0 +1,36 @@
+Exercises are specified entirely using HTML and are contained within a simple HTML page. You can specify a series of problems (which contain a problem introduction, a question, and a valid solution). Additionally you can specify a series of hints that will be provided to the user upon request.
+
+# Basic Page Layout
+
+Exercises are designed to be contained within a single HTML file. The basic layout for a single, simple exercise can be found below.
+
+```html
+    <!DOCTYPE html>
+    <html data-require="math">
+        <head>
+            <title>Name of Your Exercise</title>
+            <script src="../khan-exercise.js"></script>
+        </head>
+        <body>
+            <div class="exercise">
+                <div class="vars">
+                    <!-- Your variables in here... -->
+                </div>
+
+                <div class="problems">
+                    <div>
+                        <p class="problem"><!-- An overview of the problem. --></p>
+                        <p class="question"><!-- The question to ask the student. --></p>
+                        <p class="solution"><!-- The correct answer expected of the student. --></p>
+                    </div>
+                </div>
+
+                <div class="hints">
+                    <!-- Any hints to show to the student. -->
+                </div>
+            </div>
+        </body>
+    </html>
+```
+
+You can copy this markup into an HTML file and start building an exercise right away.
