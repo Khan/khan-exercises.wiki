@@ -5,4 +5,4 @@
 * [Answer Types] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Answer-Types)
 * [Hints] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Hints)
 * [Multiple Problems] (https://github.com/Khan/khan-exercises/wiki/Writing-exercises:-Multiple-Problems)
-* [Formatting] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Formatting)
+* [Formatting] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Formatting)
