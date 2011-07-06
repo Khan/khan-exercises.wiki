@@ -1,4 +1,4 @@
-# Multiple Problems
+# Multiple Problem Structure
 
 While it's totally possible that you might create an exercise with a single type of problem, it's very likely that you'll want to provide students with multiple styles of problems to challenge them.
 
