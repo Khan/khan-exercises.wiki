@@ -1,4 +1,4 @@
-### Problem Structure
+# Problem Structure
 
 Problems are a collection of a problem overview (or introduction), a question, and a solution. All problems are contained within an element with a class of "problems".
 
