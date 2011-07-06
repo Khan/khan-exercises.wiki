@@ -2,7 +2,7 @@
 * [Modules] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Modules)
 * [Variables] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Variables)
 * [Problems] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Problems)
-* [Answer Types] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Answer-Types)
+* [Answer Types] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Answer-Types)
 * [Hints] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Hints)
 * [Multiple Problems] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Multiple-Problems)
 * [Formatting] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Formatting)
