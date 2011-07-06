@@ -29,7 +29,6 @@ When building an exercise with multiple problems, the problems part of the code 
                         <p class="question"><!-- The question to ask the student. --></p>
                         <p class="solution"><!-- The correct answer expected of the student. --></p>
                     </div>
-
                 </div>
 ```
 
@@ -46,27 +45,62 @@ For expanding and extending an existing problem, the way you do it is by adding 
 For example one problem could ask for total distance travelled, another could ask for how long it took the travel the distance, etc. In the following markup we create two types of problems. One is the base or core problem (with the ID of "original") and the other is the problem that inherits from the original.
 
 ```html
-    <div id="original">
-        <div class="problem">
-            <p>Alice traveled by <var>VEHICLE1</var> at an average speed of <var>SPEED1</var> miles per hour.</p>
-            <p>Then, she traveled by <var>VEHICLE2</var> at an average speed of <var>SPEED2</var> miles per hour.</p>
-            <p>In total, she traveled <var>DIST</var> miles for <var>TIME</var> hour<var>TIME > 1 ? "s" : ""</var>.</p>
-        </div>
-        <p class="question">How many miles did Alice travel by <var>VEHICLE1</var>? (Round to the nearest mile.)</p>
-        <p class="solution"><var>round(DIST1)</var></p>
+<div id="original">
+    <div class="problem">
+        <p>Ben traveled by <var>CAR1</var> at an avg speed of <var>SPEED1</var> mph.</p>
+        <p>He also traveled by <var>CAR2</var> at an avg speed of <var>SPEED2</var> mph.</p>
+        <p>The total distance covered was <var>DIST</var> miles for <var>TIME</var> hours.</p>
     </div>
+    <p class="question">How many miles did Ben go by <var>VEHICLE1</var>? (Round to the nearest mile.)</p>
+    <p class="solution"><var>round(DIST1)</var></p>
+</div>
 
-    <div data-type="original">
-        <p class="question">How many miles did Alice travel by <var>VEHICLE2</var>? (Round to the nearest mile.)</p>
-        <p class="solution"><var>round(DIST2)</var></p>
-    </div>
+<div id="vehicle-2-distance" data-type="original">
+    <p class="question">How many miles did Ben go by <var>VEHICLE2</var>? (Round to the nearest mile.)</p>
+    <p class="solution"><var>round(DIST2)</var></p>
+</div>
 ```
 
-Note how the second problem doesn't provide a problem definition. This problem definition is inherited directly from the original problem. Any markup provided by a subsequent problem will override the original. For example providing a "question" in a follow-up problem will override the "question" coming from the original.
+Note how the second problem doesn't provide a problem definition. This problem definition is inherited directly from the original problem when we put in `data-type="original"` next to "vehicle-2-distance." Any markup provided by a subsequent problem will override the original. For example providing a "question" in a follow-up problem will override the "question" coming from the original.
 
 Using this technique you can easily generate many different styles of problems with only minimal amounts of typing.
 
 In general, we would like exercises to be as modular as possible, so consider creating multiple separate exercises unless the problems you are considering are fundamentally very similar. 
+
+### Similar Problems, Completely Difference Structures
+
+There are times where you will want two types of problems in the same exercise that share nothing in common, not even variables.  The following is the basic layout for a 2 problem, 2 structure exercise:
+
+```html
+    <!DOCTYPE html>
+    <html data-require="math">
+        <head>
+            <title>Name of Your Exercise</title>
+            <script src="../khan-exercise.js"></script>
+        </head>
+        <body>
+            <div class="exercise">
+                <div class="vars">
+                    <!-- Variables here apply to all problems... -->
+                </div>
+
+                <div class="problems">
+                    <div id="problem-type-or-description">
+                        <p class="problem"><!-- An overview of the problem including all needed info. --></p>
+                        <p class="question"><!-- The question to ask the student. --></p>
+                        <p class="solution"><!-- The correct answer expected of the student. --></p>
+                    </div>
+                </div>
+
+                <div class="hints">
+                    <!-- Any hints to show to the student. -->
+                </div>
+            </div>
+        </body>
+    </html>
+```
+
+
 
 If you want to have one problem come up more frequently than another, add a `data-weight` attribute to its containing `<div>`:
 
