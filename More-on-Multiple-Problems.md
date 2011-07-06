@@ -1,15 +1,21 @@
-If you want to have one problem come up more frequently than another, add a `data-weight` attribute to its containing `<div>`:
+### Additional tips about multiple problems
+
+##### Weighting problem types to come up more frequently
+
+If you want to have one problem come up more frequently than another, add a `data-weight` attribute to its containing `<div>`.  You can think of this attribute as a ratio.  So if you want two types of questions to come up 60% and 40% of the time, use weights of 3 and 2:
 
 ```html
-    <div id="original" data-weight="3">
-        ...
-    </div>
-    <div data-type="original">
-        ...
-    </div>
+
+        <div id="problem-type-or-description-ONE" data-weight="3">
+            ...
+        </div>
+
+        <div id="problem-type-or-description-TWO" data-weight="2">
+            ...
+        </div>
 ```
 
-In this example, the first problem will appear 3 times as often as the second.
+In this example, the first problem will appear 60% of the time and the second problem 40%. With 3 problems, you could have a 6:3:1 ratio, etc. Any problem types without a weight will be given a weight of 1.
 
 ### Problem-Specific Variables
 
