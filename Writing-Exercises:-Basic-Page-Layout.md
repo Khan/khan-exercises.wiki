@@ -2,7 +2,17 @@ Exercises are specified entirely using HTML and are contained within a simple HT
 
 # Basic Page Layout
 
-Exercises are designed to be contained within a single HTML file. The basic layout for a single, simple exercise can be found below.
+Exercises are designed to be contained within a single HTML file. 
+
+In brief, every exercise should have the following areas:
+
+`Top Section` which includes importing utilities, naming the exercise and declaring variables
+
+`Problem Section` which includes the question and the solution
+ 
+`Hint Section` which includes hints on how to solve the problem
+
+Different pages of this wiki will go into more details of each section. The basic layout for a single, simple exercise can be found below.
 
 ```html
     <!DOCTYPE html>
@@ -34,3 +44,5 @@ Exercises are designed to be contained within a single HTML file. The basic layo
 ```
 
 You can copy this markup into an HTML file and start building an exercise right away.
+
+Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
