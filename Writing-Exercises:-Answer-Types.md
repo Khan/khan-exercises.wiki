@@ -37,7 +37,19 @@ There are a few answer types available. You can specify what type of answer is e
 	In this example, 5 possible choices will be displayed - one of which will be the "None of the above" choice. It's possible that the valid solution will be hidden and that "None of the above" will be the correct answer.
 
 *	**list**
-TODO: document this.
+	If your exercise involves asking the user something like an inequality, where you want the answer or part of the answer to be one of a list of options, you can have the answer come from a drop down menu.
+
+	Here is an example of how this works:
+
+	```html
+	    <p class="solution" data-type="multiple">
+	        <code>x</code>
+	        <span class="sol" data-type="list" data-choices="['', '&lt;', '&gt;', '&le;', '&ge;']">
+	        </span>
+	        <span class="sol" data-type="rational"><var>( D - B ) / ( A - C )</var></span></p>
+	```
+
+	This produces drop down menu in the answer area with <, >, <= and >= options and then a free answer box with type rational.  Thus, the list answer type takes in an array and outputs a drop down menu.
 
 *	**category** (a type of radio)
 
