@@ -19,4 +19,4 @@ You will be given ten problems of each type – problems 1 through 10 will be th
 
 More testing is always desirable, but please note that blindly clicking the "This problem was generated correctly." button then copying the results does *not* help us – you can be much more helpful by checking every part of an exercise carefully and catching small errors that we've made.
 
-We're currently keeping track of who is doing what on the Test sheet (the second tab on the bottom) [of this spreadsheet](https://spreadsheets1.google.com/spreadsheet/ccc?hl=en_US&key=twV5ux2WKJXsJ3FZ_JbrFXw&hl=en_US#gid=1).
+We're currently keeping track of who is doing what on the Test spreadsheet (https://spreadsheets1.google.com/spreadsheet/ccc?hl=en_US&key=twV5ux2WKJXsJ3FZ_JbrFXw&hl=en_US#gid=1).
