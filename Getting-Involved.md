@@ -12,9 +12,9 @@ If you're interested in working on the code behind the framework, please make su
 
 Again, please be sure to actively communicate with everyone else so that we're aware of what's going on and so that there's no duplicate efforts.
 
-# Porting Exercises
+# Creating New Exercises
 
-After you've located an old exercise that you'd like to port from the [old system](https://khanacademy.kilnhg.com/Repo/Website/Group/stable/Files) to the new framework, and communicated as such to the rest of the team, you can begin to dig in to the code!
+After you've located an old exercise that you'd like to create from the [new exercise spreadsheet](https://spreadsheets0.google.com/spreadsheet/ccc?authkey=CJWi-LMM&key=0AsgWawUKHSJldGlvX3RUX2FyMEpMdzdRRWlOLXg3TVE&hl=en_US&authkey=CJWi-LMM#gid=8), and communicated as such to the rest of the team, you can begin to dig in to the code!
 
 To start, [create an account on Github](https://github.com/signup/free) (if you haven't done so already).
 
