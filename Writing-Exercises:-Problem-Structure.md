@@ -16,7 +16,7 @@ The basic structure of a problem looks something like this (indents will be appr
 
 The exact elements that you use aren't important (they could be divs or paragraphs or something else entirely); all that matters is that they have the proper classes ("problem", "question", and "solution").
 
-When defining the various parts of the problem, it will be necessary to refer to refer to the variables you defined in the vars block. When defining the introduction, question, and solution, you can always refer to previously-defined variables with a `<var></var>` block; for the full list of formatting options (which are all available when defining the introduction and question), see the Formatting section of this wiki.
+When defining the various parts of the problem, it will be necessary to refer to the variables you defined in the vars block. When defining the introduction, question, and solution, you can always refer to previously-defined variables with a `<var></var>` block; for the full list of formatting options (which are all available when defining the introduction and question), see the Formatting section of this wiki.
 
 ### Note on `div class="problems"` and `p class="problem"`
 
