@@ -86,7 +86,7 @@ The above will create a number of squares on the page equal to the number of ite
 If you want more information about the contents of an array you can use:
 
 ```html
-<div data-each="someArray as value"><var>value</var>
+<div data-each="someArray as value"><var>value</var></div>
 ```
 
 ```html
