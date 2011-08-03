@@ -6,15 +6,13 @@ The team that's working on exercises lives in the ["Exercises" Hipchat chat room
 
 # Who's Working on What?
 
-The best way to keep track of what's being worked on is to, first, see [what exercises are flagged for porting](https://spreadsheets.google.com/spreadsheet/ccc?key=0AsgWawUKHSJldGlvX3RUX2FyMEpMdzdRRWlOLXg3TVE&hl=en_US&authkey=CJWi-LMM) in our Google Docs Spreadsheet.
+The best way to keep track of what's being worked on is to check out our [Google Docs Spreadsheet](https://spreadsheets.google.com/spreadsheet/ccc?key=0AsgWawUKHSJldGlvX3RUX2FyMEpMdzdRRWlOLXg3TVE&hl=en_US&authkey=CJWi-LMM).
 
 If you're interested in working on the code behind the framework, please make sure you [look at the issues in the Issue Tracker](https://github.com/Khan/khan-exercises/issues) and see who is working on what.
 
 Again, please be sure to actively communicate with everyone else so that we're aware of what's going on and so that there's no duplicate efforts.
 
 # Creating New Exercises
-
-After you've located an old exercise that you'd like to create from the [new exercise spreadsheet](https://spreadsheets0.google.com/spreadsheet/ccc?authkey=CJWi-LMM&key=0AsgWawUKHSJldGlvX3RUX2FyMEpMdzdRRWlOLXg3TVE&hl=en_US&authkey=CJWi-LMM#gid=8), and communicated as such to the rest of the team, you can begin to dig in to the code!
 
 To start, [create an account on Github](https://github.com/signup/free) (if you haven't done so already).
 
