@@ -40,21 +40,6 @@ Inside of a `<var>...</var>` you can refer to other variables that you've alread
 	<var id="DIST">AVG * TIME</var>
 ```
 
-### Unordered Lists
-
-Another common use case is for when you want to pick a random word. To do this you would use an unordered list instead of a var element.
-
-```html
-	<ul id="VEHICLE1">
-	    <li>bike</li>
-	    <li>bus</li>
-	    <li>camel</li>
-	    <li>elephant</li>
-	</ul>
-```
-
-This will give you a variable `VEHICLE1` that will contain one of the previously-specified words.
-
 ### Variable Constraints
 
 If you want to make sure certain conditions are met when choosing variables, add a `data-ensure` attribute to the vars block. For example, if you want to choose two variables such that the first is greater than the second, you can write:
