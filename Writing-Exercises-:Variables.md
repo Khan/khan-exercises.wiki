@@ -1,6 +1,6 @@
 # Variables
 
-Most mathematical problems that you generate will have some bit of random-ness to them (in order to make for an interesting, not-identical, problem). You can generate these values up-front so that you can re-use them again in your problems.
+Most mathematical problems that you generate will have some bit of randomness to them (in order to make for an interesting, not-identical, problem). You can generate these values up-front so that you can re-use them again in your problems.
 
 To start you'll want to populate some variables inside the `<div class="vars">...</div>`. Variables are typically defined by using a `<var>...</var>` element. You'll want to specify an ID for the var as that'll be the name that you'll refer to in the future. The content of a `<var>...</var>` block will be executed as JavaScript, with access to to all the [properties and methods provided by the JavaScript Math object](https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Math), as well as all the properties and methods defined in the modules which you have included.
 
@@ -76,6 +76,6 @@ There may also be cases where you want to make sure a certain condition is met w
   </div>
 ```
 
-If you can, place `data-ensure` elements as deep into the tree of elements as you can; that is, avoid placing `data-ensure` elements on large groups of variables if it's not necessary. Not all behavior can be achieved by placing `data-ensure` elements on single variables (for example, choosing A and B such that A < B will produced a skewed distribution if you only place the condition only when choosing B). The idea is to have no "wasted" computation inside `data-ensure` elements, since all thoes computations must be repeated each time the `data-ensure` fails.
+If you can, place `data-ensure` elements as deep into the tree of elements as you can; that is, avoid placing `data-ensure` elements on large groups of variables if it's not necessary. Not all behavior can be achieved by placing `data-ensure` elements on single variables (for example, choosing A and B such that A < B will produced a skewed distribution if you only place the condition only when choosing B). The idea is to have no "wasted" computation inside `data-ensure` elements, since all those computations must be repeated each time the `data-ensure` fails.
 
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
