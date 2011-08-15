@@ -97,6 +97,14 @@ This will create a number of divs that hold object values and key value pairs, r
 
 ##### Unwrapping
 
+```html
+<div data-unwrap>
+    <p>If this unwrapped div were in a hints block, then this paragraph would appear as the first hint.</p>
+    <p>This would be the second hint.</p>
+    <p>Unwrapping is handy in conjunction with data-if. For example, you might have a conditional to decide which hints to show, but you don't want to add a data-if to every single hint.</p>
+</div>
+```
+
 ##### Inheritance
 
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
