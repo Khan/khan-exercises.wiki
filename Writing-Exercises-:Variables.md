@@ -25,7 +25,7 @@ If your goal is to generate a random number, there are various options; you can 
 - `rand(num)` - Get a random integer in [0, num).
 - `randRange(min, max, count)` - Get a random integer between `min` and `max`, inclusive. If `count` is specified, will return an array of random integers in the range.
 - `randRangeWeighted(min, max, target, perc)` - Get a random integer between `min` and `max`, inclusive, with a `perc` chance of hitting `target` (which may or may not be in the range).
-- `randRangeExclude(min, max, excludes)` - Get a random integer between `min` and `max` that is never any of the values in the `excludes` array.
+- `randRangeExclude(min, max, excludes)` - Get a random integer between `min` and `max`, inclusive, that is never any of the values in the `excludes` array.
 - `randRangeNonZero(min, max)` - Get a random integer between `min` and `max` that is never zero.
 - `randFromArray(arr)` - Get a random member of `arr`.
 
