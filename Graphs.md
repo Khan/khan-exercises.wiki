@@ -2,3 +2,5 @@ You can include graphie and graphie-helpers to draw graphs. We're still working 
 
 * https://github.com/Khan/khan-exercises/blob/master/utils/graphie.js#L161
 * https://github.com/Khan/khan-exercises/blob/master/utils/graphie-helpers.js
+
+See also https://github.com/Khan/khan-exercises/wiki/Graphing-API
