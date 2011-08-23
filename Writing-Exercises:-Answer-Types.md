@@ -93,6 +93,7 @@ There are a few answer types available. You can specify what type of answer is e
 	```
 
 *	**line**
+
        Use this if the answer is a function, like 2(3x + 7)/5. Currently being developed, see the equation of a hyperbola for an example of use.
 
 *	**regex**
