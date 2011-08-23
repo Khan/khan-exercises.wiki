@@ -92,6 +92,9 @@ There are a few answer types available. You can specify what type of answer is e
 	</div>
 	```
 
+*	**line**
+       Use this if the answer is a function, like 2(3x + 7)/5. Currently being developed, see the equation of a hyperbola for an example of use.
+
 *	**regex**
 
 	Just what it sounds like. Omit the delimiting slashes but include `^` and `$` if appropriate. To match the four smilies `:)`, `;)`, `:P`, `;P`:
