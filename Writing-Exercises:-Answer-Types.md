@@ -119,4 +119,15 @@ There are a few answer types available. You can specify what type of answer is e
 
 	Answers are marked correct only if all of the parts are correct. Having a radio input as a part of an answer has not been tested. (You probably don't need more than one radio input, anyway.)
 
+	Since multiple-type answers can vary wildly in what they expect from the user, the framework won't show the predefined "acceptable answers," unlike with most of the default answer types. Instead, you should define your own examples inside the solution block to help the user answer properly:
+
+	```html
+	<div class="solution" data-type="multiple">
+	    <p><code>m</code> = <span class="sol" data-type="rational"><var>M</var></span></p>
+	    <p><code>b</code> = <span class="sol" data-type="rational"><var>B</var></span></p>
+	    <p class="example"><code>m</code> = a <em>simplified proper</em> fraction, like <code>3/5</code></p>
+	    <p class="example"><code>b</code> = a <em>simplified proper</em> fraction, like <code>2/5</code></p>
+	</div>
+	```
+
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
