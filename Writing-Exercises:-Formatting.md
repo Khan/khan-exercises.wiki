@@ -40,6 +40,43 @@ Additionally you can feel free to provide class names on the code block itself. 
 
 You can feel free to put formulas in your problems, questions, hints, solution, and even multiple choices.
 
+### Spin Blocks
+
+In addition to simply changing numbers or names between repeated iterations of the same word problems, it is also good practice to change words, phrases, sentences, or even paragraphs. Using `<spin>...</spin>` blocks allows you to denote alternate text for any of these using a very simple syntax.
+
+Simply enclose the text you want to denote alternate text for in curly brackets, `{...}`, and separate alternate text with the `|` character. Note that you can have more than one alternate version using multiple `|`, like so:
+
+```html
+<spin>I {am going|will go|want to go} to the store.</spin>
+```
+
+The above will randomly output one of the following sentences:
+
+```
+I am going to the store.
+I will go to the store.
+I want to go to the store.
+```
+
+You can even specify alternate text inside your alternate text, ad infinitum:
+
+```html
+<spin>Julian really likes {playing {chess|{ping pong|table tennis}}|dancing}.</spin>
+```
+
+Which would choose between the following sentences:
+
+```
+Julian really likes playing chess.
+Julian really likes playing ping pong.
+Julian really likes playing table tennis.
+Julian really likes dancing.
+```
+
+You can add irrelevant information which will only be shown some of the time like so `{irrelevent information|}`.
+
+Note that you are able to use `<var>...</var>` blocks inside of spin blocks as you would do so normally.
+
 ### Graphing
 
 We are currently transitioning to the new "graphie" library, which has some documentation on the [Graphing API page](https://github.com/Khan/khan-exercises/wiki/Graphing-API).
