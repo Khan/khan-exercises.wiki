@@ -61,15 +61,15 @@ I want to go to the store.
 You can even specify alternate text inside your alternate text, ad infinitum:
 
 ```html
-<spin>Julian really likes {playing {chess|{ping pong|table tennis}}|dancing}.</spin>
+<spin>Julian really likes {playing {chess|{ping pong|table tennis} in his basement.}|dancing}.</spin>
 ```
 
 Which would choose between the following sentences:
 
 ```
 Julian really likes playing chess.
-Julian really likes playing ping pong.
-Julian really likes playing table tennis.
+Julian really likes playing ping pong in his basement.
+Julian really likes playing table tennis in his basement.
 Julian really likes dancing.
 ```
 
