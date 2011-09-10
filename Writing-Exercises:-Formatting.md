@@ -77,6 +77,12 @@ You can add irrelevant information which will only be shown some of the time lik
 
 Note that you are able to use `<var>...</var>` blocks inside of spin blocks as you would do so normally.
 
+You can use the `spin()` function to assign the value of a "spin" to a variable like so:
+
+```html
+<var id="VAR_NAME">spin( "Marc{ia|os} is awesome!" )</var>
+```
+
 ### Graphing
 
 We are currently transitioning to the new "graphie" library, which has some documentation on the [Graphing API page](https://github.com/Khan/khan-exercises/wiki/Graphing-API).
