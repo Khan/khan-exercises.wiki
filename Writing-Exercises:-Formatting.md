@@ -77,7 +77,7 @@ You can add irrelevant information which will only be shown some of the time lik
 
 Note that you are able to use `<var>...</var>` blocks inside of spin blocks as you would do so normally.
 
-You can use the `spin()` function to assign the value of a "spin" to a variable like so:
+Finally, if you want to assign the value of a "spin" to a variable you can do it with the  `spin()` function like this:
 
 ```html
 <var id="VAR_NAME">spin( "Marc{ia|os} is awesome!" )</var>
