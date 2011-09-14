@@ -2,7 +2,7 @@
 
 There are a few answer types available. You can specify what type of answer is expected by using the `data-type` attribute on the `.solution` element.
 
-*	**text** (default)
+*	**text** ()
 
 	This is the default form. It compares the answer strings literally; no numerical interpretation is done at all (e.g., `1.0` would not be marked correct if the answer was `1`, even though they're numerically equal). The only text transformation is to strip leading and trailing whitespace before comparison.
 
@@ -64,7 +64,7 @@ There are a few answer types available. You can specify what type of answer is e
 	</ul>
 	```
 
-*	**decimal**
+*	**decimal**(decimal)
 
 	Just like **text** except it compares numerical equality. With `decimal`, `1.0` is the same as `1` is the same as `1`, but no other evaluation is done so fractions and the like don't work.
 
