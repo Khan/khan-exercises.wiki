@@ -40,14 +40,14 @@ Additionally you can feel free to provide class names on the code block itself. 
 
 You can feel free to put formulas in your problems, questions, hints, solution, and even multiple choices.
 
-### Spin Blocks
+### Spin
 
-In addition to simply changing numbers or names between repeated iterations of the same word problems, it is also good practice to change words, phrases, sentences, or even paragraphs. Using `<spin>...</spin>` blocks allows you to denote alternate text for any of these using a very simple syntax.
+In addition to simply changing numbers or names between repeated iterations of the same word problems, it is also good practice to change words, phrases, sentences, or even paragraphs. Using <i>spin</i> allows you to denote alternate text for any of these using a very simple syntax.
 
 Simply enclose the text you want to denote alternate text for in curly brackets, `{...}`, and separate alternate text with the `|` character. Note that you can have more than one alternate version using multiple `|`, like so:
 
 ```html
-<spin>I {am going|will go|want to go} to the store.</spin>
+<div class="spin">I {am going|will go|want to go} to the store.</div>
 ```
 
 The above will randomly output one of the following sentences:
@@ -61,7 +61,7 @@ I want to go to the store.
 You can even specify alternate text inside your alternate text, ad infinitum:
 
 ```html
-<spin>Julian really likes {playing {chess|{ping pong|table tennis} in his basement.}|dancing}.</spin>
+<p class="spin">Julian really likes {playing {chess|{ping pong|table tennis} in his basement.}|dancing}.</p>
 ```
 
 Which would choose between the following sentences:
@@ -75,7 +75,7 @@ Julian really likes dancing.
 
 You can add irrelevant information which will only be shown some of the time like so `{irrelevent information|}`.
 
-Note that you are able to use `<var>...</var>` blocks inside of spin blocks as you would do so normally.
+Note that you are able to use `<var>...</var>` blocks alongside spin as you would do so normally.
 
 Finally, if you want to assign the value of a "spin" to a variable you can do it with the  `spin()` function like this:
 
