@@ -7,4 +7,5 @@
 * [Multiple Problem Structure] (https://github.com/Khan/khan-exercises/wiki/Writing-exercises:-Multiple-Problem-Structure)
 * [Formatting] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Formatting)
 * [Graphs] (https://github.com/Khan/khan-exercises/wiki/Graphs)
+* [Geometry] (https://github.com/Khan/khan-exercises/wiki/Geometry)
 * [Summative Exercises] (https://github.com/Khan/khan-exercises/wiki/Summative-exercises)
