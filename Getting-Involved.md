@@ -6,7 +6,7 @@ The team that's working on exercises lives in the ["Exercises" Hipchat chat room
 
 # Who's Working on What?
 
-The best way to keep track of what's being worked on is to check out our [Google Docs Spreadsheet](https://spreadsheets.google.com/spreadsheet/ccc?key=0AsgWawUKHSJldGlvX3RUX2FyMEpMdzdRRWlOLXg3TVE&hl=en_US&authkey=CJWi-LMM).
+The best way to keep track of what's being worked on is to check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab). We used to use this [Google Docs Spreadsheet](https://spreadsheets.google.com/spreadsheet/ccc?key=0AsgWawUKHSJldGlvX3RUX2FyMEpMdzdRRWlOLXg3TVE&hl=en_US&authkey=CJWi-LMM).
 
 If you're interested in working on the code behind the framework, please make sure you [look at the issues in the Issue Tracker](https://github.com/Khan/khan-exercises/issues) and see who is working on what.
 
