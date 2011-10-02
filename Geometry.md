@@ -5,44 +5,34 @@ That gives you two classes you can use, Triangle and Quadrilateral. Their code i
 
 ###Triangle 
 
-Triangle( center, angles, scale, labels, points )
+- `Triangle( center, angles, scale, labels, points )`
 
-Center 
 
-Useful Triangle/Quadrilateral methods:
+###Useful Triangle/Quadrilateral methods:
 
-draw():
-Renders the triangle inside graphie
+- `draw()` - Renders the triangle inside graphie
 
-drawLabels():
-Renders the labels inside graphie
+- `drawLabels()` - Renders the labels inside graphie
 
-The following are only implemented for triangles atm
-boxOut( pol, amount, type )
-If the triangle intersects the given polygon, it will translate by the given amount until no longer so. Useful for putting multiple shapes on screen an making sure they do not overlap. Also useful for making sure the triangle fits inside graphie bounds
+- `boxOut( pol, amount, type )` - If the triangle intersects the given polygon, it will translate by the given amount until no longer so. Useful for putting multiple shapes on screen an making sure they do not overlap. Also useful for making sure the triangle fits inside graphie bounds
 
-rotate( amount )
-Rotate the triangle by the given amount in degrees
+- `rotate( amount )` - Rotate the triangle by the given amount in degrees
 
-translate( [x, y ] )
-Translate the triangle by the given point
+- `translate( [x, y ] )` - Translate the triangle by the given point
 
-Various helper methods
+###Various helper methods
 
-lineLength( line )
+- `lineLength( line )`
 
-dotProduct( a,b )
+- `dotProduct( a,b )`
 
-isPointOnLineSegment( line, point, precision )
+- `isPointOnLineSegment( line, point, precision )`
 
-findPointsOnLine( line, [ points ] ) 
-Returns an array of all the points that were on the given line
+- `findPointsOnLine( line, [ points ] )` - Returns an array of all the points that were on the given line
 
-areIntersecting( polygon1, polygon2)
-Only works for convex polygons
+- `areIntersecting( polygon1, polygon2 ) - Only works for convex polygons
 
-findIntersection( line1, line2 ) 
-Returns an array with [ x, y, boolean which says whether the intersection is inside  
+- `findIntersection( line1, line2 )` -Returns an array with [ x, y, boolean which says whether the intersection is inside  
 
 
  
