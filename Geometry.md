@@ -3,7 +3,7 @@ In order to create geometry shapes you need to include graphie-geometry.
 That gives you two classes you can use, Triangle and Quadrilateral. Their code is currently separate, but they will soon be combined. At the moment Quadrilateral lacks some features of Triangles.
 
 
-Triangle 
+###Triangle 
 
 Triangle( center, angles, scale, labels, points )
 
