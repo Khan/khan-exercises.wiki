@@ -30,7 +30,7 @@ That gives you two classes you can use, Triangle and Quadrilateral. Their code i
 
 - `findPointsOnLine( line, [ points ] )` - Returns an array of all the points that were on the given line
 
-- `areIntersecting( polygon1, polygon2 ) - Only works for convex polygons
+- `areIntersecting( polygon1, polygon2 )` - Only works for convex polygons
 
 - `findIntersection( line1, line2 )` -Returns an array with [ x, y, boolean which says whether the intersection is inside  
 
