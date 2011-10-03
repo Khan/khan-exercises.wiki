@@ -1,1 +1,3 @@
-Test
+[sandcastle](https://github.com/Khan/sandcastle) is a tool that allows anyone to test pull requests or to inspect various branches of `Khan/khan-exercises` from their browser. You can find it at [sandcastle.khanacademy.org](http://sandcastle.khanacademy.org).
+
+To ensure that your pull request gets looked at as quickly as possible please find your pull request on sandcastle and add it as a comment on your pull request. This will allow us to quickly test your pull request and either accept it or give you more feedback.
