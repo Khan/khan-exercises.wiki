@@ -1,5 +1,9 @@
 So you want to get involved with the creation of new exercises? Awesome! We're very early in the process and the framework is being updated nearly every day so it's important to keep in active communication with everyone else.
 
+# Testing Exercises
+
+You may want to start out by helping us [test our exercises](https://github.com/Khan/khan-exercises/wiki/Testing-Exercises) to get a deeper understanding of our framework and our existing exercises.
+
 # Communication
 
 The team that's working on exercises lives in the ["Exercises" Hipchat chat room](http://www.hipchat.com/g2m3UVDtY). We're in there most of the time and always read the backlogs - it's, by far, the best way to keep in communication with everyone else.
@@ -10,7 +14,7 @@ The best way to keep track of what's being worked on is to check out our [Trello
 
 If you're interested in working on the code behind the framework, please make sure you [look at the issues in the Issue Tracker](https://github.com/Khan/khan-exercises/issues) and see who is working on what.
 
-Again, please be sure to actively communicate with everyone else so that we're aware of what's going on and so that there's no duplicate efforts.
+Again, please be sure to actively communicate with everyone else so that we're aware of what's going on and so that there's no duplicate efforts. 
 
 # Creating New Exercises
 
