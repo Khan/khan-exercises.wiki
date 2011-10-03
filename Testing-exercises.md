@@ -1,4 +1,4 @@
-The best way to help keep our exercises bug free is to go through our [issues in the Issue Tracker]((https://github.com/Khan/khan-exercises/issues).
+The best way to help keep our exercises bug free is to go through our [issues in the Issue Tracker](https://github.com/Khan/khan-exercises/issues).
 
 Most issues have a link that you can use to test the exercise from your browser. For every issue that you review, please take note of the following:
 
