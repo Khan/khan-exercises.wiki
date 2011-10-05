@@ -14,7 +14,7 @@ The best way to keep track of what's being worked on is to check out our [Trello
 
 If you're interested in working on the code behind the framework, please make sure you [look at the issues in the Issue Tracker](https://github.com/Khan/khan-exercises/issues) and see who is working on what.
 
-Again, please be sure to actively communicate with everyone else so that we're aware of what's going on and so that there's no duplicate efforts. 
+Again, please be sure to actively communicate with everyone else so that we're aware of what's going on and so that there's no duplication of effort. 
 
 # Creating New Exercises
 
