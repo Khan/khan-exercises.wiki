@@ -52,6 +52,6 @@ Labeling triangles and quadrilateral is done by setting the labels property of t
 Useful functions are mergeArray and clearArray.
 Using clearArray we can easily randomize labels and problems. Lets say variable ANGLE denotes which angle the user should solve for. ``{ 'angles' = clearArray( ["?", "?", "?" ], [ ANGLE ] ) }``, gives us ``[ "?", "","" ]`` if ANGLE is 0, so we print the question mark only on the first angle.
 
-Another example: ``mergeArray( clearArray( [ "x", "x", "x" ], [ ANGLE ] ), ["a","b","c" ] )``, where ANGLE is 1, gives array [ "a", "x", "c" ].
+Another example: ``mergeArray( clearArray( [ "x", "x", "x" ], [ ANGLE ] ), ["a","b","c" ] )``, where ANGLE is 1, gives array ``[ "a", "x", "c" ]``.
 
  
