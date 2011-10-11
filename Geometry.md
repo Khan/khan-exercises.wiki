@@ -2,10 +2,12 @@ In order to create geometry shapes you need to include graphie-geometry.
 
 There are two classes you can use, Triangle and Quadrilateral. 
 
+
+
 ###Triangle 
 
 - `Triangle( center, angles, scale, labels, points )`
-
+Normally when creating a triangle you would not specify points. If you specify points center, angles, and scale are ignored and instead of calculating a new triangle, a triangle is constructed from points already on the screen. Very useful, as you can for example create a Parallelogram, and then use the points constructor to create two opposite triangles and then label them, thereby easily labeling the diagonal and bisected angles as well.
 
 ###Useful Triangle/Quadrilateral methods:
 
