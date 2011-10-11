@@ -47,7 +47,7 @@ There are two classes you can use, Triangle and Quadrilateral.
 
 
 ###Labels
-Labeling triangles and quadrilateral is done by setting the labels property of the object and calling drawLabels(). Labels is an object with possible properties of 'name', 'angles', 'sides', 'points'. All of those except name are arrays with the values to be printed. For example ``sampleTriangle.labels = { 'angles' = [ 30, 60, 90 ] }``
+Labeling triangles and quadrilaterals is done by setting the labels property of the object and calling drawLabels(). Labels is an object with possible properties of 'name', 'angles', 'sides', 'points'. All of those except name are arrays with the values to be printed. For example ``sampleTriangle.labels = { 'angles' = [ 30, 60, 90 ] }``
 
 Useful functions are mergeArray and clearArray.
 Using clearArray we can easily randomize labels and problems. Lets say variable ANGLE denotes which angle the user should solve for. ``{ 'angles' = clearArray( ["?", "?", "?" ], [ ANGLE ] ) }``, gives us ``[ "?", "","" ]`` if ANGLE is 0, so we print the question mark only on the first angle.
