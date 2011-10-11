@@ -45,7 +45,7 @@ There are two classes you can use, Triangle and Quadrilateral.
 
 - `mergeArray( arr1, arr2 )` - Puts element from arr2 into arr1 if element in arr1 is ""
 
-For example mergeArray(clearArray( [ "x", "x", "x" ], [ ANGLE ] ), ["a","b","c" ] ), where ANGLE is 1, gives labels for a triangle [ "a", "x", "c" ]¬
+For example ``mergeArray(clearArray( [ "x", "x", "x" ], [ ANGLE ] ), ["a","b","c" ] )``, where ANGLE is 1, gives labels for a triangle [ "a", "x", "c" ]¬
 
 
  
