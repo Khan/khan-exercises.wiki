@@ -1,7 +1,6 @@
 In order to create geometry shapes you need to include graphie-geometry.
 
-That gives you two classes you can use, Triangle and Quadrilateral. Their code is currently separate, but they will soon be combined. At the moment Quadrilateral lacks some features of Triangles.
-
+There are two classes you can use, Triangle and Quadrilateral. 
 
 ###Triangle 
 
@@ -32,7 +31,21 @@ That gives you two classes you can use, Triangle and Quadrilateral. Their code i
 
 - `areIntersecting( polygon1, polygon2 )` - Only works for convex polygons
 
-- `findIntersection( line1, line2 )` -Returns an array with [ x, y, boolean which says whether the intersection is inside  
+- `findIntersection( line1, line2 )` - Returns an intersection of two lines, and whether that point is inside both line segments¬
+
+- `checkDuplicate( arr, el )` - Checks whether there are duplicate points in an array¬
+
+- `pointLineDistance( p, l )`
+
+- `reflectPoint( l, p )` - Reflects a point p over line l
+
+- `linePathIntersection( l, p )` - Returns an array of points where a path intersects a line
+
+- `clearArray( array, indices )` - Return an array that only keeps elements with specified indices and makes all others ""
+
+- `mergeArray( arr1, arr2 )` - Puts element from arr2 into arr1 if element in arr1 is ""
+
+For example mergeArray(clearArray( [ "x", "x", "x" ], [ ANGLE ] ), ["a","b","c" ] ), where ANGLE is 1, gives labels for a triangle [ "a", "x", "c" ]¬
 
 
  
