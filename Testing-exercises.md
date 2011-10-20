@@ -6,3 +6,5 @@ Most issues have a link that you can use to test the exercise from your browser.
 * If the issue is describing an actual bug you can leave a comment saying as such, comment about the source of the bug, or submit a [pull request](http://help.github.com/send-pull-requests/) to fix the bug yourself.
 
 Note that you can append `&debug` to the end of the exercise URL (ex: `addition_1.html?seed=144&problem=0&debug`) to see the values of the variables used in the problem.
+
+wiki
