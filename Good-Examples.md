@@ -12,9 +12,9 @@
 * http://www.khanacademy.org/exercises?exid=multiplication_4
 * http://www.khanacademy.org/exercises?exid=distributive_property
 
-## Exploratory and interactive, involves plotting functions with graphie
-* http://www.khanacademy.org/exercises?exid=derivative_intuition
+## Exploratory + interactive + graphie to plot functions
 * http://www.khanacademy.org/exercises?exid=unit_circle
+* http://www.khanacademy.org/exercises?exid=derivative_intuition
 
 ## Different
 * http://www.khanacademy.org/exercises?exid=telling_time
