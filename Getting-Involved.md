@@ -1,14 +1,14 @@
 So you want to get involved with the creation of new exercises? Awesome! Play around with [the exercises on the knowledge map](http://www.khanacademy.org/exercisedashboard) to get a sense of what's there and what's missing. You can find a diverse list of good exercises [here](https://github.com/Khan/khan-exercises/wiki/Good-Examples). In true Khan Academy fashion, Sal and Marcia made [a few videos](http://vimeo.com/album/1688597) on how to make exercises, and the best way to learn is to try it out yourself. :)
 
-# What should I work on?
+## What should I work on?
 
-Check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab) and pick a card with a green label. These cards are nicely scoped tasks to help you get acquainted with our code while improving our exercises.
+Check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab) and pick a card with a green label. These cards are nicely scoped tasks to help you get acquainted with the code while improving our exercises.
 
-# Where is everybody?
+## Where is everybody?
 
 Come hang out with us in our [public chat room](http://www.hipchat.com/g2m3UVDtY)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work. If you'd like to do one of the tasks listed on Trello, let us know.
 
-# How do I share my work with the 3.5 million monthly unique users on Khan Academy?
+## How do I share my work with millions of Khan Academy users?
 
 To start, [create an account on Github](https://github.com/signup/free) (if you haven't done so already).
 
@@ -20,7 +20,7 @@ After you pulled the code, make sure that you serve the files from some sort of 
 
 After your new branch has been pushed to your repository you can now send a [pull request](http://help.github.com/pull-requests/). Be sure to reference the bug(s) that you're fixing in the commit messages and in the pull request description (this helps us to track the changes easier). Once you've submitted the pull request, you will be able to see it in our [sandcastle](http://sandcastle.khanacademy.org/), which you can learn more about [here](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-sandcastle).
 
-# Best Practices
+## Best Practices
 
 * Make sure you include as little JavaScript code inside your exercises as possible. Try to strip out un-needed methods and move extraneous (but reusable) code into the utility modules (located in `utils/`).
 * Be sure to use good code formatting when writing your script. We tend to follow the [jQuery Core Styling Guidelines](http://docs.jquery.com/JQuery_Core_Style_Guidelines).
