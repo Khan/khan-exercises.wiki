@@ -10,4 +10,3 @@
 * [Graphs] (https://github.com/Khan/khan-exercises/wiki/Graphs)
 * [Geometry] (https://github.com/Khan/khan-exercises/wiki/Geometry)
 * [Summative Exercises] (https://github.com/Khan/khan-exercises/wiki/Summative-exercises)
-* [sandcastle] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-sandcastle)
