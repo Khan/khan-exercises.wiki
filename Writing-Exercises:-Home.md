@@ -1,3 +1,4 @@
+* [Good examples and useful tips](https://github.com/Khan/khan-exercises/wiki/Good-examples-and-pro-tips)
 * [Introduction](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Introduction)
 * [Modules] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Modules)
 * [Variables] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises-:Variables)
