@@ -22,13 +22,14 @@ Since the content of `<var>...</var>` blocks is executed as JavaScript, you also
 
 If your goal is to generate a random number, there are various options; you can use Math's `random()`, or one of the following methods defined in the `math.js` module (which should be included in all exercises):
 
-- `rand(num)` - Get a random integer in [0, num).
-- `randRange(min, max, count)` - Get a random integer between `min` and `max`, inclusive. If `count` is specified, will return an array of random integers in the range.
-- `randRangeWeighted(min, max, target, perc)` - Get a random integer between `min` and `max`, inclusive, with a `perc` chance of hitting `target` (which may or may not be in the range).
-- `randRangeExclude(min, max, excludes)` - Get a random integer between `min` and `max`, inclusive, that is never any of the values in the `excludes` array.
-- `randRangeWeightedExclude(min, max, target, perc, excludes)` - Get a random integer between `min` and `max`, inclusive, with a `perc` chance of hitting `target` (which may or may not be in the range). It will never return any of the values in the `excludes` array.
-- `randRangeNonZero(min, max)` - Get a random integer between `min` and `max` that is never zero.
-- `randFromArray(arr)` - Get a random member of `arr`.
+- `randRange( min, max )` - Get a random integer in [min, max].
+- `randRange( min, max, count )` - Get a random integer between `min` and `max`, inclusive. If `count` is specified, will return an array of random integers in the range.
+- `randRangeWeighted( min, max, target, perc )` - Get a random integer between `min` and `max`, inclusive, with a `perc` chance of hitting `target` (which may or may not be in the range).
+- `randRangeExclude( min, max, excludes )` - Get a random integer between `min` and `max`, inclusive, that is never any of the values in the `excludes` array.
+- `randRangeWeightedExclude( min, max, target, perc, excludes )` - Get a random integer between `min` and `max`, inclusive, with a `perc` chance of hitting `target` (which may or may not be in the range). It will never return any of the values in the `excludes` array.
+- `randRangeNonZero( min, max )` - Get a random integer between `min` and `max` that is never zero.
+- `randFromArray( arr )` - Get a random member of `arr`.
+- `shuffle( arr )` - Returns a copy of `arr`, shuffled.
 
 ### Variable Reference
 
