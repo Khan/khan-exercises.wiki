@@ -28,7 +28,7 @@ If that doesn't work, an alternative is this:
 * Use this command to obtain qunit
 
 ```shell
-git clone http://github.com/jquery/qunit"
+git clone http://github.com/jquery/qunit
 ```
 
 * cd into test and make a symbolic link to the qunit directory
