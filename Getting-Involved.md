@@ -6,7 +6,7 @@ Check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775
 
 # Where is everybody?
 
-If you want to call a card, let us know! Come hang out with us in our [public chat room](http://www.hipchat.com/g2m3UVDtY)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work.
+Come hang out with us in our [public chat room](http://www.hipchat.com/g2m3UVDtY)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work. If you'd like to do one of the tasks listed on Trello, let us know.
 
 # How do I share my work with the 3.5 million monthly unique users on Khan Academy?
 
