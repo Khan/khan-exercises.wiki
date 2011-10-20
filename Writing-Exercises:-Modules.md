@@ -5,7 +5,8 @@ Depending upon the type of exercise that you're writing you'll likely need to lo
 There are an ever-increasing number of modules (you can find them in the `utils/` directory) but the ones that you'll most-likely need are:
 
 - `math` (for math-related formulas and utility methods)
-- `graphie` (for rendering graphs and charts)
+- `math-format` (often used for formatting fractions)
+- `graphie` (for everything from drawing geometric shapes to plotting functions)
 - `word-problems` (for word problems)
 
 There are also utils for angles, calculus, exponents, kinematics, probability, etc.  
