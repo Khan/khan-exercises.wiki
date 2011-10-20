@@ -46,6 +46,6 @@ Different pages of this wiki will go into more details of each section. The basi
 
 You can copy this markup into an HTML file and start building an exercise right away.
 
-Add `?debug` to any exercise URL to conjure a useful debug info panel.
+Add `?debug` to any exercise URL to conjure a useful debug info panel. You can also type "h" to reveal the next hint.
 
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
