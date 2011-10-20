@@ -31,8 +31,9 @@ If that doesn't work, an alternative is this:
 git clone http://github.com/jquery/qunit
 ```
 
-* cd into test and make a symbolic link to the qunit directory
+* cd into khan-exercises/test and make a symbolic link to the qunit directory
 
 ```shell
+cd khan-exercises/test
 ln -s ../../qunit qunit
 ```
