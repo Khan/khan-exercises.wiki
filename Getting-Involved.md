@@ -4,6 +4,10 @@ So you want to get involved with the creation of new exercises? Awesome! Play ar
 
 Check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab) and pick a card with a green label. These cards are nicely scoped tasks to help you get acquainted with the code while improving our exercises.
 
+Have you tried fixing any bugs in our [issue tracker](https://github.com/Khan/khan-exercises/issues)? There is a monstrous number of open issues, but fortunately most of them are not real bugs. You can click the link provided to open sandcastle up to the exact same problem that the user was facing. If you use Chrome, check out [this Chrome extension](https://github.com/marcia/sesame) that opens the same problem locally when you type the letter "o"!
+
+Please comment on the issue to say whether it is an invalid or valid issue, what the underlying problem might be, or even submit a [pull request](http://help.github.com/send-pull-requests/) to fix it!
+
 ## Where is everybody?
 
 Come hang out with us in our [public chat room](http://www.hipchat.com/g2m3UVDtY)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work. If you'd like to do one of the tasks listed on Trello, let us know.
