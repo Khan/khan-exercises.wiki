@@ -22,7 +22,7 @@ Before you write any code be sure to create a new branch in your repository in w
 
 After you pulled the code, make sure that you serve the files from some sort of a server: "cd khan-exercises" "python -m SimpleHTTPServer" works well enough.
 
-After your new branch has been pushed to your repository you can now send a [pull request](http://help.github.com/pull-requests/). Be sure to reference the bug(s) that you're fixing in the commit messages and in the pull request description (this helps us to track the changes easier).
+After your new branch has been pushed to your repository you can now send a [pull request](http://help.github.com/pull-requests/). Be sure to reference the bug(s) that you're fixing in the commit messages and in the pull request description (this helps us to track the changes easier). Once you've submitted the pull request, you will be able to see it in our [sandcastle](http://sandcastle.khanacademy.org/), which you can learn more about [here](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-sandcastle).
 
 # Best Practices
 
