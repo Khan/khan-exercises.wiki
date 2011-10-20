@@ -1,14 +1,14 @@
 So you want to get involved with the creation of new exercises? Awesome! Play around with [the exercises on the knowledge map](http://www.khanacademy.org/exercisedashboard) to get a sense of what's there and what's missing. You can find a diverse list of good exercises [here](https://github.com/Khan/khan-exercises/wiki/Good-Examples). In true Khan Academy fashion, Sal and Marcia made [a few videos](http://vimeo.com/album/1688597) on how to make exercises, and the best way to learn is to try it out yourself. :)
 
-# Communication
+# What should I work on?
 
-Come hang out with us in our [public chat room](http://www.hipchat.com/g2m3UVDtY)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work.
+Check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab) and pick a card with a green label. These cards are nicely scoped tasks to help you get acquainted with our code while improving our exercises.
 
-# Who's Working on What?
+# Where is everybody?
 
-If you want a quick high level view on who is working on what, check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab). We used to use this [Google Docs Spreadsheet](https://spreadsheets.google.com/spreadsheet/ccc?key=0AsgWawUKHSJldGlvX3RUX2FyMEpMdzdRRWlOLXg3TVE&hl=en_US&authkey=CJWi-LMM).
+If you want to call a card, let us know! Come hang out with us in our [public chat room](http://www.hipchat.com/g2m3UVDtY)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work.
 
-# Creating New Exercises
+# How do I share my work with the 3.5 million monthly unique users on Khan Academy?
 
 To start, [create an account on Github](https://github.com/signup/free) (if you haven't done so already).
 
