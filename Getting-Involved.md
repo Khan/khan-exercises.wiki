@@ -27,4 +27,4 @@ After your new branch has been pushed to your repository you can now send a [pul
 * Convert exercises from multiple choice to free answer where possible.
 * Focus on both question and hint clarity. Exercises do not have to match relevant videos' content word for word, but they should be on par in terms of quality.
 
-[Learn more about writing exercises](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
+Go [learn more about an exercise's components](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
