@@ -3,9 +3,6 @@ To test exercises, you need to also have the [QUnit testing Framework](http://do
 * khan-exercises/test has regression tests for exercises
 * khan-exercises/utils/test has unit tests for utility functions
 
-You can cd to the same parent directory that you downloaded khan-exercises into, and use this command to obtain qunit
-
-git clone http://github.com/jquery/qunit"
 
 ## setting up qunit:
 
@@ -23,4 +20,19 @@ remote: Total 1408 (delta 636), reused 1253 (delta 495)
 Receiving objects: 100% (1408/1408), 228.73 KiB | 215 KiB/s, done.
 Resolving deltas: 100% (636/636), done.
 Submodule path 'test/qunit': checked out 'bd6a75e29e97576f12bed0c6d8f949d7bafcd9d7'
+```
+
+If that doesn't work, an alternative is this:
+
+* cd to the same parent directory that you downloaded khan-exercises into
+* Use this command to obtain qunit
+
+```shell
+git clone http://github.com/jquery/qunit"
+```
+
+* cd into test and make a symbolic link to the qunit directory
+
+```shell
+ln -s ../../qunit qunit
 ```
