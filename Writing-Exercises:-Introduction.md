@@ -8,10 +8,11 @@ Exercises are designed to be contained within a single HTML file.
 
 In brief, every exercise should have the following areas:
 
-- `Header` which includes importing utilities, naming the exercise, and describing the exercise
-- `Vars Section` which declares all variables to be used later
-- `Problem Section` which includes the question and the solution
-- `Hint Section` which includes hints on how to solve the problem
+- `head` which includes importing utilities and the exercise title
+- `div.exercise` which contains everything else to do with the exercise
+- `div.vars` which declares all variables to be used later
+- `div.problems` which includes all possible problems
+- `div.hints` which includes hints on how to solve the problem
 
 Different pages of this wiki will go into more details of each section. The basic layout for a single, simple exercise can be found below.
 
