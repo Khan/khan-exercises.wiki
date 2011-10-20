@@ -1,10 +1,5 @@
-The best way to help keep our exercises bug free is to go through our [issues in the Issue Tracker](https://github.com/Khan/khan-exercises/issues).
+Have you tried fixing any bugs in our [issue tracker](https://github.com/Khan/khan-exercises/issues)? There is a monstrous number of open issues, but fortunately most of them are not real bugs. You can click the link provided to open sandcastle up to the exact same problem that the user was facing. If you use Chrome, check out [this Chrome extension](https://github.com/marcia/sesame) that opens the same problem locally when you type the letter "o"!
 
-Most issues have a link that you can use to test the exercise from your browser. For every issue that you review, please take note of the following:
+Please comment on the issue to say whether it is an invalid or valid issue, what the underlying problem might be, or even submit a [pull request](http://help.github.com/send-pull-requests/) to fix it!
 
-* Many of the issues are not bugs, and are the result of the user misunderstanding the question, or a calculation error. If the problem needs to be clarified feel free to leave a comment with suggestions.
-* If the issue is describing an actual bug you can leave a comment saying as such, comment about the source of the bug, or submit a [pull request](http://help.github.com/send-pull-requests/) to fix the bug yourself.
-
-Note that you can append `&debug` to the end of the exercise URL (ex: `addition_1.html?seed=144&problem=0&debug`) to see the values of the variables used in the problem.
-
-wiki
+Note that you can append `&debug` to the end of the exercise URL (ex: `addition_1.html?seed=144&problem=0&debug`) to see the values of the variables used in the problem. In this special `debug` mode, you can type "h" to reveal the next hint.
