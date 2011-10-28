@@ -16,7 +16,7 @@ To start, [create an account on Github](https://github.com/signup/free) (if you 
 
 Create a fork of the [Khan Exercise Framework](https://github.com/khan/khan-exercises) ([More details of forking](http://help.github.com/forking/)).
 
-Before you write any code be sure to create a new branch in your repository in which all the changes will be committed. More details about Git branches can be found in the [Pro Git chapter on branches](http://progit.org/book/ch3-1.html) and in the chapter on [remote branches](http://progit.org/book/ch3-5.html).
+Before you write any code, be sure to create a new branch in your repository in which all the changes will be committed. More details about Git branches can be found in the [Pro Git chapter on branches](http://progit.org/book/ch3-1.html) and in the chapter on [remote branches](http://progit.org/book/ch3-5.html).
 
 After you pulled the code, make sure that you serve the files from some sort of a server:
 
