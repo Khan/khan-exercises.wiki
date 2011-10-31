@@ -11,6 +11,10 @@ There are an ever-increasing number of modules (you can find them in the `utils/
 
 There are also utils for angles, calculus, exponents, kinematics, probability, etc.  
 
+We just started working on [documenting all of the utility functions] (https://github.com/Khan/khan-exercises/wiki/Utility-Module-Reference). A great way to help out *and* become more familiar
+with the modules is to help us expand the documentation by editing the reference wiki. Feel free to adjust
+formatting, re-organize, whatever makes it easier for everyone to find the utility modules they need.
+
 ```html
 <!DOCTYPE html>
 <html data-require="math word-problems"> <!-- Your modules go on this line... -->
