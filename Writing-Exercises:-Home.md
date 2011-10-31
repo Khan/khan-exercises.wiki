@@ -10,3 +10,4 @@
 * [Graphs] (https://github.com/Khan/khan-exercises/wiki/Graphs)
 * [Geometry] (https://github.com/Khan/khan-exercises/wiki/Geometry)
 * [Summative Exercises] (https://github.com/Khan/khan-exercises/wiki/Summative-exercises)
+* [Utility Module Reference] (https://github.com/Khan/khan-exercises/wiki/Utility-Module-Reference)
