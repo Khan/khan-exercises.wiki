@@ -23,7 +23,7 @@ Creates a graph object with two parallel lines based on the coordinates of the "
 
 ## Unasked Questions
 
-* How do I draw 3D figures as in the "[Solid Geometry](http://www.khanacademy.org/exercises?exid=solid_geometry)" exercise?
+### How do I draw 3D figures as in the "[Solid Geometry](http://www.khanacademy.org/exercises?exid=solid_geometry)" exercise?
 
 Those figures are drawn "manually" using the tools from graphie.js; specifically, path() and arc(). Here is the code used in that exercise to draw a "cube":
 
