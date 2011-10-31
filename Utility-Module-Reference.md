@@ -169,7 +169,7 @@
 
 `plus`
 
-`randomVar`
+`randVar`
 
 > Returns a random algebraic variable (such as "x", or "y" ) to use in expressions.
 
