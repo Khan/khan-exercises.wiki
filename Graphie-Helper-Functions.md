@@ -13,8 +13,8 @@ Produces a single row of blocks which may be divided into several sections and c
 
 Creates a graph object with two parallel lines based on the coordinates of the "lower" line which begins at (x1, y1) and ends at (x2, y2). The second line will be placed parallel to the first at "distance" units above it. These must be explicitly drawn using the graph.pl.draw() command. To add a line which intersects both, use `graph.pl.drawTransverse( angle )`, **but you must include the `angles` module to do so**. Note that the `angle` here is drawn from the horizontal, not from the drawn lines (in the case that you are not drawing them horizontally).
 
-    init({ range: [ -1, 11 ], [ -1, 4 ] ] });
-    graph.pl = new ParallelLines( 0, 0, 10, 0, 3 );
+    init({ range: [ [ -1, 11 ], [ -1, 3 ] ] });
+    graph.pl = new ParallelLines( 0, 0, 10, 0, 1 );
     graph.pl.draw();
     graph.pl.drawTransverse( 45 );
 
