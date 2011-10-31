@@ -1,4 +1,3 @@
-
 ### Common Utilities
  * [`math`](#math)
  * [`math-format`](#math-format)
@@ -169,6 +168,10 @@
 `commafy`
 
 `plus`
+
+`randomVar`
+
+> Returns a random algebraic variable (such as "x", or "y" ) to use in expressions.
 
 <h2 id="word-problems">word-problems</h2>
 `plural( ... )`
