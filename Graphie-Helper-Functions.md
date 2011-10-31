@@ -1,6 +1,6 @@
 ## graphie-helpers
 
-**rectchart( divisions, colors[, row #] )**
+### rectchart( divisions, colors[, row #] )
 
 Produces a single row of blocks which may be divided into several sections and colors. To make multiple rows, you must use the "row #" field to specify which row it is for formatting purposes.
 
@@ -9,6 +9,16 @@ Produces a single row of blocks which may be divided into several sections and c
 
 ![rectchart()](https://lh4.googleusercontent.com/-9nQHLISWREc/Tq7Gbm8vMXI/AAAAAAAAAok/UFXpLNvPtvs/s800/rectchart.png)
 
+### ParallelLines( x1, y1, x2, y2, distance )
+
+Creates a graph object with two parallel lines based on the coordinates of the "lower" line which begins at (x1, y1) and ends at (x2, y2). The second line will be placed parallel to the first at "distance" units above it. These must be explicitly drawn using the graph.pl.draw() command. To add a line which intersects both, use `graph.pl.drawTransverse( angle )`, **but you must include the `angles` module to do so**. Note that the `angle` here is drawn from the horizontal, not from the drawn lines (in the case that you are not drawing them horizontally).
+
+    init({ range: [ -1, 11 ], [ -1, 4 ] ] });
+    graph.pl = new ParallelLines( 0, 0, 10, 0, 3 );
+    graph.pl.draw();
+    graph.pl.drawTransverse( 45 );
+
+![ParallelLines()](https://lh6.googleusercontent.com/-YHb7hLwsoOU/Tq7QeZ5CZOI/AAAAAAAAApA/UBX73NMJyCU/s800/ParallelLines.png)
 
 
 ### Unasked Questions
