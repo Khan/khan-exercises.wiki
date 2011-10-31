@@ -21,7 +21,7 @@ Creates a graph object with two parallel lines based on the coordinates of the "
 ![ParallelLines()](https://lh6.googleusercontent.com/-YHb7hLwsoOU/Tq7QeZ5CZOI/AAAAAAAAApA/UBX73NMJyCU/s800/ParallelLines.png)
 
 
-### Unasked Questions
+## Unasked Questions
 
 * How do I draw 3D figures as in the "[Solid Geometry](http://www.khanacademy.org/exercises?exid=solid_geometry)" exercise?
 
