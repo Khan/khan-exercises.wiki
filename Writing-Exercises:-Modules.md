@@ -20,4 +20,6 @@ There are also utils for angles, calculus, exponents, kinematics, probability, e
 </head>
 ```
 
+### See the full [Utility Module Reference] (https://github.com/Khan/khan-exercises/wiki/Utility-Module-Reference)
+
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
