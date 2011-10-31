@@ -1,3 +1,6 @@
+We just started working on documenting all of the utility functions. A great way to help
+out *and* become more familiar with the modules is to help us expand the documentation by editing the reference wiki. Feel free to adjust formatting, re-organize, whatever makes it easier for everyone to find the utility modules they need.
+
 ### Common Utilities
  * [`math`](#math)
  * [`math-format`](#math-format)
