@@ -97,7 +97,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `randRange`
 
-`getRangeUnique`
+`randRangeUnique`
 
 `randRangeWeighted`
 
