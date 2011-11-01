@@ -97,7 +97,9 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `randRange`
 
-`randRangeUnique`
+`randRangeUnique( min, max, count)`
+
+> Returns an array (of size count) of unique numbers between min and max
 
 `randRangeWeighted`
 
