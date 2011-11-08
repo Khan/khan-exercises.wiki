@@ -9,6 +9,15 @@ Produces a single row of blocks which may be divided into several sections and c
 
 ![rectchart()](https://lh4.googleusercontent.com/-9nQHLISWREc/Tq7Gbm8vMXI/AAAAAAAAAok/UFXpLNvPtvs/s800/rectchart.png)
 
+### piechart( divisions, colors, radius )
+
+Produces a pie chart which may be divided into several sections and colors. You must also specify the radius in "units" (based on the scale parameter from the graph's initialization).
+
+    init({ range: [ [-3, 3], [-3, 3] ], scale: 25 });
+    piechart( [5, 3], ["#e00", "#999"], 2 );
+
+![piechart()](https://lh5.googleusercontent.com/-pGXamDIrAZg/Trh0S2CpqOI/AAAAAAAAApU/-taJHE-jaTw/s800/piechart.png)
+
 ### ParallelLines( x1, y1, x2, y2, distance )
 
 Creates a graph object with two parallel lines based on the coordinates of the "lower" line which begins at (x1, y1) and ends at (x2, y2). The second line will be placed parallel to the first at "distance" units above it. These must be explicitly drawn using the graph.pl.draw() command. To add a line which intersects both, use `graph.pl.drawTransverse( angle )`, **but you must include the `angles` module to do so**. Note that the `angle` here is drawn from the horizontal, not from the drawn lines (in the case that you are not drawing them horizontally).
