@@ -47,13 +47,13 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 > Returns an array of the digits of a nonnegative integer in reverse order
 >
->     digits( 367 ) = [ 6, 7, 3 ]
+>     digits( 376 ) = [ 6, 7, 3 ]
 
  * `integerToDigits`
 
 > Returns an array of the digits of a nonnegative integer
 >
->     digits( 367 ) = [ 3, 7, 6 ]
+>     digits( 376 ) = [ 3, 7, 6 ]
 
 `digitsToInteger`
 
