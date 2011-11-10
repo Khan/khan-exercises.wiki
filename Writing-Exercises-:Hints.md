@@ -45,4 +45,10 @@ Color is advised when modifying previously-displayed hints through hint template
 
 You can color various parts of your hints by using provided CSS classes. The provided classes are `hint_blue`, `hint_red`, `hint_orange`, `hint_gray`, and `hint_green`.
 
+### Links to videos
+
+You can link to a specific video from the related videos section in your hints. This is useful if there is a video that is particularly appropriate to a particular problem type. For example, the hints for the "associative multiplication" problem type of the "properties of numbers 1" exercise could link directly to the video "Associative Law of Multiplication". It's convenient to view short videos like this through the modal video viewer. You can trigger the modal video viewer with a link that looks like this:
+
+    <a class="related-video" href="/video/associative-law-of-multiplication" data-youtube-id="5RzDVNob0-0">Associative Law of Multiplication</a>
+
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
