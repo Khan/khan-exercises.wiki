@@ -34,7 +34,7 @@ out *and* become more familiar with the modules is to help us expand the documen
  * [`unit-circle`](#unit-circle)
 
 
-<h2 id="math">math</h2>
+<h2 id="math"><a name="wiki-math">math</a></h2>
 `cleanMath( expr )`
 
 > Simplify formulas before display by removing, eg, `+ -`, `- -`, and `^1`
