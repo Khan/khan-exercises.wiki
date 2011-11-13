@@ -131,7 +131,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `isInt`
 
-<h2 id="math-format">math-format</h2>
+<h2 id="math-format"><a name="wiki-math-format">math-format</a></h2>
 `negParens`
 
 `decimalFraction`
