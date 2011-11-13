@@ -178,7 +178,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 > Returns a random algebraic variable (such as "x", or "y" ) to use in expressions.
 
-<h2 id="word-problems">word-problems</h2>
+<h2 id="word-problems"><a name="wiki-word-problems">word-problems</a></h2>
 `plural( ... )`
 
 > Pluralization helper
