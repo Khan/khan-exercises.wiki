@@ -134,4 +134,19 @@ There are a few answer types available. You can specify what type of answer is e
 	</div>
 	```
 
+
+*	**set**
+
+	An answer "set" allows you to specify if more than one answer is allowed to a question. In the example below, it acts very much like **multiple**, in this case allowing the user to enter both intercepts of a quadratic in either order. It could also be used to enable more than one correct solution. Be sure, however, that the question would not be better phrased by asking for all possible solutions, or asking for a particular solution.
+
+	```html
+	<div class="solution" data-type="set">
+	    <div class="set-sol"><var>A</var></div>
+	    <div class="set-sol"><var>B</var></div>
+	    <div class="input-format">
+	        <p><code>x = \quad</code><span class="entry"></span><code>\quad \text{and} \quad x = \quad</code><span class="entry"></span></p>
+	    </div>
+	</div>
+	```
+
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
