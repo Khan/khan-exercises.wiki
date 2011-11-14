@@ -137,7 +137,7 @@ There are a few answer types available. You can specify what type of answer is e
 
 *	**set**
 
-	An answer "set" allows you to specify if more than one answer is allowed to a question. In the example below, it acts very much like **multiple**, in this case allowing the user to enter both intercepts of a quadratic in either order. It could also be used to enable more than one correct solution. Be sure, however, that the question would not be better phrased by asking for all possible solutions, or asking for a particular solution.
+	An answer "set" allows you to specify if more than one answer is allowed to a question. In the example below, it acts like **multiple**, allowing the user to enter the answer in two parts (in this case, the two solutions to a quadratic equation). The advantage of **set** is that the user may enter their answers in any order. It could also be used to enable more than one correct solution. Be sure, however, that the question would not be better phrased by asking for all possible solutions, or asking for a particular solution.
 
 	```html
 	<div class="solution" data-type="set">
