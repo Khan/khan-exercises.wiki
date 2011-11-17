@@ -1,6 +1,6 @@
 ## Some Usage Examples
 
-All of this is within a `div.graphie` that takes no attributes, unless you want to update another graph with `data-update="previousid"`.
+All of this is within a `div.graphie` that takes no attributes, unless you want to update another graph with `data-update=&quot;previousid&quot;`.
 
 ```javascript
 init({
@@ -9,8 +9,8 @@ init({
 });
 
 style({
-    stroke: "black",
-    strokeWidth: 2 // px; "2px" works too
+    stroke: &quot;black&quot;,
+    strokeWidth: 2 // px; &quot;2px&quot; works too
 });
 
 // Two sides of a triangle
@@ -22,32 +22,32 @@ path([ polar(0, 0), polar(1, 0), polar(1, 60), true ]);
 
 // Labels for that triangle!
 // These are TeXed and pretty
-label(polar(0, 0), "A", "below left");
-label(polar(1, 0), "B", "below right");
-label(polar(1, 60), "C", "above");
-label(polar(1, 60), "C", 90); // same as "above"
+label(polar(0, 0), &quot;A&quot;, &quot;below left&quot;);
+label(polar(1, 0), &quot;B&quot;, &quot;below right&quot;);
+label(polar(1, 60), &quot;C&quot;, &quot;above&quot;);
+label(polar(1, 60), &quot;C&quot;, 90); // same as &quot;above&quot;
 
-label([-3, 4], "marcia", "left", {
+label([-3, 4], &quot;marcia&quot;, &quot;left&quot;, {
     labelDistance: 4,
 
     // this is CSS style, not SVG
-    // label styles don't work yet :(
-    color: "#fff",
-    background: "cornflowerblue"
+    // label styles don&#39;t work yet :(
+    color: &quot;#fff&quot;,
+    background: &quot;cornflowerblue&quot;
 });
 
 // A big semitransparent purple circle at the origin (radius 17) with a thick
 // red stroke
 circle([0, 0], 17, {
-    fill: "purple",
-    stroke: "red",
+    fill: &quot;purple&quot;,
+    stroke: &quot;red&quot;,
     strokeWidth: 5,
     opacity: 0.6
 });
 
 style({
     stroke: false,
-    fill: "yellow",
+    fill: &quot;yellow&quot;,
 
     //        [point   , size   ]
     clipRect: [[-7, -4], [14, 8]]
@@ -73,13 +73,13 @@ arc([5, 0], 4, 120, 360);
 
 // line(a, b) is the same as path([a, b])
 line([0, 1], [1, 3], {
-    arrows: "->" // or "<-" or "<->" or maybe "-|>" for a different shape
-    // arrows don't work yet
+    arrows: &quot;-&gt;&quot; // or &quot;&lt;-&quot; or &quot;&lt;-&gt;&quot; or maybe &quot;-|&gt;&quot; for a different shape
+    // arrows don&#39;t work yet
 });
 
 // Grids always go through the origin
 grid([-17, 17], [-13, 13], {
-    stroke: "gray",
+    stroke: &quot;gray&quot;,
     step: [4, 3]
 });
 
@@ -88,24 +88,24 @@ plot(function( x ) {
     // javascript Math is already imported
     return x * sqrt(x);
 }, [-6, 6], {
-    stroke: "red"
+    stroke: &quot;red&quot;
 });
 
 plotPolar(function( th ) {
     return 2 * sin(4 * th);
 }, [0, 2 * PI], {
-    stroke: "blue"
+    stroke: &quot;blue&quot;
 });
 
 plotParametric(function( t ) {
     // [x, y]
     return [ sin(t), sin(2 * t) ];
 }, [0, 2 * PI], {
-    stroke: "green"
+    stroke: &quot;green&quot;
 });
 
 // Event handlers are basically the same as in Raphaël but use our nice coordinates for animations
-// This doesn't work yet, sorry.
+// This doesn&#39;t work yet, sorry.
 circle([0, 0], 1).click(function( e ) {
     // Grow over one second
     this.animate({
@@ -113,6 +113,8 @@ circle([0, 0], 1).click(function( e ) {
     }, 1000);
 });
 ```
+
+We also have some additional info on [adding interactive elements to your graphs](https://github.com/Khan/khan-exercises/wiki/Writing-interactive-exercises).
 
 ## Thoughts
 
