@@ -137,16 +137,56 @@ There are a few answer types available. You can specify what type of answer is e
 
 *	**set**
 
-	An answer "set" allows you to specify if more than one answer is allowed to a question. In the example below, it acts like **multiple**, allowing the user to enter the answer in two parts (in this case, the two solutions to a quadratic equation). The advantage of **set** is that the user may enter their answers in any order. It could also be used to enable more than one correct solution. Be sure, however, that the question would not be better phrased by asking for all possible solutions, or asking for a particular solution.
+This special type permits one or more correct answers to be entered in any order. You provide a list of correct answers and indicate how many of them you want. If you provide more answers than inputs, the student can enter any subset. If you provide more inputs than answers, the student must leave some boxes blank.
 
-	```html
-	<div class="solution" data-type="set">
-	    <div class="set-sol"><var>A</var></div>
-	    <div class="set-sol"><var>B</var></div>
-	    <div class="input-format">
-	        <p><code>x = \quad</code><span class="entry"></span><code>\quad \text{and} \quad x = \quad</code><span class="entry"></span></p>
-	    </div>
-	</div>
-	```
+This example allows the user to provide two answers that can be entered in either order. In this case, the solutions to a quadratic equation:
+
+    <div class="solution" data-type="set">
+        <div class="set-sol"><var>A</var></div>
+        <div class="set-sol"><var>B</var></div>
+        <div class="input-format">
+            <p><code>x = </code><span class="entry"></span> or</p>
+            <p><code>x = </code><span class="entry"></span></p>
+        </div>
+        <p class="example">two integers like <code>6</code>
+    </div>
+
+The code consists of three sections: the `set-sol` elements, the `input-format` element, and the `example` elements. The `set-sol` elements list the correct answers to the question. In the example above, it's the values of the variables A and B. The `input-format` section defines what the solution area looks like to the student. Within the `input-format` element, you also provide one or more `entry` elements to create blanks where the student will enter his or her answer. In the example above, there are two `entry` elements, so the student would be expected to provide two answers (A and B, but in either order). The example elements function the in the same way as described in multiple above.
+
+The next example provides two right answers, and the user may enter either one of them:
+
+    <div class="solution" data-type="set">
+        <div class="set-sol"><var>X1</var></div>
+        <div class="set-sol"><var>X2</var></div>
+        <div class="input-format">
+            <p><code>x = \quad</code><span class="entry"></span><code></p>
+        </div>
+        <p class="example">an integer, like <code>6</code>
+    </div>
+
+Because there is only one `entry` element in the `input-format`, there will only be a single text box to enter an answer. Because there are fewer `entry`s (one) than correct answers (two `set-sol`s), the user is allowed to enter either answer. You can extend this by providing any number of inputs and/or correct answers.
+
+The next example is like the previous in that there are two correct answers and the user may enter either one of them, but in this case the answers are themselves `multiple` answers. In other words this requires the student to provide (X1 and Y2 and SLOPE) or (X and Y and SLOPE):
+
+    <div class="solution" data-type="set">
+        <div class="set-sol" data-type="multiple">
+            <span class="sol"><var>X1</var></span>
+            <span class="sol"><var>Y1</var></span>
+            <span class="sol"><var>SLOPE</var></span>
+        </div>
+        <div class="set-sol" data-type="multiple">
+            <span class="sol"><var>X</var></span>
+            <span class="sol"><var>Y</var></span>
+            <span class="sol"><var>SLOPE</var></span>
+        </div>
+
+        <div class="input-format">
+            <p class="entry" data-type="multiple">
+                <code>\text{x1 = }</code><span class="sol"></span><br />
+                <code>\text{y1 = }</code><span class="sol"></span><br />
+                <code>\text{m = }</code><span class="sol"></span>
+            </p>
+        </div>
+    </div>
 
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
