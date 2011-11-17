@@ -1,7 +1,8 @@
-The `interactive` utility module provides some helpful tools for creating interactive exercises. All of the interactions typically take place inside a single graphie element, so to start, you'd create a graphie element to contain your interaction:
+The `interactive` utility module provides some helpful tools for creating interactive exercises. All of the interactions typically take place inside a single graphie element, so to start, you&#39;d create a graphie element to contain your interaction:
 
-    <div class=”problem”>
-      <div class=”graphie”>
+```html
+    <div class="problem">
+      <div class="graphie">
 
         init({
           range: [ [ -5, 5 ], [ -5, 5 ] ]
@@ -11,8 +12,9 @@ The `interactive` utility module provides some helpful tools for creating intera
 
       </div>
     </div>
+```
 
-The `init()` function initializes [graphie](https://github.com/Khan/khan-exercises/wiki/Graphing-API) and the `addMouseLayer()` function adds an invisible layer on top of the graph that is used by the interactive utilities to capture mouse events. `addMouseLayer()` also does some other setup, so basically if you're using any of the interactive utilities, you want to call this right after the graphie `init()`. Note that it will also disable the scratchpad. Normally this won't be a problem, since the user will be using the mouse to interact with your nifty exercise, but it's something to be aware of.
+The `init()` function initializes [graphie](https://github.com/Khan/khan-exercises/wiki/Graphing-API) and the `addMouseLayer()` function adds an invisible layer on top of the graph that is used by the interactive utilities to capture mouse events. `addMouseLayer()` also does some other setup, so basically if you&#39;re using any of the interactive utilities, you want to call this right after the graphie `init()`. Note that it will also disable the scratchpad. Normally this won&#39;t be a problem, since the user will be using the mouse to interact with your nifty exercise, but it&#39;s something to be aware of.
 
 Interactive utilities
 -----
@@ -36,7 +38,7 @@ Options can be set to control how the point behaves:
 
  - `visible`: Set to false for the point to be invisible. This might be useful since you can still attach line segments to the point and still move the point programmatically. You might also want this to use in defining a `fixedDistance` or `fixedAngle` constraint for another point.
 
- - `constraints`: An object describing constraints on the point's movement:
+ - `constraints`: An object describing constraints on the point&#39;s movement:
 
    - `constraints.fixed`: Set to true to make the point immovable. You can still move it programmatically of course.
 
@@ -56,11 +58,11 @@ The return value is a movablePoint object that can be used to manipulate the poi
 
   - Additionally any of the other options and constraints above can be set after the point is created to change its behavior. For example, you can add or remove a constraint.
 
-  - By adding an `onMove( x, y )` method to the returned object, you can install an event handler that gets called every time the user moves the point. The `onMove()` method is passed the proposed `x` and `y` coordinates. If you return `false` from your `onMove()` method, you veto the movement. You can use this to provide custom constraints on where the point can move. If that's not enough, you can also return an array `[ x, y ]` that overrides the point's position.
+  - By adding an `onMove( x, y )` method to the returned object, you can install an event handler that gets called every time the user moves the point. The `onMove()` method is passed the proposed `x` and `y` coordinates. If you return `false` from your `onMove()` method, you veto the movement. You can use this to provide custom constraints on where the point can move. If that&#39;s not enough, you can also return an array `[ x, y ]` that overrides the point&#39;s position.
 
-  - The returned object also provides a `moveTo( x, y, updateLineEnds )` method that will move the point to a specific (x, y) coordinate with an animation. If you've attached any line segments to the point (see below), you can pass `true` for `updateLineEnds` and the lines will animate along with the point. If you've defined an `onMove()` callback, it will get called with the new position.
+  - The returned object also provides a `moveTo( x, y, updateLineEnds )` method that will move the point to a specific (x, y) coordinate with an animation. If you&#39;ve attached any line segments to the point (see below), you can pass `true` for `updateLineEnds` and the lines will animate along with the point. If you&#39;ve defined an `onMove()` callback, it will get called with the new position.
 
-    - If you don't want the animation of `moveTo()` or want to do things yourself for some reason, there are some more granular methods: `setCoord([ x, y ])` moves the point without any checks, animation, or callbacks. If you're using `setCoord()` and have any line segments that terminate at the point, you might also want to call `updateLineEnds()` afterwards to automatically redraw all the line segments attached to the point.
+    - If you don&#39;t want the animation of `moveTo()` or want to do things yourself for some reason, there are some more granular methods: `setCoord([ x, y ])` moves the point without any checks, animation, or callbacks. If you&#39;re using `setCoord()` and have any line segments that terminate at the point, you might also want to call `updateLineEnds()` afterwards to automatically redraw all the line segments attached to the point.
 
   - You can connect a `movableLineSegment` (see below) to a `movablePoint`. The point is attached to a specific end of the line segment by adding the segment either to the list of lines that start at the point or the list of lines that end at the point:
 
@@ -68,7 +70,7 @@ The return value is a movablePoint object that can be used to manipulate the poi
           - or -
         movablePoint.lineEnds.push( movableLineSegment );
 
-Normally it's easier to let `movableLineSegment` do this for you though
+Normally it&#39;s easier to let `movableLineSegment` do this for you though
 
 
 -----
@@ -91,13 +93,13 @@ Or just one end:
         coordZ: [ 0, 0 ]
     });
 
-Include `fixed: true` in the options if you don't want the entire line to be draggable (you can still use points to make the endpoints draggable)
+Include `fixed: true` in the options if you don&#39;t want the entire line to be draggable (you can still use points to make the endpoints draggable)
 
 Other options supported are:
 
   - `snap`: When dragging the line, the minimum increment it can be moved
 
-  - `extendLine`: Set to true to extend the line to the edges of the drawing area. In other words it draws a "line" rather than a "line segment"
+  - `extendLine`: Set to true to extend the line to the edges of the drawing area. In other words it draws a &quot;line&quot; rather than a &quot;line segment&quot;
 
   - `normalStyle`, `highlightStyle`: Raphael-type style attributes that allow you to override the appearance of the line.
 
@@ -113,6 +115,7 @@ Examples
 
 Two points connected by a line segment. The points allow you to drag the ends of the line segment around:
 
+```html
     <div class="graphie">
         init({
             range: [ [ -5, 5 ], [ -5, 5 ] ]
@@ -134,9 +137,11 @@ Two points connected by a line segment. The points allow you to drag the ends of
             fixed: true
         });
     </div>
+```
 
 A point that moves in a circle. Note that `point1` is the center of the circle and is set to be invisible. `point2` is the one that is visible and draggable, so we add a constraint that forces it to always stay 4 units from `point1`, hence moving in a circle. This also shows a line segment added between the two points to show the radius:
 
+```html
     <div class="graphie">
         init({
             range: [ [ -5, 5 ], [ -5, 5 ] ]
@@ -164,3 +169,4 @@ A point that moves in a circle. Note that `point1` is the center of the circle a
             fixed: true
         });
     </div>
+```
