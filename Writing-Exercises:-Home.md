@@ -9,5 +9,6 @@
 * [Formatting] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Formatting)
 * [Graphs] (https://github.com/Khan/khan-exercises/wiki/Graphs)
 * [Geometry] (https://github.com/Khan/khan-exercises/wiki/Geometry)
+* [Interactive Exercises] (https://github.com/Khan/khan-exercises/wiki/Writing-interactive-exercises)
 * [Summative Exercises] (https://github.com/Khan/khan-exercises/wiki/Summative-exercises)
 * [Utility Module Reference] (https://github.com/Khan/khan-exercises/wiki/Utility-Module-Reference)
