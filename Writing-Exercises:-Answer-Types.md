@@ -195,24 +195,20 @@ There are a few answer types available. You can specify what type of answer is e
 	            <var id="FACTORS">[1, 3, 5, 15]</var>
 	        </div>
 
-	The solution can be implemented by utilizing the "set" and "multiple" solution types as in the example above, iterating through the array of factors and defining the second acceptable answer as 15 divided by the current element:
+	The solution can be implemented by utilizing the "set" and "multiple" solution types as in the example above, iterating through the array of factors and defining the second acceptable answer as 15 divided by the current element. Notice the use of `data-each` when setting the solutions.
 
 	    <div class="solution" data-type="set">
 	        <div class="set-sol" data-type="multiple" data-each="FACTORS as factor">
-		    <span class="sol"><var>factor</var></span>
-		    <span class="sol"><var>15 / factor</var></span>
-		</div>
+	            <span class="sol"><var>factor</var></span>
+	            <span class="sol"><var>15 / factor</var></span>
+	        </div>
 				
-		<div class="input-format">
-		    <div class="entry" data-type="multiple">
-		        <p><code>x = \enspace</code><span class="sol"></span></p>
-			<p><code>y = \enspace</code><span class="sol"></span></p>
-		    </div>
-		</div>
+	        <div class="input-format">
+	            <div class="entry" data-type="multiple">
+	                <p><code>x = \enspace</code><span class="sol"></span></p>
+	                <p><code>y = \enspace</code><span class="sol"></span></p>
+	            </div>
+	        </div>
 	    </div>
-
-	Notice the use of `data-each` when setting the solutions.
-
-
 
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
