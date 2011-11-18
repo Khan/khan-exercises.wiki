@@ -213,4 +213,6 @@ There are a few answer types available. You can specify what type of answer is e
 
 	Notice the use of `data-each` when setting the solutions.
 
+
+
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
