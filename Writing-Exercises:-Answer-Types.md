@@ -189,4 +189,28 @@ There are a few answer types available. You can specify what type of answer is e
 	        </div>
 	    </div>
 
+	In this example, the user is asked to provide two numbers that multiply to 15. The solution type is going to be "multiple", since the answer could be "3 and 5" or "1 and 15", but not "5 and 15" as the second factor depends on the first. Let's say you have defined a variable that is an array of the factors of 15:
+
+	        <div class="vars">
+	            <var id="FACTORS">[1, 3, 5, 15]</var>
+	        </div>
+
+	The solution can be implemented by utilizing the "set" and "multiple" solution types as in the example above, iterating through the array of factors and defining the second acceptable answer as 15 divided by the current element:
+
+	    <div class="solution" data-type="set">
+	        <div class="set-sol" data-type="multiple" data-each="FACTORS as factor">
+		    <span class="sol"><var>factor</var></span>
+		    <span class="sol"><var>15 / factor</var></span>
+		</div>
+				
+		<div class="input-format">
+		    <div class="entry" data-type="multiple">
+		        <p><code>x = \enspace</code><span class="sol"></span></p>
+			<p><code>y = \enspace</code><span class="sol"></span></p>
+		    </div>
+		</div>
+	    </div>
+
+	Notice the use of `data-each` when setting the solutions.
+
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
