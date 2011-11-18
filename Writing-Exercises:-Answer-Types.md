@@ -151,7 +151,7 @@ There are a few answer types available. You can specify what type of answer is e
 	        <p class="example">two integers like <code>6</code>
 	    </div>
 
-	The code consists of three sections: the `set-sol` elements, the `input-format` element, and the `example` elements. The `set-sol` elements list the correct answers to the question. In the example above, it's the values of the variables A and B. The `input-format` section defines what the solution area looks like to the student. Within the `input-format` element, you also provide one or more `entry` elements to create blanks where the student will enter his or her answer. In the example above, there are two `entry` elements, so the student would be expected to provide two answers (A and B, but in either order). The example elements function the in the same way as described in multiple above.
+	The code consists of three sections: the `set-sol` elements, the `input-format` element, and the `example` elements. The `set-sol` elements list the correct answers to the question. In the example above, it's the values of the variables A and B. The `input-format` section defines what the solution area looks like to the student. Within the `input-format` element, you also provide one or more `entry` elements to create blanks where the student will enter his or her answer. In the example above, there are two `entry` elements, so the student would be expected to provide two answers (A and B, but in either order). The `example` elements function in the same way as described in multiple above.
 
 	The next example provides two right answers, and the user may enter either one of them:
 
@@ -164,9 +164,9 @@ There are a few answer types available. You can specify what type of answer is e
 	        <p class="example">an integer, like <code>6</code>
 	    </div>
 
-	Because there is only one `entry` element in the `input-format`, there will only be a single text box to enter an answer. Because there are fewer `entry`s (one) than correct answers (two `set-sol`s), the user is allowed to enter either answer. You can extend this by providing any number of inputs and/or correct answers.
+	Because there is only one `entry` element in the `input-format`, there will only be a single text box to enter an answer. Because there are fewer `entry` elements (one) than correct answers (two `set-sol` elements), the user is allowed to enter either answer. You can extend this by providing any number of inputs and/or correct answers.
 
-	The next example is like the previous in that there are two correct answers and the user may enter either one of them, but in this case the answers are themselves `multiple` answers. In other words this requires the student to provide (X1 and Y2 and SLOPE) or (X and Y and SLOPE):
+	The next example is like the previous in that there are two correct answers and the user may enter either one of them, but in this case the answers are themselves `multiple` answers. In other words this requires the student to provide (X1 and Y1 and SLOPE) or (X and Y and SLOPE):
 
 	    <div class="solution" data-type="set">
 	        <div class="set-sol" data-type="multiple">
