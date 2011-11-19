@@ -4,12 +4,14 @@ So you want to get involved with the creation of new exercises? Awesome! Play ar
 
 Check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab) and pick a card with a green label. These cards are nicely scoped tasks to help you get acquainted with the code while improving our exercises.
 
-Have you tried fixing any bugs in our [issue tracker](https://github.com/Khan/khan-exercises/issues)? There is a monstrous number of open issues, but fortunately most of them are not real bugs. You can click the link provided to open sandcastle up to the exact same problem that the user was facing. If you use Chrome, check out [this Chrome extension](https://github.com/marcia/sesame) that opens the same problem locally when you type the letter "o"! Please comment on the issue to say whether it is an invalid or valid issue by doing one of the following:
+Have you tried fixing any bugs in our [issue tracker](https://github.com/Khan/khan-exercises/issues)? There is a monstrous number of open issues, but fortunately most of them are not real bugs. You can click the link provided to open sandcastle up to the exact same problem that the user was facing. Or click the "Answer timeline" link to see what answers the user provided and what hints the user took. If you use Chrome, check out [this Chrome extension](https://github.com/marcia/sesame) that opens the same problem locally when you type the letter "o"! Please comment on the issue to say whether it is an invalid or valid issue by doing one of the following:
 
 * Writing `realbug` in your comment if it is a valid issue.
 * Writing `notabug` in your comment if it is an invalid issue. This would be the case if the user misunderstood the question, or if you cannot reproduce the issue.
 
 Feel free to include more information in your comment regarding what the underlying problem might be. If you think you can fix the issue try submitting a [pull request](http://help.github.com/send-pull-requests/) to fix it!
+
+[We have an experimental tool](http://www.eater.net/khanissues/) to help sort through all the open issues. This tool sorts out the issues that have already been categorized as `realbug` or `notabug` and may make it easier to sift through the overwhelming number of open issues.
 
 ## Where is everybody?
 
