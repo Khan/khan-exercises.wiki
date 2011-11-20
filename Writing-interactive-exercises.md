@@ -170,3 +170,8 @@ A point that moves in a circle. Note that `point1` is the center of the circle a
         });
     </div>
 ```
+
+Checking the answer
+-----
+
+Checking the student's answer to an interactive exercise is a little more involved. In most cases you'll need to use the `custom` [answer type](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Answer-Types).
