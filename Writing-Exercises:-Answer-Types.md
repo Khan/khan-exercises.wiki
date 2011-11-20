@@ -211,4 +211,63 @@ There are a few answer types available. You can specify what type of answer is e
 	        </div>
 	    </div>
 
+*	**custom**
+
+	This type allows you to create a unique type of answer for your exercise. This is particularly useful for interactive exercises, but could also be used in any exercise where you need to do more complex validation of the answer. But before using it, be sure you can't do what you're trying to do using the existing answer types. For example, a combination of `set` and `multiple` can often be used to validate an answer that at first seems to require using a custom answer type.
+
+	This example from the interactive exercise _Graphing linear equations_, checks to see that the student has correctly positioned two points to graph a line:
+
+	```html
+	<div class="solution" data-type="custom">
+	    <div class="instruction">
+	        Drag the two points to move the line into the correct position.
+	    </div>
+	    <div class="guess"> [ graph.pointA.coord, graph.pointB.coord ] </div>
+	    <div class="validator-function">
+	        var slope = ( guess[1][1] - guess[0][1] ) / ( guess[1][0] - guess[0][0] );
+	        var yint = slope * ( 0 - guess[0][0] ) + guess[0][1];
+	        return abs( SLOPE - slope ) &lt; 0.001 &amp;&amp; abs( YINT - yint ) &lt; 0.001;
+	    </div>
+	    <div class="show-guess">
+	        graph.pointA.setCoord( guess[0] );
+	        graph.pointB.setCoord( guess[1] );
+	        graph.line1.transform( true );
+	    </div>
+	    <div class="example">acceptable answer format goes here</div>
+	</div>
+	```
+
+	As shown in the example above, the `custom` answer type uses the following five elements:
+
+	* `instruction`
+
+		The content within this `div` is copied to the solution area just above the "Check Answer" button. In this case, it tells the student to graph a line, but you can include anything you like: buttons, input boxes, or other form elements. If you're just using input boxes, you might be better served using the other answer types rather than creating a custom answer.
+
+	* `guess`
+
+		This is evaluated to determine what the student's answer is. Since it gets sent to the server and stored in the user's history, you should try to limit the amount of information that makes up an answer. In the example above, the guess consists of the coordinates of the two points the student can drag around to make the graph.
+
+	* `validator-function`
+
+		This is where you determine whether the student's answer is correct or not. Within this block, the framework will provide the variable `guess` which will be of the format you created in the previous `guess` element. It's important that you *only use information contained in the `guess` variable* to determine if the answer is correct or not! The `validator-function` is called in different contexts (such as when a coach is reviewing a student's answers) and the only context you can count on having is whatever you put into the `guess` variable.
+
+		In the example above, you can see the `validator-function` uses the two points stored in the `guess` variable to calculate the slope and y-intercept of the line the student graphed. It compares the graphed slope and y-intercept to the correct answer and returns `true` or `false` if the answer is correct or incorrect. Note the use of `&lt;` and `&amp;` rather than `<` or `&`. Since this is an HTML document, you should escape certain characters to ensure all browsers parse it correctly.
+
+		In addition to `true` and `false`, your `validator-function` can return a string. If you return a string, the answer will be marked wrong, but the string will be displayed to the user to give a clue about why it was marked wrong. This is similar to the feedback provided by the built-in answer types that require an answer to be simplified. If you enter a correct answer that hasn't been simplified, a message is displayed saying the answer is almost correct, but must be simplified.
+
+		As a special case, if you return an empty string `""` from the `validator-function`, the answer won't be graded at all. You should try to do this any time the user hasn't provided an answer yet. This will prevent frustration if the user accidentally clicks the "Check answer" button too quickly.
+
+	* `show-guess`
+
+		A great feature of the Khan Academy framework is the ability for a student or coach to look back at previous problems done and see exactly what answers were given and what hints were taken, showing the student or coach a replay of what the student did. To make this work, the existing answer types know how to "display themselves" to recreate a view of the problem the student did. When creating a custom answer type, you'll have to do this yourself.
+
+		Like the `validator` element, the `show-guess` element is provided with a `guess` variable containing the student's guess. But in `show-guess` you must use the `guess` variable to recreate the answer the student gave. For example: copying the values from the guess into text boxes, moving points around an interactive exercise, etc. In the example code above, the two points are moved into the positions provided by the `guess` and the line between the points is redrawn. This allows a coach to see exactly where the student placed the points after the fact.
+
+		As you're developing, you can append `?debug` to the URL and you'll see an "Answer timeline" link on the right. If you provide a few answers to a problem, then click this link, you'll see the same timeline view that a coach reviewing a student's work would see. Use this timeline view to make sure your `show-guess` function properly displays the student's work.
+
+	* `example`
+
+		This optional element works the same way as it does for `multiple` or `set` answers. Use it to include additional information in the "Acceptable answer formats" section.
+
+
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
