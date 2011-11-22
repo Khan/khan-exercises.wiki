@@ -145,6 +145,8 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `fraction`
 
+>fraction(numerator, denominator)
+
 `mixedFractionFromImproper`
 
 `mixedFraction`
