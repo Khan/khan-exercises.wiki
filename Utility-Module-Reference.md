@@ -115,8 +115,8 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `roundTo(place, value)`
 
-> Rounds given value to specified integer place.  Negative values round after the decimal.  
-> Example: roundTo(-2, 123.456) returns 1234.46.
+> Rounds given value to specified integer place.  Negative values round left of the decimal.  
+> Example: roundTo(2, 123.456) returns 123.46
 
 `floorTo`
 
