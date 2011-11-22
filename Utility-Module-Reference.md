@@ -113,7 +113,10 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `randFromArrayExclude`
 
-`roundTo`
+`roundTo(place, value)`
+
+> Rounds given value to specified integer place.  Negative values round after the decimal.  
+> Example: roundTo(-2, 123.456) returns 1234.46.
 
 `floorTo`
 
