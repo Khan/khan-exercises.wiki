@@ -95,23 +95,43 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `splitRadical`
 
-`randRange`
+`randRange( min, max, count )`
+
+> Gets a random integer between min and max, inclusive
+> If a count is passed, it gives an array of random numbers in the range
 
 `randRangeUnique( min, max, count )`
 
 > Returns an array (of size count) of unique numbers between min and max
 
-`randRangeWeighted`
+`randRangeWeighted( min, max, target, perc )`
 
-`randRangeExclude`
+> Gets a random integer between min and max with a perc chance of hitting
+> target (which is assumed to be in the range, but it doesn't have to be).
 
-`randRangeWeightedExclude`
+`randRangeExclude( min, max, excludes )`
 
-`randRangeNonZero`
+> Gets a random integer between min and max that is never any of the values
+> in the excludes array.
 
-`randFromArray`
+`randRangeWeightedExclude( min, max, target, perc, excludes )`
 
-`randFromArrayExclude`
+> Get a random integer between min and max with a perc chance of hitting
+> target (which is assumed to be in the range, but it doesn't have to be).
+> It never returns any of the values in the excludes array.
+
+`randRangeNonZero( min, max )`
+
+> Similar to randRange except that zeroes are excluded.
+
+`randFromArray( arr, count )`
+
+> Returns a random member of the given array.
+> If a count is passed, it gives an array of random members of the given array.
+
+`randFromArrayExclude( arr, excludes )`
+
+> Gets a random value from the given array that is not in the excludes array.
 
 `roundTo(place, value)`
 
@@ -135,23 +155,39 @@ out *and* become more familiar with the modules is to help us expand the documen
 `isInt`
 
 <h2 id="math-format"><a name="wiki-math-format">math-format</a></h2>
-`negParens`
+`negParens( n )`
+
+> Wraps a number in parenthesis if it is negative.
 
 `decimalFraction`
 
-`reduce`
+`reduce( n, d )`
+
+> Reduces fraction to simplest form.
+> Returns result as an array( n, d ).
 
 `toFractionTex`
 
-`fraction`
+`fraction( n, d, defraction, reduce, small, parens )`
 
->fraction(numerator, denominator)
+> Formats the latex of the fraction `n`/`d`.
+> - Will use latex's `dfrac` unless `small` is specified as truthy.
+> - Will wrap the fraction in parentheses if necessary (ie, unless the
+> fraction reduces to a positive integer) if `parens` is specified as
+> truthy.
+> - Will reduce the fraction `n`/`d` if `reduce` is specified as truthy.
+> - Will defraction (spit out 0 if `n` is 0, spit out `n` if `d` is 1, or
+> spit out `undefined` if `d` is 0) if `defraction` is specified as
+> truthy. 
 
 `mixedFractionFromImproper`
 
 `mixedFraction`
 
-`fractionReduce`
+`fractionReduce( n, d, small, parens )`
+
+> Calls fraction with the reduce and defraction flag enabled. Additional
+> parameters correspond to the remaining fraction flags.
 
 `fractionSmall`
 
@@ -396,6 +432,48 @@ out *and* become more familiar with the modules is to help us expand the documen
 <h2 id="spin">spin</h2>
 <h2 id="angles">angles</h2>
 <h2 id="calculus">calculus</h2>
+
+`trigFuncs`
+
+> Array of trig basic trig functions. Currently includes sin, cos, and tan.
+
+`ddxTrigFuncs` 
+
+> Objects of functions to find the derivative of sin, cos, and tan respectively.
+
+`generateFunction( variable )`
+
+> Generates a random differentiable expression object 
+> (function, derivative of the function, and incorrect derivatives)
+>
+> Variable is what the function of differentiated with respect to.
+> For example a variable of "x", would be the derivative with respect to x.
+
+`generateSpecialFunction( variable )`
+
+> Similar to generateFunction, except with an emphasis on power rule, trig, and e^x / ln x derivatives.
+
+`ddxPolynomial( poly )`
+
+> Finds the derivative of a polynomial.
+> Poly is an instance of Polynomial object.
+
+`ddxPolynomialWrong1( poly )`
+
+> Incorrectly finds the derivative of a polynomial by not decrementing exponents.
+
+`ddxPolynomialWrong2( poly )`
+
+> Incorrectly finds the derivative of a polynomial by incrementing negative exponents.
+
+`ddxPolynomialWrong3( poly )`
+
+> Incorrectly finds the derivative of a polynomial by reversing signs on all terms.
+
+`ddxPolynomialWrong4( poly )`
+
+> Incorrectly finds the derivative of a polynomial by not multiplying coefficients.
+
 <h2 id="congruence">congruence</h2>
 <h2 id="convert-values">convert-values</h2>
 <h2 id="exponents">exponents</h2>
