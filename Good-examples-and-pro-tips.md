@@ -19,7 +19,7 @@
 
 ## Different
 * http://www.khanacademy.org/exercises?exid=telling_time
-* http://www.khanacademy.org/exercises?exid=fractions_cut_and_copy_1 (temporarily down in production, but check it out locally!)
+* http://www.khanacademy.org/exercises?exid=fractions_cut_and_copy_1
 
 # Useful tips
 
