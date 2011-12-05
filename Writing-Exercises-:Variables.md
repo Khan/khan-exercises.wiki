@@ -20,7 +20,7 @@ Since the content of `<var>...</var>` blocks is executed as JavaScript, you also
 
 ### Generating Random Numbers
 
-If your goal is to generate a random number, there are various options; you can use Math's `random()`, or one of the following methods defined in the `math.js` module (which should be included in all exercises):
+If your goal is to generate a random number, there are various options; you can use `random()`, or one of the following methods defined in the `math.js` module (which should be included in all exercises):
 
 - `randRange( min, max )` - Get a random integer in [min, max].
 - `randRange( min, max, count )` - Get a random integer between `min` and `max`, inclusive. If `count` is specified, will return an array of random integers in the range.
