@@ -67,17 +67,29 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `roundTowardsZero`
 
-`getGCD`
+`getGCD( a, b )`
 
-`getLCM`
+> Returns the greatest common denominator given two numbers, a and b.
+
+`getLCM( a, b )`
+
+> Returns lowest common multiple given two numbers, a and b.
 
 `getPrime`
 
-`isPrime`
+> Returns a random prime number.
 
-`isOdd`
+`isPrime( n )`
 
-`isEven`
+> Checks if the given number n is prime.
+
+`isOdd( n )`
+
+> Checks if the given number n is odd.
+
+`isEven( n )`
+
+> Checks if the given number n is even.
 
 `getOddComposite`
 
@@ -87,7 +99,9 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `getPrimeFactorization`
 
-`getFactors`
+`getFactors( number )`
+
+> Gets the factors of the given number and returns the numbers as an array in order.
 
 `getNontrivialFactor`
 
@@ -142,11 +156,16 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `ceilTo`
 
-`toFraction`
+`toFraction( decimal, tolerance )`
 
-`shuffle`
+`shuffle( array, count )`
 
-`sortNumbers`
+> Shuffles an array using a Fischer-Yates shuffle.
+> If count is passed, returns an random sublist of that size.
+
+`sortNumbers( array )`
+
+> Sorts numbers in an array.
 
 `truncate_to_max`
 
