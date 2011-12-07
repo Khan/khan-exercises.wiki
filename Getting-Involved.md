@@ -42,5 +42,6 @@ After your new branch has been pushed to your repository you can now send a [pul
 * Be sure to use good code formatting when writing your script. We tend to follow the [jQuery Core Styling Guidelines](http://docs.jquery.com/JQuery_Core_Style_Guidelines).
 * Avoid multiple choice in favor of free answer where possible.
 * Focus on both question and hint clarity. Exercises do not have to match relevant videos' content word for word, but they should be on par in terms of quality.
+* Make good use of colors, and take inspiration from existing exercises for picking them. Remember that some people are color-blind, so make sure that everything would still be clear with shades of gray instead of colors.
 
 Go [learn more about an exercise's components](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
