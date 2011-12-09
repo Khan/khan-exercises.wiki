@@ -112,7 +112,11 @@ out *and* become more familiar with the modules is to help us expand the documen
 > Returns a composite number between 0 and 100. Unlike getEvenComposite() and getOddComposite(), getComposite() does not 
 > take any arguments.
 
-`getPrimeFactorization`
+`getPrimeFactorization( x )`
+
+> Returns an array of the prime factors of x.
+> 
+>     getPrimeFactorization( 54 ) = [2,3,3,3]
 
 `getFactors( number )`
 
