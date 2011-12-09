@@ -65,7 +65,13 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `powerToPlace`
 
-`roundTowardsZero`
+`roundTowardsZero( a )`
+
+> Returns the number a with the decimal part truncated.
+>
+>      roundTowardsZero( 4.6 ) = 4
+>      roundTowardsZero( -5.9 ) = -5
+>      roundTowardsZero( 3.3 ) = 3
 
 `getGCD( a, b )`
 
@@ -101,7 +107,10 @@ out *and* become more familiar with the modules is to help us expand the documen
 > Returns a random even composite number between min and max. Default values are min = 0 and max = 100. Only returns 
 > numbers between 0 and 100, even if min < 0 or max > 100.
 
-`getComposite`
+`getComposite()`
+
+> Returns a composite number between 0 and 100. Unlike getEvenComposite() and getOddComposite(), getComposite() does not 
+> take any arguments.
 
 `getPrimeFactorization`
 
