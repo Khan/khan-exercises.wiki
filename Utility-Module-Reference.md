@@ -207,9 +207,13 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `truncate_to_max`
 
-`restoreSign`
+`restoreSign( x )`
 
-`isInt`
+> Returns 1 if x is positive, or -1 if x is negative.
+
+`isInt( x )`
+
+> Returns true if x is an integer, or false if x is not an integer.
 
 <h2 id="math-format"><a name="wiki-math-format">math-format</a></h2>
 `negParens( n )`
