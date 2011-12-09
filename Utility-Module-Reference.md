@@ -93,9 +93,13 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `getOddComposite`
 
+> Returns a random odd composite number between min and max. Default values are min = 0 and max = 100. Only returns 
+> numbers between 0 and 100, even if min < 0 or max > 100.
+
 `getEvenComposite( min, max )`
 
-> Returns a random even composite number between min and max. Default values are min = 0 and max = 100. Only returns numbers between 0 and 100, even if min < 0 or max > 100.
+> Returns a random even composite number between min and max. Default values are min = 0 and max = 100. Only returns 
+> numbers between 0 and 100, even if min < 0 or max > 100.
 
 `getComposite`
 
