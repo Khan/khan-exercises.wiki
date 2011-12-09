@@ -122,11 +122,21 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 > Gets the factors of the given number and returns the numbers as an array in order.
 
-`getNontrivialFactor`
+`getNontrivialFactor( x )`
 
-`getMultiples`
+> Returns a random factor of x, but not 1 or x itself.
 
-`splitRadical`
+`getMultiples( x, upperLimit)`
+
+> Returns all the multiples of x that are less than or equal to upperLimit.
+
+`splitRadical( x )`
+
+> Simplifies a radical down to it's simplest form. Returns an array of two integers, 
+> the first being the number outside the radical sign, and the second being 
+> the number inside the radical sign.
+>
+>      splitRadical( 12 ) = [2,3]
 
 `randRange( min, max, count )`
 
@@ -171,9 +181,18 @@ out *and* become more familiar with the modules is to help us expand the documen
 > Rounds given value to specified integer place.  Negative values round left of the decimal.  
 > Example: roundTo(2, 123.456) returns 123.46
 
-`floorTo`
+`floorTo( precision, x )`
 
-`ceilTo`
+> Rounds x down to a number of decimal places specified by precision. If precision is
+> negative, then x will be rounded down -precision places to the left of the decimal point.
+>
+>      floorTo(2, 10.989) = 10.98
+>      floorTo(2, -10.989) = -10.99
+>      floorTo(-1, 189.98) = 180
+
+`ceilTo( precision, x )`
+
+> Works the same way as floorTo(), but rounds x up instead of down.
 
 `toFraction( decimal, tolerance )`
 
