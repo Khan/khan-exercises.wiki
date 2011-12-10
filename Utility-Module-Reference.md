@@ -41,7 +41,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `rand( num )`
 
-> Returns a random int in `[0, num)`
+> Returns a random int in `[ 0, num ]`
 
 `digits( n )`
 
