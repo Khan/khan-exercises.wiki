@@ -254,6 +254,8 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `piFraction`
 
+> Converts a decimal number into the equivalent fraction of pi.
+
 `reduces`
 
 `fractionSimplification`	
