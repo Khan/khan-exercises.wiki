@@ -252,9 +252,10 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `fractionSmall`
 
-`piFraction`
+`piFraction( d )`
 
-> Converts a decimal number into the equivalent fraction of pi.
+> Converts a decimal number, `d`, into the equivalent fraction of pi.
+>      piFraction( 1.57 ) = \frac{1}{2}\pi
 
 `reduces`
 
