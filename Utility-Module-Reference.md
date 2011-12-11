@@ -255,7 +255,8 @@ out *and* become more familiar with the modules is to help us expand the documen
 `piFraction( d )`
 
 > Converts a decimal number, `d`, into the equivalent fraction of pi.
->      piFraction( 1.57 ) = \frac{1}{2}\pi
+> 
+>     piFraction( 1.57 ) = \frac{1}{2}\pi
 
 `reduces`
 
