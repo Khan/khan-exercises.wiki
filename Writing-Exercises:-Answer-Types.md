@@ -4,7 +4,7 @@ There are a few answer types available. You can specify what type of answer is e
 
 *	**text**
 
-	It compares the answer strings literally; no numerical interpretation is done at all (e.g., `1.0` would not be marked correct if the answer was `1`, even though they're numerically equal). The only text transformation is to strip leading and trailing whitespace before comparison.
+	It compares the answer strings literally; no numerical interpretation is done at all (e.g., `1.0` would be marked incorrect if the answer was `1`, even though they're numerically equal). The only text transformation is to strip leading and trailing whitespace before comparison.
 
 	```html
 	<p class="solution" data-type="text"><var>ANSWER</var></p>
