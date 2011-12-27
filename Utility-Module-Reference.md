@@ -138,10 +138,11 @@ out *and* become more familiar with the modules is to help us expand the documen
 >
 >      splitRadical( 12 ) = [2,3]
 
-`randRange( min, max, count )`
+`randRange( min, max, count1, count2 )`
 
 > Gets a random integer between min and max, inclusive
-> If a count is passed, it gives an array of random numbers in the range
+> If a count1 is passed, it gives an 1 dimensional array(1 x count1) of random numbers in the min - max range
+> If a count2 is passed, it gives an 2 dimensional array(count1 x count2) of random numbers in the min - max range
 
 `randRangeUnique( min, max, count )`
 
