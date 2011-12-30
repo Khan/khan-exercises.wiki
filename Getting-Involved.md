@@ -11,7 +11,7 @@ Have you tried fixing any bugs in our [issue tracker](https://github.com/Khan/kh
 
 Feel free to include more information in your comment regarding what the underlying problem might be. If you think you can fix the issue try submitting a [pull request](http://help.github.com/send-pull-requests/) to fix it!
 
-[We have an experimental tool](http://www.eater.net/khanissues/) to help sort through all the open issues. This tool sorts out the issues that have already been categorized as `realbug` or `notabug` and may make it easier to sift through the overwhelming number of open issues.
+[We have an experimental tool](http://www.eater.net/khanissues) to help sort through all the open issues. This tool sorts out the issues that have already been categorized as `realbug` or `notabug` and may make it easier to sift through the overwhelming number of open issues.
 
 ## Where is everybody?
 
