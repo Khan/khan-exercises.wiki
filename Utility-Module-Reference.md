@@ -247,12 +247,17 @@ out *and* become more familiar with the modules is to help us expand the documen
 `mixedFraction( number, n, d, defraction, reduce, small, parens )`
 
 > Formats the latex of the mixed fraction 'num n/d"
+
 > - For negative numbers, if it is a mixed fraction, make sure the whole
 > number portion is negative.  '-5, 2/3' should be 'mixedFraction(-5,2,3)'. Do not put negative for both whole number and numerator portion.
+
 > - Will use latex's `dfrac` unless `small` is specified as truthy.
+
 > - Will wrap the fraction in parentheses if necessary (ie, unless the fraction reduces to a positive integer) if `parens` is specified as truthy.
+
 > - Will reduce the fraction `n`/`d` if `reduce` is specified as truthy.
-> - Will defraction (spit out 0 if `n` is 0, spit out `n` if `d` is 1, or spit out `undefined` if `d` is 0) if `defraction` is specified as truthy. 
+
+> - Will defract ( i.e. spit out 0 if `n` is 0, spit out `n` if `d` is 1, or spit out `undefined` if `d` is 0) if `defraction` is specified as truthy. 
 
 `fractionReduce( n, d, small, parens )`
 
