@@ -242,7 +242,11 @@ out *and* become more familiar with the modules is to help us expand the documen
 > spit out `undefined` if `d` is 0) if `defraction` is specified as
 > truthy. 
 
-`mixedFractionFromImproper`
+`mixedFractionFromImproper( n, d, defraction, reduce, small, parens )`
+
+> Formats the latex of the mixed fraction equivalent of the improper fraction `n/d`.
+
+> For flags `defraction`, `reduce`, `small`, `parens`, see: `mixedFraction()` 
 
 `mixedFraction( number, n, d, defraction, reduce, small, parens )`
 
