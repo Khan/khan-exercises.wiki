@@ -138,6 +138,21 @@ If you want more information about the contents of an array you can use:
 
 This will create a number of divs that hold object values and key value pairs, respectively.
 
+If you just want to loop a certain number of times without iterating over some array, you can use something like this to print "Hi!" N times:
+
+```html
+<div data-each="N times">Hi!</div>
+```
+
+If you need a counter, you'd use something like this:
+
+```html
+<div data-each="N times as I">
+    I = <var>I</var>
+</div>
+```
+
+
 ##### Unwrapping
 
 ```html
