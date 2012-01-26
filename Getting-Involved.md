@@ -1,5 +1,9 @@
 So you want to get involved with the creation of new exercises? Awesome! Play around with [the exercises on the knowledge map](http://www.khanacademy.org/exercisedashboard) to get a sense of what's there and what's missing. You can find a diverse list of good exercises and helpful tips [here](https://github.com/Khan/khan-exercises/wiki/Good-examples-and-pro-tips). In true Khan Academy fashion, Sal and Marcia made [a few videos](http://vimeo.com/album/1688597) on how to make exercises, and the best way to learn is to try it out yourself. :)
 
+## Where is everybody?
+
+Come hang out with us in our [public chat room](http://www.hipchat.com/g2m3UVDtY)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work. If you'd like to do one of the tasks listed on Trello, let us know.
+
 ## What should I work on?
 
 Check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab) and pick a card with a green label. These cards are nicely scoped tasks to help you get acquainted with the code while improving our exercises.
@@ -12,10 +16,6 @@ Have you tried fixing any bugs in our [issue tracker](https://github.com/Khan/kh
 Feel free to include more information in your comment regarding what the underlying problem might be. If you think you can fix the issue try submitting a [pull request](http://help.github.com/send-pull-requests/) to fix it!
 
 [We have an experimental tool](http://www.eater.net/khanissues) to help sort through all the open issues. This tool sorts out the issues that have already been categorized as `realbug` or `notabug` and may make it easier to sift through the overwhelming number of open issues.
-
-## Where is everybody?
-
-Come hang out with us in our [public chat room](http://www.hipchat.com/g2m3UVDtY)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work. If you'd like to do one of the tasks listed on Trello, let us know.
 
 ## How do I share my work with millions of Khan Academy users?
 
