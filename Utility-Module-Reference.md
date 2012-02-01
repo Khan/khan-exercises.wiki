@@ -561,7 +561,17 @@ out *and* become more familiar with the modules is to help us expand the documen
 <h2 id="convert-values">convert-values</h2>
 <h2 id="exponents">exponents</h2>
 <h2 id="expressions">expressions</h2>
-<h2 id="polynomials">polynomials</h2>
+<h2 id="polynomials"><a name="wiki-polynomials">polynomials</a></h2>
+`Polynomial( minDegree, MaxDegree, coefs, variable, name)`
+
+> Creates a new Polynomial object with a degree within the range ["minDegree", "MaxDegree"].
+>
+> The "coefs" parameter is optional, but will assign the values given as coefficients.
+>
+> The "variable" parameter will use the given symbol as the variable in the polynomial. (Tip: use `randVar()` to randomly select a variable.)
+>
+>The "name" parameter creates an easy reference for the polynomial when generating hints.
+
 <h2 id="graphie">graphie</h2>
 
 `scaleVector`
