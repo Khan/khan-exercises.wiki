@@ -575,7 +575,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 <h2 id="graphie"><a name="graphie">graphie</a></h2>
 `init( options )`
 
-> Initializes a graphie object with the specified range and scale
+> Initializes a graphie object with the specified range and scale<br />
 > Args:<br />
 > `options` an object containing the following attributes:<br />
 > range: a 2-d array (ie. [ [ xStart, xEnd ], [ yStart, yEnd] ] )<br />
@@ -604,7 +604,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `arc( center, radius, startAngle, endAngle, sector [, style] )`
 
-> Draws a partial circle
+> Draws a partial circle<br />
 > Args:<br />
 > `center` a point<br />
 > `radius` a number<br />
@@ -619,7 +619,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `path( points [, style ] )`
 
-> Creates a path through each point specified in an array.
+> Creates a path through each point specified in an array.<br />
 > Args:<br />
 > `points` an array of points<br />
 > `style` optional style object
@@ -634,8 +634,8 @@ out *and* become more familiar with the modules is to help us expand the documen
 `grid( xRange, yRange [, style ] )`
 
 > Args:<br />
-> `xRange` an array of two numbers (ie. [xStart, xEnd])<br />
-> `yRange` an array of two numbers (ie. [yStart, yEnd])<br />
+> `xRange` an array of two numbers (ie. [ xStart, xEnd ])<br />
+> `yRange` an array of two numbers (ie. [ yStart, yEnd ])<br />
 > `style` optional style object
 
 `label( location, text, [, position, latex, style ] )`
@@ -647,11 +647,25 @@ out *and* become more familiar with the modules is to help us expand the documen
 > `latex` a boolean. The default is _true_.<br />
 > `style` optional style object (note: labels use _color:_ and _labelOpacity:_ attributes).
 
-`plotParametric`
+`plotParametric( fn, range )`
 
-`plotPolar`
+> Takes a function of x that returns a point, and a range
+> See also `plot`
+
+`plotPolar( fn, range )`
+
+> Takes a function of x that returns 2 scalar values to be applied to a circle equation (I think).<br />
+> `fn` a function<br />
+> `range` a range<br />
+> `style` optional style object
 
 `plot`
+
+> Draws the given function over the given range<br />
+> Args: <br />
+> `fn` a function that takes an x value and returns a y value.<br />
+> `range` an array (ie. [ xStart, yStart ] )<br />
+> `style` optional style object
 
 `style`
 
