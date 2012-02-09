@@ -588,8 +588,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 > Creates a path through points in specified in an array.
 >
-> Each point must be an array of length 2 (ie. `[x,y]`),
-> thus the argument for this function must be a two dimensional array of N x 2 where N must be at >= 2.
+> Each point must be an array of length 2 (ie. `[x,y]`), thus the argument for this function must be a 2-dimensional array of N x 2 where N >= 2 (eg. `[ [x1,y1],[x2,y2], ... ] ]`).
 
 `line`
 
