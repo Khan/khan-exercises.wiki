@@ -624,21 +624,28 @@ out *and* become more familiar with the modules is to help us expand the documen
 > `points` an array of points<br />
 > `style` optional style object
 
-`line( start, end [, style] )`
+`line( start, end [, style ] )`
 
 > Args:<br />
 > `start` a point<br />
 > `end` a point<br />
 > `style` optional style object
 
-`grid( xRange, yRange )`
+`grid( xRange, yRange [, style ] )`
 
 > Args:<br />
 > `xRange` an array of two numbers (ie. [xStart, xEnd])<br />
 > `yRange` an array of two numbers (ie. [yStart, yEnd])<br />
 > `style` optional style object
 
-`label`
+`label( location, text, [, position, latex, style ] )`
+
+> Args:<br />
+> `location` a point at the center unless position is specified<br />
+> `text` a string<br />
+> `position` a string matching one of the following: _center, above, above right, right, below right, below, below left, left, above left_. The default is _center_.<br />
+> `latex` a boolean. The default is _true_.<br />
+> `style` optional style object (note: labels use _color:_ and _labelOpacity:_ attributes).
 
 `plotParametric`
 
