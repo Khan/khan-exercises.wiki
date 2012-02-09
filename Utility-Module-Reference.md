@@ -572,7 +572,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 >
 >The "name" parameter creates an easy reference for the polynomial when generating hints.
 
-<h2 id="graphie">graphie</h2><a name="graphie"></a>
+<h2 id="graphie"><a name="graphie">graphie</a></h2>
 
 `scaleVector`
 
@@ -584,10 +584,13 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `arc`
 
-`path`
+`path( points )`
+
 > Creates a path through points in specified in an array.
 >
-> Each point must be an array of length 2 (ie `[x,y]`) thus the argument for this function must be a two dimensional array of N x 2 where N must be at >= 2.
+> Each point must be an array of length 2 (ie. `[x,y]`),
+> thus the argument for this function must be a two dimensional array of N x 2 where N must be at >= 2.
+
 `line`
 
 `grid`
