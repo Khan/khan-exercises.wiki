@@ -573,26 +573,70 @@ out *and* become more familiar with the modules is to help us expand the documen
 >The "name" parameter creates an easy reference for the polynomial when generating hints.
 
 <h2 id="graphie"><a name="graphie">graphie</a></h2>
+`init( options )`
+
+> Initializes a graphie object with the specified range and scale
+> Args:<br />
+> `options` an object containing the following attributes:<br />
+> range: a 2-d array (ie. [ [ xStart, xEnd ], [ yStart, yEnd] ] )<br />
+> _optional_<br />
+> scale: an array of two numbers [xScale, yScale]<br />
 
 `scaleVector`
 
 `scalePoint`
 
-`circle`
+`circle( center, radius [, style ] )`
 
-`ellipse`
+> Draws a circle on a graphie canvas with a center at the specified point.<br />
+> Args:<br />
+> `center` a point<br />
+> `radius` a number<br />
+> `style` optional style object
 
-`arc`
+`ellipse( center, radii [, style ] )`
 
-`path( points )`
+> Draws a ellipse on a graphie canvas with a center at the specified point.<br />
+> Args:<br />
+> `center` a point<br />
+> `radii` a point that is effectively the x radius and y radius<br />
+> `style` optional style object
 
-> Creates a path through points in specified in an array.
+`arc( center, radius, startAngle, endAngle, sector [, style] )`
+
+> Draws a partial circle
+> Args:<br />
+> `center` a point<br />
+> `radius` a number<br />
+> `startAngle` a number (degress)<br />
+> `endAngle` a number (degrees)<br />
+> `sector` a boolean - closes the arc by drawing lines from each endpoint of the arc to the center<br />
+> `style` optional style object
 >
-> Each point must be an array of length 2 (ie. `[x,y]`), thus the argument for this function must be a 2-dimensional array of N x 2 where N >= 2 (eg. `[ [x1,y1],[x2,y2], ... ] ]`).
+> Example: `arc( [ 2, 1 ], 1, 0, 180, false, { style: BLUE } )`<br />
+> This creates an open, blue semicircle (top half of a circle).
 
-`line`
 
-`grid`
+`path( points [, style ] )`
+
+> Creates a path through each point specified in an array.
+> Args:<br />
+> `points` an array of points<br />
+> `style` optional style object
+
+`line( start, end [, style] )`
+
+> Args:<br />
+> `start` a point<br />
+> `end` a point<br />
+> `style` optional style object
+
+`grid( xRange, yRange )`
+
+> Args:<br />
+> `xRange` an array of two numbers (ie. [xStart, xEnd])<br />
+> `yRange` an array of two numbers (ie. [yStart, yEnd])<br />
+> `style` optional style object
 
 `label`
 
@@ -601,8 +645,6 @@ out *and* become more familiar with the modules is to help us expand the documen
 `plotPolar`
 
 `plot`
-
-`init`
 
 `style`
 
