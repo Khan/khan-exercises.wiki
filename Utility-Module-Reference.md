@@ -582,9 +582,17 @@ out *and* become more familiar with the modules is to help us expand the documen
 > _optional_<br />
 > scale: an array of two numbers [xScale, yScale]<br />
 
-`scaleVector`
+`scaleVector( point )`
 
-`scalePoint`
+> Simply multiplies the x and y values of the point by the xScale and yScale respectively<br />
+> Args:<br />
+> `point` an array of two numbers
+
+`scalePoint( point )`
+
+> Modifies the points to be positioned to scale<br />
+> Args:<br />
+> `point` an array of two numbers
 
 `circle( center, radius [, style ] )`
 
@@ -669,13 +677,12 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `style( attrs [, fn ] )`
 
+> Sets the drawing style<br />
 > Args:<br />
-> `attrs` an object containing style attributes to change
+> `attrs` an object containing style attributes to change<br />
 > `fn` an optional function.
 >
 > If no function is supplied, the style changes will persist for this graphie object until they are explicitly changed again. If a function _is_ supplied, the style changes will only apply to draw calls made inside the function.
-
-> Sets the drawing style for the current
 
 <h2 id="graphie-geometry">graphie-geometry</h2>
 <h2 id="graphie-helpers-arithmetic">graphie-helpers-arithmetic</h2>
