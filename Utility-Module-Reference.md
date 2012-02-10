@@ -649,12 +649,12 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `plotParametric( fn, range )`
 
-> Takes a function of x that returns a point, and a range
+> Takes a function of x that returns a point, and a range.<br />
 > See also `plot`
 
 `plotPolar( fn, range )`
 
-> Takes a function of x that returns 2 scalar values to be applied to a circle equation (I think).<br />
+> Takes a function of x and maps it to polar coordinates.<br />
 > `fn` a function<br />
 > `range` a range<br />
 > `style` optional style object
@@ -667,7 +667,15 @@ out *and* become more familiar with the modules is to help us expand the documen
 > `range` an array (ie. [ xStart, yStart ] )<br />
 > `style` optional style object
 
-`style`
+`style( attrs [, fn ] )`
+
+> Args:<br />
+> `attrs` an object containing style attributes to change
+> `fn` an optional function.
+>
+> If no function is supplied, the style changes will persist for this graphie object until they are explicitly changed again. If a function _is_ supplied, the style changes will only apply to draw calls made inside the function.
+
+> Sets the drawing style for the current
 
 <h2 id="graphie-geometry">graphie-geometry</h2>
 <h2 id="graphie-helpers-arithmetic">graphie-helpers-arithmetic</h2>
