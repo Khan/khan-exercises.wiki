@@ -67,7 +67,7 @@ Using this technique you can easily generate many different styles of problems w
 
 In general, we would like exercises to be as modular as possible, so consider creating multiple separate exercises unless the problems you are considering are fundamentally very similar. 
 
-### Similar Problems, Completely Difference Structures
+### Similar Problems, Completely Different Structures
 
 There are times where you will want two types of problems in the same exercise that share nothing in common, not even variables.  The following is the basic layout for an X problem, X structure exercise (This is everything between the `<div class="exercise">` tags:
 
