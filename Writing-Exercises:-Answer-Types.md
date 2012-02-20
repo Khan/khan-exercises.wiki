@@ -75,6 +75,12 @@ There are a few answer types available. You can specify what type of answer is e
 	```html
 	<p class="solution" data-type="decimal">1.0</p>
 	```
+        
+	If an error margin needs to be allowed in the answer, as is the case in many statistics problems, you can specify the amount of error that is to be allowed.
+ 
+	```html
+	<p class="solution" data-inexact data-max-error="0.1" data-type="decimal">1.0</p>
+	```
 
 *	**rational**
 
