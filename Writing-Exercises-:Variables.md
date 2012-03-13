@@ -49,8 +49,8 @@ If you want to make sure certain conditions are met when choosing variables, add
 
 ```html
   <div class="vars" data-ensure="A > B">
-      <var id="A">randRange(1, 10)</div>
-      <var id="B">randRange(1, 10)</div>
+      <var id="A">randRange(1, 10)</var>
+      <var id="B">randRange(1, 10)</var>
   </div>
 ```
 
