@@ -23,7 +23,7 @@
 
 # Useful tips
 
-* You can append `&debug` to the end of the exercise URL (ex: `addition_1.html?seed=144&problem=0&debug`) to see the values of the variables used in the problem. In this special `debug` mode, you can type "h" to reveal the next hint.
+* You can append `?debug` to the end of the exercise URL (ex: `addition_1.html?seed=144&problem=0&debug`) to see the values of the variables used in the problem. In this special `debug` mode, you can type "h" to reveal the next hint.
 
 * Sometimes you'll make changes to the code that aren't reflected when you open the exercise in your browser. Try emptying the cache!
 
