@@ -75,7 +75,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `getGCD( a, b )`
 
-> Returns the greatest common denominator given two numbers, a and b.
+> Returns the greatest common divisor given two numbers, a and b.
 
 `getLCM( a, b )`
 
