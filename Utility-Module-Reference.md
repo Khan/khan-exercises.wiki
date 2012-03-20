@@ -277,6 +277,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 >     piFraction( 1.57 ) = \frac{1}{2}\pi
 
 `reduces ( n, d )`
+
 > Boolean returns true if the given fraction can be reduced.
 
 `fractionSimplification`	
