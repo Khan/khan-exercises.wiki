@@ -284,7 +284,13 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `mixedOrImproper`
 
-`splitRadical`
+`splitRadical( x )`
+
+> Simplifies a radical down to it's simplest form. Returns an array of two integers, 
+> the first being the number outside the radical sign, and the second being 
+> the number inside the radical sign (same function as in math.js).
+>
+>      splitRadical( 12 ) = [2,3]
 
 `formattedSquareRootOf`
 
