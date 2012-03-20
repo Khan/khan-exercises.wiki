@@ -300,7 +300,11 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `Cardinal`
 
-`quadraticRoots`
+`quadraticRoots ( a, b, c )`
+
+> Returns a string with the expression for the formatted roots of the quadratic equation with coefficients a, b, and c. Depends on expression.js for formatting. 
+>
+>     "x = \pm 3"
 
 `commafy`
 
