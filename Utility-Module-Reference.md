@@ -569,6 +569,10 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 > Incorrectly finds the derivative of a polynomial by not multiplying coefficients.
 
+`ddxPolynomialWrong5( poly )`
+
+> Incorrectly finds the derivative of a polynomial by flipping the signs on all terms.
+
 <h2 id="congruence">congruence</h2>
 <h2 id="convert-values">convert-values</h2>
 <h2 id="exponents">exponents</h2>
