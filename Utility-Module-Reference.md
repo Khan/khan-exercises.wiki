@@ -68,11 +68,11 @@ out *and* become more familiar with the modules is to help us expand the documen
 >     padDigitsToNum([ 1, 2 ], 4) = [ 1, 2, 0, 0 ]
 >     padDigitsToNum([ 8, 7 ], 1) = [ 8, 7 ]
 
-'placesLeftOfDecimal'
+`placesLeftOfDecimal`
 
 >     [ "one", "ten", "hundred", "thousand" ]
 
-'placesRightOfDecimal'
+`placesRightOfDecimal`
 
 >     [ "one", "tenth", "hundredth", "thousandth" ]
 
