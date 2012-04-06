@@ -49,26 +49,40 @@ out *and* become more familiar with the modules is to help us expand the documen
 >
 >     digits( 376 ) = [ 6, 7, 3 ]
 
- * `integerToDigits`
+`integerToDigits( n )`
 
 > Returns an array of the digits of a nonnegative integer
 >
 >     digits( 376 ) = [ 3, 7, 6 ]
 
-`digitsToInteger`
+`digitsToInteger( digits )`
 
 > Returns an integer from an array of the digits
 >
 >     digits([ 6, 7, 3 ]) = 673
 
-`padDigitsToNum`
+`padDigitsToNum( digits, num )`
 
 > Given an array of digits, returns a new one padded with enough 0's (at the end) to make the array of length `num`
 >
->     padDigitsToNum([1, 2], 4) = [1, 2, 0, 0]
->     padDigitsToNum([8, 7], 1) = [8, 7]
+>     padDigitsToNum([ 1, 2 ], 4) = [ 1, 2, 0, 0 ]
+>     padDigitsToNum([ 8, 7 ], 1) = [ 8, 7 ]
 
-`powerToPlace`
+'placesLeftOfDecimal'
+
+>     [ "one", "ten", "hundred", "thousand" ]
+
+'placesRightOfDecimal'
+
+>     [ "one", "tenth", "hundredth", "thousandth" ]
+
+`powerToPlace( power )`
+
+> Returns the name of the place value corresponding to 'power'^10
+> (Is limited to the data contained in 'placesLeftOfDecimal' and 'placesRightOfDecimal')
+>
+>     powerToPlace( 2 ) = "hundred"
+>     powerToPlace( -1 ) = "tenth"
 
 `roundTowardsZero( a )`
 
