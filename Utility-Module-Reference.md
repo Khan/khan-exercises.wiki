@@ -78,8 +78,9 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `powerToPlace( power )`
 
-> Returns the name of the place value corresponding to 'power'^10
-> (Is limited to the data contained in 'placesLeftOfDecimal' and 'placesRightOfDecimal')
+> Returns the name of the place value corresponding to `power`^10
+>
+> (Is limited to the data contained in `placesLeftOfDecimal` and `placesRightOfDecimal`)
 >
 >     powerToPlace( 2 ) = "hundred"
 >     powerToPlace( -1 ) = "tenth"
@@ -100,7 +101,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 > Returns lowest common multiple given two numbers, a and b.
 
-`getPrime`
+`getPrime()`
 
 > Returns a random prime number.
 
@@ -116,24 +117,24 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 > Checks if the given number n is even.
 
-`getOddComposite`
+`getOddComposite( min, max )`
 
-> Returns a random odd composite number between min and max. Default values are min = 0 and max = 100. Only returns 
-> numbers between 0 and 100, even if min < 0 or max > 100.
+> Returns a random odd composite number between min and max. Default values are `min` = 0 and `max` = 100. Only returns 
+> numbers between 0 and 100, even if `min` < 0 or `max` > 100.
 
 `getEvenComposite( min, max )`
 
-> Returns a random even composite number between min and max. Default values are min = 0 and max = 100. Only returns 
-> numbers between 0 and 100, even if min < 0 or max > 100.
+> Returns a random even composite number between min and max. Default values are `min` = 0 and `max` = 100. Only returns 
+> numbers between 0 and 100, even if `min` < 0 or `max` > 100.
 
 `getComposite()`
 
-> Returns a composite number between 0 and 100. Unlike getEvenComposite() and getOddComposite(), getComposite() does not 
+> Returns a composite number between 0 and 100. Unlike `getEvenComposite()` and `getOddComposite()`, `getComposite()` does not 
 > take any arguments.
 
 `getPrimeFactorization( x )`
 
-> Returns an array of the prime factors of x.
+> Returns an array of the prime factors of `x`.
 > 
 >     getPrimeFactorization( 54 ) = [2,3,3,3]
 
@@ -215,6 +216,12 @@ out *and* become more familiar with the modules is to help us expand the documen
 > Works the same way as floorTo(), but rounds x up instead of down.
 
 `toFraction( decimal, tolerance )`
+
+> Returns a fraction equivalent to a decimal in the form of an array of integers. `Tolerance` is optional and is set to 2^-46 by default.
+>
+>     toFraction( 4/8 ) => [ 1, 2 ]
+>     toFraction( 0.666 ) => [ 333, 500 ]
+>     toFraction( 0.666, 0.001 ) => [ 2, 3 ]
 
 `shuffle( array, count )`
 
