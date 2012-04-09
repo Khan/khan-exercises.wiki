@@ -46,7 +46,7 @@ Options can be set to control how the point behaves:
 
    - `constraints.constrainY`: Set to true to only permit the point to be dragged left and right.
 
-   - `constraints.fixedDistance`: This object allows you to constrain the point to always be a fixed distance from another point. In other words, it gives you a point that moves in a circle. Set `fixedDistance.dist` to the radius of the circle and `fixedDistance.point` to a (possibly invisible) movablePoint that defines the center.
+   - `constraints.fixedDistance`: This object allows you to constrain the point to always be a fixed distance from another point. In other words, it gives you a point that moves in a circle. Set `fixedDistance.dist` to the radius of the circle and `fixedDistance.point` to a (possibly invisible) movablePoint or simply a coordinate pair [x, y] that defines the center.
 
    - `constraints.fixedAngle`: This object allows you to constrain the point to only move in a straight line at a particular angle. You provide the `angle` and the coordinates of the `vertex` and another `ref` point point that together define the line along which the point may move.
 
