@@ -41,7 +41,28 @@ After your new branch has been pushed to your repository you can now send a [pul
 ## Best Practices
 
 * Make sure you include as little JavaScript code inside your exercises as possible. Try to strip out un-needed methods and move extraneous (but reusable) code into the utility modules (located in `utils/`).
-* Be sure to use good code formatting when writing your script. We tend to follow the [jQuery Core Styling Guidelines](http://docs.jquery.com/JQuery_Core_Style_Guidelines).
+* Be sure to use good code formatting when writing your script. We tend to follow the [jQuery Core Styling Guidelines](http://docs.jquery.com/JQuery_Core_Style_Guidelines) with some important exceptions:
+ * we use 4 space indents instead of tabs.
+ * we use `$` rather than `jQuery`
+ * we do not use the liberal spacing with brackets and parens as indicated in the style guide. That is, if-expressions, loop conditions, and functions should follow normal, tight wrapping:
+
+ YES:
+
+    if (condition) {
+        functionCall(bar, ["hi"], function() {
+            return 42;
+        });
+    }
+
+  NO:
+
+    if ( condition ) {
+        functionCall( bar, [ "hi" ], function() {
+            return 42;
+        } );
+    }
+
+
 * Avoid multiple choice in favor of free answer where possible.
 * Focus on both question and hint clarity. Exercises do not have to match relevant videos' content word for word, but they should be on par in terms of quality.
 * Make good use of colors, and take inspiration from existing exercises for picking them. Remember that some people are color-blind, so make sure that everything would still be clear with shades of gray instead of colors.
