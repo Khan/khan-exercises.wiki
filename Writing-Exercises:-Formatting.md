@@ -61,7 +61,7 @@ I want to go to the store.
 You can even specify alternate text inside your alternate text, ad infinitum:
 
 ```html
-<p class="spin">Julian really likes {playing {chess|{ping pong|table tennis} in his basement.}|dancing}.</p>
+<p class="spin">Julian really likes {playing {chess|{ping pong|table tennis} in his basement}|dancing}.</p>
 ```
 
 Which would choose between the following sentences:
