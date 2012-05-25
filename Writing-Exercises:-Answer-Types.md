@@ -147,6 +147,7 @@ There are a few answer types available. You can specify what type of answer is e
 
 	This example allows the user to provide two answers that can be entered in either order. In this case, the solutions to a quadratic equation:
 
+	```html
 	    <div class="solution" data-type="set">
 	        <div class="set-sol"><var>A</var></div>
 	        <div class="set-sol"><var>B</var></div>
@@ -154,13 +155,15 @@ There are a few answer types available. You can specify what type of answer is e
 	            <p><code>x = </code><span class="entry"></span> or</p>
 	            <p><code>x = </code><span class="entry"></span></p>
 	        </div>
-	        <p class="example">two integers like <code>6</code>
+	        <p class="example">two integers like <code>6</code> or <code>9</code></p>
 	    </div>
+	```
 
 	The code consists of three sections: the `set-sol` elements, the `input-format` element, and the `example` elements. The `set-sol` elements list the correct answers to the question. In the example above, it's the values of the variables A and B. The `input-format` section defines what the solution area looks like to the student. Within the `input-format` element, you also provide one or more `entry` elements to create blanks where the student will enter his or her answer. In the example above, there are two `entry` elements, so the student would be expected to provide two answers (A and B, but in either order). The `example` elements function in the same way as described in multiple above.
 
 	The next example provides two right answers, and the user may enter either one of them:
 
+	```html
 	    <div class="solution" data-type="set">
 	        <div class="set-sol"><var>X1</var></div>
 	        <div class="set-sol"><var>X2</var></div>
@@ -169,11 +172,13 @@ There are a few answer types available. You can specify what type of answer is e
 	        </div>
 	        <p class="example">an integer, like <code>6</code>
 	    </div>
+	```
 
 	Because there is only one `entry` element in the `input-format`, there will only be a single text box to enter an answer. Because there are fewer `entry` elements (one) than correct answers (two `set-sol` elements), the user is allowed to enter either answer. You can extend this by providing any number of inputs and/or correct answers.
 
 	The next example is like the previous in that there are two correct answers and the user may enter either one of them, but in this case the answers are themselves `multiple` answers. In other words this requires the student to provide (X1 and Y1 and SLOPE) or (X and Y and SLOPE):
 
+	```html
 	    <div class="solution" data-type="set">
 	        <div class="set-sol" data-type="multiple">
 	            <span class="sol"><var>X1</var></span>
@@ -194,15 +199,19 @@ There are a few answer types available. You can specify what type of answer is e
 	            </p>
 	        </div>
 	    </div>
+	```
 
 	In this example, the user is asked to provide two numbers that multiply to 15. The solution type is going to be "multiple", since the answer could be "3 and 5" or "1 and 15", but not "5 and 15" as the second factor depends on the first. Let's say you have defined a variable that is an array of the factors of 15:
 
+	```html
 	        <div class="vars">
 	            <var id="FACTORS">[1, 3, 5, 15]</var>
 	        </div>
+	```
 
 	The solution can be implemented by utilizing the "set" and "multiple" solution types as in the example above, iterating through the array of factors and defining the second acceptable answer as 15 divided by the current element. Notice the use of `data-each` when setting the solutions.
 
+	```html
 	    <div class="solution" data-type="set">
 	        <div class="set-sol" data-type="multiple" data-each="FACTORS as factor">
 	            <span class="sol"><var>factor</var></span>
@@ -216,6 +225,7 @@ There are a few answer types available. You can specify what type of answer is e
 	            </div>
 	        </div>
 	    </div>
+	```
 
 *	**custom**
 
