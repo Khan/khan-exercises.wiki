@@ -26,11 +26,15 @@ There are a few answer types available. You can specify what type of answer is e
 
 	The above markup will generate a problem that has 5 possible choices to choose from, one of which is the valid solution. Note that when you use multiple choice formatting you can let the user pick from more-complicated answers (such as formulas).
 
+	Example: [Limits 2](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/limits_2.html)
+
 	The framework also gives you the ability to provide more possible choices than what may actually be displayed. For example you could provide a total of 5 choices (1 solution + 4 other choices) but only show 3 of them (1 of which will always be the valid answer).
 
 	```html
 	<ul class="choices" data-show="3"> ... </ul>
 	```
+
+	Example: [Plugging in Values](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/plugging_in_values.html)
 
 	Additionally the framework provides a mechanism for supplying a "None of the above" choice as a viable option. All you would need to do is supply a `data-none="true"` attribute on your choices UL to enable it, like so:
 
@@ -39,6 +43,8 @@ There are a few answer types available. You can specify what type of answer is e
 	```
 
 	In this example, 5 possible choices will be displayed - one of which will be the "None of the above" choice. It's possible that the valid solution will be hidden and that "None of the above" will be the correct answer.
+
+	Example: [Multiplying Polynomials](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/multiplying_polynomials.html)
 
 *	**list**
 	If your exercise involves asking the user something like an inequality, where you want the answer or part of the answer to be one of a list of options, you can have the answer come from a drop down menu.
@@ -55,6 +61,8 @@ There are a few answer types available. You can specify what type of answer is e
 
 	This produces drop down menu in the answer area with <, >, <= and >= options and then a free answer box with type rational.  Thus, the list answer type takes in an array and outputs a drop down menu.
 
+	Example: [Range of a Function](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/range_of_a_function.html)
+
 *	**category** (a type of radio)
 
 	If your exercise involves asking the user to choose from the same set of choices displayed in the same order every time, supply a `data-category="true"` attribute. Note that you should supply the solution in the unordered list as well (Normal radio answers only have wrong answers in the unordered list.).
@@ -68,6 +76,8 @@ There are a few answer types available. You can specify what type of answer is e
 	</ul>
 	```
 
+	Example: [Scaling Vectors](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/scaling_vectors.html)
+
 *	**decimal**(decimal)
 
 	Just like **text** except it compares numerical equality. With `decimal`, `1.0` is the same as `1` is the same as `1`, but no other evaluation is done so fractions and the like don't work.
@@ -76,11 +86,15 @@ There are a few answer types available. You can specify what type of answer is e
 	<p class="solution" data-type="decimal">1.0</p>
 	```
         
+	Example: [Units](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/units.html)
+
 	If an error margin needs to be allowed in the answer, as is the case in many statistics problems, you can specify the amount of error that is to be allowed.
  
 	```html
 	<p class="solution" data-inexact data-max-error="0.1" data-type="decimal">1.0</p>
 	```
+
+	Example: [Standard Deviation](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/standard_deviation.html)
 
 *	**rational**
 
@@ -90,7 +104,11 @@ There are a few answer types available. You can specify what type of answer is e
 	<p class="solution" data-type="rational"><var>2/3</var></p>
 	```
 
+	Example: [Subtracting Fractions](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/subtracting_fractions.html)
+
 	By default, answers must be reduced to be considered correct. (`4/6` would not be a correct answer.) If you want to specifically allow unsimplified answers, add `data-simplify="optional"` to the element containing the solution.
+
+	Example: [Adding fractions with common denominators](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/adding_fractions_with_common_denominators.html)
 
 *	**radical**
 
@@ -102,9 +120,11 @@ There are a few answer types available. You can specify what type of answer is e
 	</div>
 	```
 
+	Example: [Pythagorean Theorem 1](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/pythagorean_theorem_1.html)
+
 *	**line**
 
-       Use this if the answer is a function, like 2(3x + 7)/5. Currently being developed, see the equation of a hyperbola for an example of use.
+       Use this if the answer is a function, like 2(3x + 7)/5. Currently being developed.
 
 *	**regex**
 
