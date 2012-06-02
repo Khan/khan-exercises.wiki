@@ -24,7 +24,7 @@ There are a few answer types available. You can specify what type of answer is e
 	</ul>
 	```
 
-	The above markup will generate a problem that has 5 possible choices to choose from, one of which is the valid solution. Note that when you use multiple choice formatting you can let the user pick from more-complicated answers (such as formulas).
+	The above markup will generate a problem that has 5 possible choices to choose from, one of which is the valid solution. Note that when you use multiple choice formatting you can let the user pick from more-complicated answers (such as formulas). **Do not put the correct answer among the choices, unless you are using category.**
 
 	Example: [Limits 2](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/limits_2.html)
 
