@@ -2,7 +2,7 @@
 
 Inside `<var>` tags, you can set more than one variable at once, by putting commas between them, and having an array inside the tag. For example:
 
-    <var id="A, B, C">[1, 2, 3]</var>
+    <var id="A,B,C">[1, 2, 3]</var>
 
 will set `A` to 1, `B` to 2, and `C` to 3.
 
