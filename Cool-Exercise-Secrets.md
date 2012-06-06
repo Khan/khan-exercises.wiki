@@ -1,4 +1,4 @@
-## Setting multiple variables at once
+## Setting multiple variables at once (destructuring assignment)
 
 Inside `<var>` tags, you can set more than one variable at once, by putting commas between them, and having an array inside the tag. For example:
 
