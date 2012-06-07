@@ -20,3 +20,15 @@ Example:
     </div>
 
 Here, `cool-problem` will be chosen 14.7 times as often as `not-as-cool-problem` will.
+
+## Running Javascript
+
+If you need to run some arbitrary javascript inside hints, just enclose it in a graphie div! Make sure you include graphie for your exercise, though. 
+
+Example:
+
+    <div class="graphie">
+        alert("Hello, user!");
+    </div>
+
+This would open an alert when the user reaches that hint. Don't actually use alerts though.
