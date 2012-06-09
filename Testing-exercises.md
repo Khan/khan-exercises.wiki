@@ -1,4 +1,4 @@
-**Warning: As for Dec 2011 the test's haven't been kept to date and fail miserably**
+**Warning: As of Dec 2011 the tests haven't been kept to date and fail miserably**
 ***
 
 
