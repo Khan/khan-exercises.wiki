@@ -22,7 +22,7 @@ The first hint will be the "Remember that..." paragraph; the second hint will be
 The last hint of every problem should be the problem's answer. The hints should guide the user to this answer.
 
 ### Hint Template Inheritance
-(Does not work at the moment, see issue #134)
+(Does not work at the moment, see [issue #134](https://github.com/Khan/khan-exercises/issues/134))
 
 It may also be useful to display a hint, and then replace certain values or append contents to it later. In these cases, you can make use of hint template inheritance. For example, if you want to replace a value, you could do something like this:
 
