@@ -46,7 +46,7 @@ After your new branch has been pushed to your repository you can now send a [pul
  * we use `$` rather than `jQuery`
  * we do not use the liberal spacing with brackets and parens as indicated in the style guide. That is, if-expressions, loop conditions, and functions should follow normal, tight wrapping:
 
- YES:
+YES:
 
     if (condition) {
         functionCall(bar, ["hi"], function() {
@@ -54,7 +54,7 @@ After your new branch has been pushed to your repository you can now send a [pul
         });
     }
 
-  NO:
+NO:
 
     if ( condition ) {
         functionCall( bar, [ "hi" ], function() {
