@@ -8,6 +8,7 @@
 * [Multiple Problem Structure] (https://github.com/Khan/khan-exercises/wiki/Writing-exercises:-Multiple-Problem-Structure)
 * [Formatting] (https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Formatting)
 * [Graphs] (https://github.com/Khan/khan-exercises/wiki/Graphs)
+* [Graphing API] (https://github.com/Khan/khan-exercises/wiki/Graphing-API)
 * [Geometry] (https://github.com/Khan/khan-exercises/wiki/Geometry)
 * [Interactive Exercises] (https://github.com/Khan/khan-exercises/wiki/Writing-interactive-exercises)
 * [Summative Exercises] (https://github.com/Khan/khan-exercises/wiki/Summative-exercises)
