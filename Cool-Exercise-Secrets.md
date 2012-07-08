@@ -35,10 +35,14 @@ This would open an alert when the user reaches that hint. Don't actually use ale
 
 ## Adding definitions for terms
 
-If there is a term in an exercise that the user might not know, but you don't want to add an entire hint or paragraph for explaining it, you can use a definition tag.
+If there is a term in an exercise that the user might not know, but you don't want to add an entire hint or paragraph for explaining it, you can use a definition tag.  You must first put the `subhints` module in the `data-require` attribute of the `html` element of the page for definitions to work.
 
 Example:
-
+```
+<html data-require="math subhints">
+.
+.
+.
     <p>
        This
        <a href="#" class="show-definition" data-definition="hyper-toroidal">hyper-toroidal</a>
@@ -47,5 +51,7 @@ Example:
     <div class="definition" id="hyper-toroidal">
         I don't actually know what this means, but it sounds pretty cool!
     </div>
+```
 
 Here, if the user hovers over the word `hyper-toroidal`, they will see a definition pop up.
+
