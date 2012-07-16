@@ -1,8 +1,8 @@
 It is possible to use Khan Academy to make your own flashcards with photos, but it is a little tricky.  You have to use variables to compose an image tag.  
 
-In order to be able to load different pictures each time we load a new question, we need the ability to swap out the pathname in an image tag.  Since it isn't possible to put <var></var> inside an img tag, we need to use vars to stich together a string that is our image tag.
+In order to be able to load different pictures each time we load a new question, we need the ability to swap out the pathname in an image tag.  Since it isn't possible to put <var></var> inside an img tag, we need to use vars to stitch together a string that becomes our image tag.
 
-So let's start stiching.  Let's create a string fo the unchanging bit so the image tag.
+So let's start stitching.  Let's create a variable that is a string for the unchanging bit of the image tag.
 
 	        <var id="IMG">"img class=flashcard src="</var>
 
@@ -28,7 +28,7 @@ The above bit is complicated, so let's go through it step by step.  The F_NAME v
 
 Of course, we only want to pass one flashcard, not the whole array, so we pass the whole array into the randFromArray function.  This gives us one random flashcard from our array.  
 
-Now let's stich everything together.  
+Now let's stitch everything together.  
 
 	        <var id="IMG_STR">  
 	        ( function() {
@@ -40,11 +40,9 @@ Now let's stich everything together.
 	        
 	        </var>
 
+The var tag acts like a very specific <script></script> tag.  It takes a javascript variable and makes it availible for display on the page.  As a result, you can use javascript inside the <var></var> page to make a javascript variable.  The code above returns a string that is the image tag for the picture of our current flashcard.  This string is inserted into the question div and is rendered as an image in the html code.  And voila!  We have made a flashcard.  
 
-
-
-
-
+Below is the code for the whole flashcard program.  In order to make it work, you will have to change the filename paths in the F_NAME variable to something in your local path to make it work. 
 
 	<!DOCTYPE html> 
 	<html data-require="math graphie graphie-helpers">
