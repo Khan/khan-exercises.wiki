@@ -3,7 +3,7 @@ It is possible to use Khan Academy to make your own flashcards with photos, but 
 In order to be able to load different pictures each time we load a new question, we need the ability to swap out the pathname in an image tag.  Since it isn't possible to put <var></var> inside an img tag, we need to use vars to stich together a string that is our image tag.
 
 So let's start stiching.  Let's create a string fo the unchanging bit so the image tag.
-    <var id="IMG">"img class=flashcard src="</var>
+         <var id="IMG">"img class=flashcard src="</var>
 
 
 In order to create flashcards, you need three variables. 
