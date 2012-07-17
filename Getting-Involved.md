@@ -44,7 +44,7 @@ After your new branch has been pushed to your repository you can now send a [pul
 * Be sure to use good code formatting when writing your script. We tend to follow the [jQuery Core Styling Guidelines](http://docs.jquery.com/JQuery_Core_Style_Guidelines) with some important exceptions:
  * we use 4 space indents instead of tabs.
  * we use `$` rather than `jQuery`
- * we do not use the liberal spacing with brackets and parens as indicated in the style guide. That is, if-expressions, loop conditions, and functions should follow normal, tight wrapping:
+ * we do not use the liberal spacing with square brackets and parens as indicated in the style guide, except within object literals. That is, if-expressions, loop conditions, and functions should follow normal, tight wrapping:
 
 YES:
 
