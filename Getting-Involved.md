@@ -4,7 +4,7 @@ In true Khan Academy fashion, Sal and Marcia made [a few videos](http://vimeo.co
 
 ## Where is everybody?
 
-Come hang out with us in our [public chat room](http://www.hipchat.com/g2m3UVDtY)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work. If you'd like to do one of the tasks listed on Trello, let us know.
+Come hang out with us in our [public chat room](http://www.hipchat.com/gBuXeXUWH)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work. If you'd like to do one of the tasks listed on Trello, let us know.
 
 ## What should I work on?
 
