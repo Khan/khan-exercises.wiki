@@ -52,6 +52,7 @@ YES:
         functionCall(bar, ["hi"], function() {
             return 42;
         });
+        return { color: "red" };
     }
 
 NO:
@@ -60,6 +61,7 @@ NO:
         functionCall( bar, [ "hi" ], function() {
             return 42;
         } );
+        return {color: "red"};
     }
 
 
