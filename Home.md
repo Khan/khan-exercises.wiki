@@ -28,7 +28,7 @@ To ensure that our exercises stay helpful and high quality, we have some guideli
 
 Our content standards guide. Look here to find hints, guidelines, and rules for making exercises that work well with the rest of the Khan Academy exercises.
 
-### Style and coding guide (In progress!)
+### [Coding and style guide](https://github.com/Khan/khan-exercises/wiki/Coding-and-Style-guide)
 
 Our coding standards guide. Look here to find our coding style guide, as well as some good practices to make sure that your exercise code is top notch.
 
