@@ -1,21 +1,21 @@
-**# What makes a good exercise?**
+# What makes a good exercise?
 
 Before submitting an exercise, check that your exercise meets each requirement.  If one of the exercises already published doesn't follow these guidelines, please help fix it!
 
 
-**### _____ Did you test your exercise with someone who has never seen it?**
+### _____ Did you test your exercise with someone who has never seen it?
 
 Have the user try out the exercise without your explanation of any of it.  After the user tries a set of problems on their own, check that the user tested all problem types and read all the hints.  
 
 
-**### _____ Is it clear what the user should do?**
+### _____ Is it clear what the user should do?
 
 When you tested your exercise, did the user know immediately what it is they're supposed to do? If not, can you write a concise (one sentence) explanation, like "drag the point to a zero of the function"? If not, change how your exercise works and test it again.
 
 No explanation should be necessary for anything other than "how do I answer this question," and even this should be easily discoverable.
 
 
-**### _____ Does your exercise focus on one (and only one) skill?**
+### _____ Does your exercise focus on one (and only one) skill?
 
 Ensure each skill needed to solve your exercise is a reasonable prerequisite.  For example, it is fair to assume that someone working on a probability exercise understands basic fractions. By contrast, for an exercise on area of a triangle, including a trigonometric identity distracts from the topic as it requires learning trigonometry before mastering area. 
 
