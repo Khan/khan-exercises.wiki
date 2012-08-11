@@ -41,8 +41,8 @@ Map out the important cases for your skill. In our exponents example, those case
 
 Your hints should 
 1. Give the general principle
-2. Walk the learner through how to use this principle in this case
-3. Provide the answer
+1. Walk the learner through how to use this principle in this case
+1. Provide the answer
 
 If possible, it is much, much better to show **why** the principle applies in this case. For a good case study, look at [this exercise](http://www.khanacademy.org/math/geometry/basic-geometry/e/area_of_triangles_1). For right and acute triangles, it is easy and informative to show where the formula `1/2 b * h` comes from. For obtuse triangles, it is difficult to do so without using algebra, in which proficiency is not assumed for this exercise. So, this explanation is left out for the obtuse triangle problem type.
 
