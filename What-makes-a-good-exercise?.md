@@ -1,11 +1,11 @@
 # What makes a good exercise?
 
-Before submitting an exercise, check that your exercise meets each requirement.  If one of the exercises already published doesn't follow these guidelines, please help fix it!
+Before submitting an exercise, check that you can answer "yes" to each question below.  If one of the exercises already published doesn't follow these guidelines, please help fix it!
 
 
-### _____ Did you test your exercise with someone who has never seen it?
+### _____ Did someone else test your exercise?
 
-Have the user try out the exercise without your explanation of any of it.  After the user tries a set of problems on their own, check that the user tested all problem types and read all the hints.  
+Ask someone who has never seen the exercise to try it out.  Have the user go through the exercise without any explanation.  After the user tries a set of problems on their own, check that the user tested all problem types and read all the hints.  
 
 
 ### _____ Is it clear what the user should do?
@@ -53,6 +53,4 @@ The difficult part of the exercise should be the concept you are focusing on; ev
 
 ###___ Does your exercise use everyday language?
 
-Supererogatory prolixity arrests didactic enterprises. In other words, technical or wordy language is confusing. For example, we prefer "next to" instead of "adjacent."
-
-The only time technical language should be used is when knowing this language is crucial to developing the specific skill in the exercise.
+Supererogatory prolixity arrests didactic enterprises. In other words, technical or wordy language is confusing. For example, we prefer "next to" instead of "adjacent."  Only use technical language when knowing this language is crucial to developing the specific skill in the exercise.
