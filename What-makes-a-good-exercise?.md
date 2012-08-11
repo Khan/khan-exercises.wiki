@@ -51,7 +51,7 @@ If possible, it is much, much better to show **why** the principle applies in th
 
 The difficult part of the exercise should be the concept you are focusing on; everything else should be as straightforward as possible.  In the example of the probability exercise, the main difficulty should be figuring out what probability concept to use, **not** multiplying two huge numbers.
 
-___ Does your exercise use everyday language?
+###___ Does your exercise use everyday language?
 
 Supererogatory prolixity arrests didactic enterprises. In other words, technical or wordy language is confusing. For example, we prefer "next to" instead of "adjacent."
 
