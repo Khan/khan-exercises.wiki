@@ -24,7 +24,7 @@ If you are ready to put in the effort, help us make some cool new exercises! We 
 
 To ensure that our exercises stay helpful and high quality, we have some guidelines that they have to follow. We have two overarching standards, content standards and coding standards:
 
-### [What makes a good exercise?](https://github.com/Khan/khan-exercises/wiki/What-Makes-a-Good-Exercise%3F)
+### [What makes a good exercise?](https://github.com/Khan/khan-exercises/wiki/Checklist:-What-Makes-a-Good-Exercise%3F)
 
 Our content standards guide. Look here to find hints, guidelines, and rules for making exercises that work well with the rest of the Khan Academy exercises.
 
