@@ -70,7 +70,7 @@ Example:
     <p>
        This
        <a href="#" class="show-definition" data-definition="hyper-toroidal">hyper-toroidal</a>
-       circle is very unique
+       circle is unique
     </p>
     <div class="definition" id="hyper-toroidal">
         I don't actually know what this means, but it sounds pretty cool!
