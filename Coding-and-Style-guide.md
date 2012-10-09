@@ -26,7 +26,7 @@ For example, we do stuff like this:
 And not like this:
 
     if ( condition ) {
-        functionCall( bar, [ "hi" ], function() {
+        functionCall( bar, [ "hi" ], function () {
             return 42;
         } );
         return {color: "red"};
