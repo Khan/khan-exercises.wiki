@@ -1,7 +1,5 @@
 So you want to get involved with the creation of new exercises? Awesome! Play around with [the exercises on the knowledge map](http://www.khanacademy.org/exercisedashboard) to get a sense of what's there and what's missing. You can find a diverse list of good exercises and helpful tips [here](https://github.com/Khan/khan-exercises/wiki/Good-examples-and-pro-tips). 
 
-In true Khan Academy fashion, Sal and Marcia made [a few videos](http://vimeo.com/album/1688597) on how to make exercises, and the best way to learn is to try it out yourself. :)
-
 ## Where is everybody?
 
 Come hang out with us in our [public chat room](http://www.hipchat.com/gBuXeXUWH)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work. If you'd like to do one of the tasks listed on Trello, let us know.
