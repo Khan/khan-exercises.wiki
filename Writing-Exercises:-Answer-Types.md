@@ -80,7 +80,7 @@ There are a few answer types available. You can specify what type of answer is e
 
 *	**decimal**(decimal)
 
-	Just like **text** except it compares numerical equality. With `decimal`, `1.0` is the same as `1` is the same as `1`, but no other evaluation is done so fractions and the like don't work.
+	Just like **text** except it compares numerical equality. With `decimal`, `1.0` is the same as `1`, but no other evaluation is done so fractions and the like don't work.
 
 	```html
 	<p class="solution" data-type="decimal">1.0</p>
