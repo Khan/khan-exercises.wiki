@@ -6,7 +6,7 @@ Come hang out with us in our [public chat room](http://www.hipchat.com/gBuXeXUWH
 
 ## What should I work on?
 
-Check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab) and pick a card with a green label. These cards are nicely scoped tasks to help you get acquainted with the code while improving our exercises.
+Check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab) and pick a card with a blue label. These cards are nicely scoped tasks to help you get acquainted with the code while improving our exercises.
 
 Have you tried fixing any bugs in our [issue tracker](https://github.com/Khan/khan-exercises/issues)? There is a monstrous number of open issues, but fortunately most of them are not real bugs. You can click the link provided to open sandcastle up to the exact same problem that the user was facing. Or click the "Answer timeline" link to see what answers the user provided and what hints the user took. If you use Chrome, check out [this Chrome extension](https://github.com/marcia/sesame) that opens the same problem locally when you type the letter "o"! Please comment on the issue to say whether it is an invalid or valid issue by doing one of the following:
 
