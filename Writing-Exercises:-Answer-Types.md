@@ -136,7 +136,10 @@ There are a few answer types available. You can specify what type of answer is e
 
 *	**multiple**
 
-	This special type allows you to have a composite of other answer forms as an answer. The "Equation of a line" exercise uses this to ask the user for the slope `m` and y-intercept `b` of a line:
+	This special type allows you to have a composite of other answer forms as an answer. The "Slope Intercept Form" exercise uses this to ask the user for the slope `m` and y-intercept `b` of a line:
+
+	Example: [Slope Intercept Form](http://sandcastle.khanacademy.org/media/castles/origin:master/exercises/slope_intercept_form.html)
+
 
 	```html
 	<div class="solution" data-type="multiple">
