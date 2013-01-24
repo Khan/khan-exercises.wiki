@@ -1,4 +1,4 @@
-So you want to get involved with the creation of new exercises? Awesome! Play around with [the exercises on the knowledge map](http://www.khanacademy.org/exercisedashboard) to get a sense of what's there and what's missing. You can find a diverse list of good exercises and helpful tips [here](https://github.com/Khan/khan-exercises/wiki/Good-examples-and-pro-tips). 
+So you want to get involved with the creation of new exercises? Awesome! Play around with [the exercises on the knowledge map](http://www.khanacademy.org/exercisedashboard) to get a sense of what's there and what's missing. A full list of videos needing exercises can be found [here](https://github.com/Khan/khan-exercises/wiki/Videos-without-Exercises). Also, you can find a diverse list of good exercises and helpful tips [here](https://github.com/Khan/khan-exercises/wiki/Good-examples-and-pro-tips). 
 
 ## Where is everybody?
 
