@@ -310,3 +310,7 @@ There are a few answer types available. You can specify what type of answer is e
 
 
 Back to [Writing Exercises: Home](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home)
+
+*	**percent**
+
+	See utils/answer-types.js.
