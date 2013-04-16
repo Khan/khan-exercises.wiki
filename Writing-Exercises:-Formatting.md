@@ -40,7 +40,7 @@ Additionally you can feel free to provide class names on the code block itself. 
 
 You can feel free to put formulas in your problems, questions, hints, solution, and even multiple choices.
 
-### Spin
+### Spin (Deprecated)
 
 In addition to simply changing numbers or names between repeated iterations of the same word problems, it is also good practice to change words, phrases, sentences, or even paragraphs. Using <i>spin</i> allows you to denote alternate text for any of these using a very simple syntax.
 
