@@ -15,7 +15,7 @@ Normally when creating a triangle you would not specify points. If you specify p
 
 - `drawLabels()` - Renders the labels inside graphie
 
-- `boxOut( pol, amount, type )` - If the triangle intersects the given polygon, it will translate by the given amount until no longer so. Useful for putting multiple shapes on screen an making sure they do not overlap. Also useful for making sure the triangle fits inside graphie bounds
+- `boxOut( pol, amount, type )` - If the triangle intersects the given polygon, it will translate by the given amount until no longer so. Useful for putting multiple shapes on screen and making sure they do not overlap. Also useful for making sure the triangle fits inside graphie bounds
 
 - `rotate( amount )` - Rotate the triangle by the given amount in degrees
 
