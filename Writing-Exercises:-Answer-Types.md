@@ -250,6 +250,44 @@ There are a few answer types available. You can specify what type of answer is e
 	    </div>
 	```
 
+*	**expression**
+
+	The expression answer type parses a given expression or equation and semantically compares it to the solution. In addition, instant feedback is provided by rendering the last answer that fully parsed.
+
+	```html
+	<p class="solution" data-type="expression"><var>A</var>x + <var>B</var></p>
+	```
+
+	By default, single-letter symbols are interpreted as variables. This can be overwritten by specifying, via the `data-functions` attribute, a space or comma separated list of variables that should be interpreted as functions. Variables are case sensitive; "e" and "i" are reserved. If no functions are specified, `f(x+y) == fx + fy`. However if `f` is a function, `f(x+y)` cannot be expanded.
+
+	```html
+	<p class="solution" data-type="expression" data-functions="f g">f(<var>x</var>) + g(<var>y</var>)</p>
+	```
+
+	Sometimes you don't want to accept just any answer. For example, if the problem is "Factor x^2 + x - 2" you don't want the student to get credit for just repeating the question back. You can impose a stricter equality requirement by specifying the `data-same-form` attribute. If present, the answer must match the solution's structure in addition to evaluating the same. Commutativity and excess negation are ignored, but all other changes will trigger a rejection.
+
+	```html
+	<p class="solution" data-type="expression" data-same-form>(x-1)(x+2)</p>
+	```
+
+	The above snippet will accept (x-1)(x+2), (x+2)(x-1), ---(-x-2)(-1+x), and similar answers. It will reject x^2+x-2, x*x+x-2, x(x+1)-2, (x-1)(x+2)^1, etc. with the message "Your answer is not in the correct form."
+
+	Example: [Factoring Polynomials 1](http://sandcastle.khanacademy.org/media/castles/Khan:master/exercises/factoring_polynomials_1.html)
+
+	Other times you don't care about a particular form, but you do want the student's answer to be simplified. For example, if the question is "Simplify ((n*x^5)^5) / (n^(-2)*x^2)^-3". That's easy - just use the `data-simplify` attribute. If present, the answer must be fully expanded and simplified. Use this carefully - simplification is hard and there may be bugs, or you might not agree on the definition of "simplified" used. You will get an error when using this if the provided solution is not itself fully expanded and simplified.
+
+	```html
+	<p class="solution" data-type="expression" data-simplify>x^31 / n</p>
+	```
+
+	The above snippet will accept x^31 / n, x^31 / n^1, n^(-1) * x^31. It will reject (x^25 * n^5) / (x^(-6) * n^6), etc. with the message "Your answer is not fully expanded and simplified."
+
+	Finally, you can tweak the way that the student's answer get rendered. By default, explicit multiplication (such as between numbers) will be rendered with a center dot (TeX: \cdot). There may be cases where you want to use the cross/x symbol instead (TeX: \times). To do so, just specify the `data-times` attribute like below.
+
+	```html
+	<p class="solution" data-type="expression" data-times>2 * 3^x</p>
+	```
+
 *	**custom**
 
 	This type allows you to create a unique type of answer for your exercise. This is particularly useful for interactive exercises, but could also be used in any exercise where you need to do more complex validation of the answer. But before using it, be sure you can't do what you're trying to do using the existing answer types. For example, a combination of `set` and `multiple` can often be used to validate an answer that at first seems to require using a custom answer type.
