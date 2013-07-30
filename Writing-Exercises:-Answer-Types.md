@@ -282,7 +282,7 @@ There are a few answer types available. You can specify what type of answer is e
 
 	The above snippet will accept `x^31 / n`, `x^31 / n^1`, `n^(-1) * x^31`. It will reject `(x^25 * n^5) / (x^(-6) * n^6)`, etc. with the message "Your answer is not fully expanded and simplified."
 
-	Finally, you can tweak the way that the student's answer get rendered. By default, explicit multiplication (such as between numbers) will be rendered with a center dot (TeX: \cdot). There may be cases where you want to use the cross/x symbol instead (TeX: \times). To do so, just specify the `data-times` attribute like below.
+	Finally, you can tweak the way that the student's answer get rendered. By default, explicit multiplication (such as between numbers) will be rendered with a center dot (TeX: `\cdot`). There may be cases where you want to use the cross/x symbol instead (TeX: `\times`). To do so, just specify the `data-times` attribute like below.
 
 	```html
 	<p class="solution" data-type="expression" data-times>2 * 3^x</p>
