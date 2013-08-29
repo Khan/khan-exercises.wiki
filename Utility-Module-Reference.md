@@ -731,3 +731,24 @@ out *and* become more familiar with the modules is to help us expand the documen
 <h2 id="graphie-helpers">graphie-helpers</h2>
 <h2 id="graphie-polygon">graphie-polygon</h2>
 <h2 id="interactive">interactive</h2>
+<h2 id="stat">stat</h2>
+`sum( values )`
+
+> Returns the sum of the items in values
+
+`mean( values )`
+
+> Returns the average (sum divided by number of items) of values
+
+`median( values )`
+
+> Returns the median (middle number) after sorting values
+
+`mode( values )`
+
+> Returns the mode (most frequently occurring number) in values, or returns false if no such number exists.
+
+`variance( values )`
+
+> Returns the SAMPLE variance of values. Use this function when values represents
+> a sample of a larger population.
