@@ -752,3 +752,20 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 > Returns the SAMPLE variance of values. Use this function when values represents
 > a sample of a larger population.
+
+`variancePop( values )`
+
+> Returns the POPULATION variance of values.  Use this function when values represents
+> an entire population (i.e. every data point is included in values).
+
+`stdDev( values )`
+
+> Returns the SAMPLE standard deviation of values.
+
+`stdDevPop( values )`
+
+> Returns the POPULATION standard deviation of values.
+
+`randGaussian( tgtMean, tgtStdDev, count )`
+
+> Returns 
