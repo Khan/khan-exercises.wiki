@@ -768,4 +768,17 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `randGaussian( tgtMean, tgtStdDev, count )`
 
-> Returns 
+> Returns an array of count random variables drawn from a normal distribution where mean = tgtMean and 
+> standard deviation = tgtStdDev.  Defaults to a standard normal distribution (tgtMean = 0 & tgtStdDev = 1)
+
+`gaussianPDF( mean, stddev, x )`
+
+> Returns the relative likelihood of x coming from a normal distribution where mean = mean and standard 
+> deviation = stddev.  This likelihood is a number greater than zero and less than 1.
+
+`zScores( z )`
+
+> Returns the probability of a z-score less than or equal to z.  z is measured in hundredths and must be 
+> between 0 and 309.
+
+> zScores( 196 ) returns 0.975, because a z-score of 1.96 is greater than 0.975 of all possible z-scores.
