@@ -70,15 +70,17 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `placesLeftOfDecimal`
 
+> Returns exactly this array:    
 >     [ "one", "ten", "hundred", "thousand" ]
 
 `placesRightOfDecimal`
 
+> Returns exactly this array:    
 >     [ "one", "tenth", "hundredth", "thousandth" ]
 
 `powerToPlace( power )`
 
-> Returns the name of the place value corresponding to `power`^10
+> Returns the name of the place value as a string that corresponds to the given `power` ^10
 >
 > (Is limited to the data contained in `placesLeftOfDecimal` and `placesRightOfDecimal`)
 >
