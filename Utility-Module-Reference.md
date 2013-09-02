@@ -207,7 +207,11 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `randRangeUnique( min, max, count )`
 
-> Returns an array (of size count) of unique numbers between min and max
+> Returns an array (of size count) of unique (that is of mutually different) random numbers between min and max
+
+`randRangeUniqueNonZero( min, max, count )`
+
+> Returns an array (of size count) of unique (that is of mutually different) random numbers between min and max, that are not zero
 
 `randRangeWeighted( min, max, target, perc )`
 
@@ -241,7 +245,8 @@ out *and* become more familiar with the modules is to help us expand the documen
 `roundTo(place, value)`
 
 > Rounds given value to specified integer place.  Negative values round left of the decimal.  
-> Example: roundTo(2, 123.456) returns 123.46
+>
+>      Example: roundTo(2, 123.456) returns 123.46
 
 `floorTo( precision, x )`
 
