@@ -80,9 +80,9 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `powerToPlace( power )`
 
-> Returns the name of the place value as a string that corresponds to the given `power` ^10
+> Returns the name of the place value as a string that corresponds to the given `power` of 10, where power is > expected to be between 1 and 4. 
 >
-> (Is limited to the data contained in `placesLeftOfDecimal` and `placesRightOfDecimal`)
+> (So this function is limited to the data contained in `placesLeftOfDecimal` and `placesRightOfDecimal`)
 >
 >     powerToPlace( 2 ) = "hundred"
 >     powerToPlace( -1 ) = "tenth"
@@ -94,6 +94,14 @@ out *and* become more familiar with the modules is to help us expand the documen
 >      roundTowardsZero( 4.6 ) = 4
 >      roundTowardsZero( -5.9 ) = -5
 >      roundTowardsZero( 3.3 ) = 3
+
+`factorial`
+
+> This function is supposed to be applied to a Natural number n and returns n! which is 
+> n * (n-1) * (n-2) * ... * 1
+> So for example:
+>      factorial(3) = 3! = 3 * 2 * 1
+>      factorial(6) = 6! = 6 * 5* 4 * 3 * 2 * 1 
 
 `getGCD( a, b )`
 
