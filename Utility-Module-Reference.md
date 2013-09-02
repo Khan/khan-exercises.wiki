@@ -111,13 +111,18 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 > Returns lowest common multiple given two numbers, a and b.
 
+`primes`
+
+> Returns an array with all primes up to 100:
+     [ 2, 3, 5, ... , 97]
+
 `getPrime()`
 
-> Returns a random prime number.
+> Returns a random prime number < 100.
 
 `isPrime( n )`
 
-> Checks if the given number n is prime.
+> Checks if the given number n is prime for any natural number n.
 
 `isOdd( n )`
 
