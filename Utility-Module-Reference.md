@@ -175,6 +175,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 > and the second being the number still left under the radical sign.
 >
 > Since 12 = 2 * 2 * 3, the factor 2 can be extracted from the radical and:
+>
 >      splitRadical( 12 ) = [2,3]  
 
 `splitCube( x )`
@@ -185,6 +186,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 > and the second being the number still left under the radical sign.
 >
 > Since 54 = 27 * 2 and 3 is the cube radical of 27, the factor 3 can be extracted from the radical and:
+>
 >      splitCube( 54 ) = [2,3]  
 
 `randRange( min, max, count1, count2 )`
