@@ -106,10 +106,14 @@ out *and* become more familiar with the modules is to help us expand the documen
 `getGCD( a, b )`
 
 > Returns the greatest common divisor given two numbers, a and b.
+>
+>     getGCD(24,18) = 6
 
 `getLCM( a, b )`
 
 > Returns lowest common multiple given two numbers, a and b.
+>
+>     getLCM(24,18) = 72
 
 `primes`
 
@@ -127,10 +131,14 @@ out *and* become more familiar with the modules is to help us expand the documen
 `isOdd( n )`
 
 > Checks if the given number n is odd.
+>
+>     isOdd(24) = false
 
 `isEven( n )`
 
 > Checks if the given number n is even.
+>
+>     isEven(24) = true
 
 `getOddComposite( min, max )`
 
@@ -166,6 +174,8 @@ out *and* become more familiar with the modules is to help us expand the documen
 `getMultiples( x, upperLimit)`
 
 > Returns all the multiples of x that are less than or equal to upperLimit.
+>
+>     getMultiples(6,50) = [6, 12, 18, 24, 30, 36, 42, 48]
 
 `splitRadical( x )`
 
