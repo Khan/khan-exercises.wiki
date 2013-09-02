@@ -134,18 +134,18 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `getOddComposite( min, max )`
 
-> Returns a random odd composite number between min and max. Default values are `min` = 0 and `max` = 100. Only returns 
+> Returns a random odd composite number (that is not a prime number) between min and max. Default values are `min` = 0 and `max` = 100. Only returns 
 > numbers between 0 and 100, even if `min` < 0 or `max` > 100.
 
 `getEvenComposite( min, max )`
 
-> Returns a random even composite number between min and max. Default values are `min` = 0 and `max` = 100. Only returns 
+> Returns a random even composite number between min and max. Default values are `min` = 0 and `max` = 100. > Only returns 
 > numbers between 0 and 100, even if `min` < 0 or `max` > 100.
 
 `getComposite()`
 
-> Returns a composite number between 0 and 100. Unlike `getEvenComposite()` and `getOddComposite()`, `getComposite()` does not 
-> take any arguments.
+> Returns a random composite number between 0 and 100. Unlike `getEvenComposite()` and `getOddComposite()`, `getComposite()` 
+> does not take any arguments.
 
 `getPrimeFactorization( x )`
 
@@ -155,7 +155,9 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `getFactors( number )`
 
-> Gets the factors of the given number and returns the numbers as an array in order.
+> Gets all factors of the given number and returns them as an array in order. 
+> 
+>     getFactors( 12 ) = [1,2,3,4,6,12]
 
 `getNontrivialFactor( x )`
 
@@ -167,11 +169,23 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `splitRadical( x )`
 
-> Simplifies a radical down to it's simplest form. Returns an array of two integers, 
-> the first being the number outside the radical sign, and the second being 
-> the number inside the radical sign.
+> Simplifies a radical down to it's simplest form by extracting the biggest possible factor from the radical. 
+> Returns an array of two integers, 
+> the first being the number outside the radical sign (the extracted factor), 
+> and the second being the number still left under the radical sign.
 >
->      splitRadical( 12 ) = [2,3]
+> Since 12 = 2 * 2 * 3, the factor 2 can be extracted from the radical and:
+>      splitRadical( 12 ) = [2,3]  
+
+`splitCube( x )`
+
+> Simplifies a cube radical down to it's simplest form by extracting the biggest possible factor from the radical. 
+> Returns an array of two integers, 
+> the first being the number outside the radical sign (the extracted factor), 
+> and the second being the number still left under the radical sign.
+>
+> Since 54 = 27 * 2 and 3 is the cube radical of 27, the factor 3 can be extracted from the radical and:
+>      splitCube( 54 ) = [2,3]  
 
 `randRange( min, max, count1, count2 )`
 
