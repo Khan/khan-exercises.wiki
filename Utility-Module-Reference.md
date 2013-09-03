@@ -118,7 +118,8 @@ out *and* become more familiar with the modules is to help us expand the documen
 `primes`
 
 > Returns an array with all primes up to 100:
-     [ 2, 3, 5, ... , 97]
+>
+>     primes = [ 2, 3, 5, ... , 97]
 
 `getPrime()`
 
