@@ -5,7 +5,7 @@ out *and* become more familiar with the modules is to help us expand the documen
  * [`math`](#math)
  * [`math-format`](#math-format)
  * [`word-problems`](#word-problems)
- * [`spin(deprecated)`](#spin)
+ * [`spin`](#spin)
 
 ### Less common math stuff
  * [`angles`](#angles)
