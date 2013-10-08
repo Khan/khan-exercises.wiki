@@ -5,7 +5,7 @@ out *and* become more familiar with the modules is to help us expand the documen
  * [`math`](#math)
  * [`math-format`](#math-format)
  * [`word-problems`](#word-problems)
- * [`spin`](#spin)
+ * [`spin(deprecated)`](#spin)
 
 ### Less common math stuff
  * [`angles`](#angles)
@@ -596,10 +596,9 @@ out *and* become more familiar with the modules is to help us expand the documen
 > Returns a style of shirt
 
 
-<h2 id="math">math</h2>
-<h2 id="spin">spin</h2>
-<h2 id="angles">angles</h2>
-<h2 id="calculus">calculus</h2>
+<h2 id="spin"><a name="wiki-spin">spin</a></h2>
+<h2 id="angles"><a name="wiki-angles">angles</a></h2>
+<h2 id="calculus"><a name="wiki-calculus">calculus</a></h2>
 
 `trigFuncs`
 
@@ -646,11 +645,13 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 > Incorrectly finds the derivative of a polynomial by flipping the signs on all terms.
 
-<h2 id="congruence">congruence</h2>
-<h2 id="convert-values">convert-values</h2>
-<h2 id="exponents">exponents</h2>
-<h2 id="expressions">expressions</h2>
+
+<h2 id="congruence"><a name="wiki-congruence">congruence</a></h2>
+<h2 id="convert-values"><a name="wiki-convert-values">convert-values</a></h2>
+<h2 id="exponents"><a name="wiki-exponents">exponents</a></h2>
+<h2 id="expressions"><a name="wiki-expressions">expressions</a></h2>
 <h2 id="polynomials"><a name="wiki-polynomials">polynomials</a></h2>
+
 `Polynomial( minDegree, MaxDegree, coefs, variable, name)`
 
 > Creates a new Polynomial object with a degree within the range ["minDegree", "MaxDegree"].
@@ -773,12 +774,19 @@ out *and* become more familiar with the modules is to help us expand the documen
 >
 > If no function is supplied, the style changes will persist for this graphie object until they are explicitly changed again. If a function _is_ supplied, the style changes will only apply to draw calls made inside the function.
 
-<h2 id="graphie-geometry">graphie-geometry</h2>
-<h2 id="graphie-helpers-arithmetic">graphie-helpers-arithmetic</h2>
-<h2 id="graphie-helpers">graphie-helpers</h2>
-<h2 id="graphie-polygon">graphie-polygon</h2>
-<h2 id="interactive">interactive</h2>
-<h2 id="stat">stat</h2>
+<h2 id="graphie-geometry"><a name="wiki-graphie-geometry">graphie-geometry</a></h2>
+<h2 id="graphie-helpers-arithmetic"><a name="wiki-graphie-arithmetic">graphie-arithmetic</a></h2>
+<h2 id="graphie-helpers"><a name="wiki-graphie-helpers">graphie-helpers</a></h2>
+<h2 id="graphie-polygon"><a name="wiki-graphie-polygon">graphie-polygon</a></h2>
+
+
+<h2 id="derivative-intuition"><a name="wiki-derivative-intuition">derivative-intuition</a></h2>
+<h2 id="kinematics"><a name="wiki-kinematics">kinematics</a></h2>
+<h2 id="parabola-intuition"><a name="wiki-parabola-intuition">parabola-intuition</a></h2>
+<h2 id="probability"><a name="wiki-probability">probability</a></h2>
+<h2 id="slice-clone"><a name="wiki-slice-clone">slice-clone</a></h2>
+<h2 id="stat"><a name="wiki-stat">stat</a></h2>
+
 `sum( values )`
 
 > Returns the sum of the items in values
@@ -829,3 +837,5 @@ out *and* become more familiar with the modules is to help us expand the documen
 > between 0 and 309.
 
 > zScores( 196 ) returns 0.975, because a z-score of 1.96 is greater than 0.975 of all possible z-scores.
+
+<h2 id="unit-circle"><a name="wiki-unit-circle">unit-circle</a></h2>
