@@ -11,6 +11,5 @@
 * [Graphing API] (https://github.com/Khan/khan-exercises/wiki/Graphing-API)
 * [Geometry] (https://github.com/Khan/khan-exercises/wiki/Geometry)
 * [Interactive Exercises] (https://github.com/Khan/khan-exercises/wiki/Writing-interactive-exercises)
-* [Summative Exercises] (https://github.com/Khan/khan-exercises/wiki/Summative-exercises)
 * [Utility Module Reference] (https://github.com/Khan/khan-exercises/wiki/Utility-Module-Reference)
 * [Cool Secrets] (https://github.com/Khan/khan-exercises/wiki/Cool-Exercise-Secrets)
