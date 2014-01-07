@@ -168,6 +168,19 @@ A point that moves in a circle. Note that `point1` is the center of the circle a
             pointZ: graph.point2,
             fixed: true
         });
+
+        graph.point3 = addMovablePoint({ 
+            coord: [ 8, 8 ],
+            snapY: 1,
+            snapX: 1,
+        });
+
+        graph.point3.constraints.fixedAngle = {
+            angle: 0,
+            vertex: { coord: [ 0, 0 ]},
+            ref: { coord: [ 20, 20 ]}
+        }
+
     </div>
 ```
 
