@@ -2,6 +2,10 @@
 
 Welcome to the wiki for the exercise framework powering [khanacademy.org's exercises](http://www.khanacademy.org/exercisedashboard).
 
+## Note
+
+Khan-exercises is no longer used for development of new exercises at Khan Academy. We're always looking to improve the exercises that are currently built with khan-exercises, but at this time we don't intend to add new exercises to it. Instead, new exercises are stored in a data-store and built with [Perseus](https://github.com/Khan/perseus).
+
 ## How to help
 
 With your help, we can make our set of math exercises even better! If you're passionate about helping, here's some things for you to work on:
@@ -16,21 +20,9 @@ We get **lots** of [issues from our users](https://github.com/Khan/khan-exercise
 
 If something looks like a real problem, reply with a comment saying "realbug". If it looks like it's not a real bug, reply with a comment saying "notabug". This is immensely helpful in helping us sort out the bugs we have.
 
-### Write exercises
-
-If you are ready to put in the effort, help us make some cool new exercises! We have a list of exercises that we want some help on [here](https://trello.com/board/exercises/4d87e664967a0775082939ab), or if you're feeling adventurous you can come up with your own ideas.
-
-## Guidelines for writing exercises
-
-To ensure that our exercises stay helpful and high quality, we have some guidelines that they have to follow. We have two overarching standards, content standards and coding standards:
-
-### [What makes a good exercise?](https://github.com/Khan/khan-exercises/wiki/Checklist:-What-Makes-a-Good-Exercise%3F)
-
-Our content standards guide. Look here to find hints, guidelines, and rules for making exercises that work well with the rest of the Khan Academy exercises.
-
 ### [Coding and style guide](https://github.com/Khan/khan-exercises/wiki/Coding-and-Style-guide)
 
-Our coding standards guide. Look here to find our coding style guide, as well as some good practices to make sure that your exercise code is top notch.
+Our coding standards guide. Look here to find our coding style guide, as well as some good practices to make sure that exercise code is top notch.
 
 ## Documentation and Resources
 
