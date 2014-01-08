@@ -1,12 +1,10 @@
-So you want to get involved with the creation of new exercises? Awesome! Play around with [the exercises on the knowledge map](http://www.khanacademy.org/exercisedashboard) to get a sense of what's there and what's missing. A full list of videos needing exercises can be found [here](https://github.com/Khan/khan-exercises/wiki/Videos-without-Exercises). Also, you can find a diverse list of good exercises and helpful tips [here](https://github.com/Khan/khan-exercises/wiki/Good-examples-and-pro-tips). 
+So you want to get involved with the creation of new exercises? Awesome! Play around with [the exercises on the knowledge map](http://www.khanacademy.org/exercisedashboard) to get a sense of what's there and what's missing. You can find a diverse list of good exercises and helpful tips [here](https://github.com/Khan/khan-exercises/wiki/Good-examples-and-pro-tips). 
 
 ## Where is everybody?
 
-Come hang out with us in our [public chat room](http://www.hipchat.com/gBuXeXUWH)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work. If you'd like to do one of the tasks listed on Trello, let us know.
+Come hang out with us in our [public chat room](http://www.hipchat.com/gBuXeXUWH)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work.
 
 ## What should I work on?
-
-Check out our [Trello board](https://trello.com/board/exercises/4d87e664967a0775082939ab) and pick a card with a blue label. These cards are nicely scoped tasks to help you get acquainted with the code while improving our exercises.
 
 Have you tried fixing any bugs in our [issue tracker](https://github.com/Khan/khan-exercises/issues)? There is a monstrous number of open issues, but fortunately most of them are not real bugs. You can click the link provided to open sandcastle up to the exact same problem that the user was facing. Or click the "Answer timeline" link to see what answers the user provided and what hints the user took. If you use Chrome, check out [this Chrome extension](https://github.com/marcia/sesame) that opens the same problem locally when you type the letter "o"! Please comment on the issue to say whether it is an invalid or valid issue by doing one of the following:
 
