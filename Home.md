@@ -14,12 +14,6 @@ With your help, we can make our set of math exercises even better! If you're pas
 
 We don't currently have an updated list of bugs in our exercises, but if you find any, feel free to fix them and submit pull requests!
 
-### Triage issues
-
-We get **lots** of [issues from our users](https://github.com/Khan/khan-exercises/issues) every day! Look through them, and help us decide what looks like it might be a problem with our site.
-
-If something looks like a real problem, reply with a comment saying "realbug". If it looks like it's not a real bug, reply with a comment saying "notabug". This is immensely helpful in helping us sort out the bugs we have.
-
 ### [Coding and style guide](https://github.com/Khan/khan-exercises/wiki/Coding-and-Style-guide)
 
 Our coding standards guide. Look here to find our coding style guide, as well as some good practices to make sure that exercise code is top notch.
