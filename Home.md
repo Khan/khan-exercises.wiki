@@ -18,6 +18,10 @@ We don't currently have an updated list of bugs in our exercises, but if you fin
 
 Our coding standards guide. Look here to find our coding style guide, as well as some good practices to make sure that exercise code is top notch.
 
+### Where is everybody?
+
+Come hang out with us in our [public chat room](http://www.hipchat.com/gBuXeXUWH)! We're in there most of the time and always read the backlogs. We like to learn from one another, brainstorm together, and also coordinate to avoid duplicate work.
+
 ## Documentation and Resources
 
 If you need help with a specific part of our exercise framework, look on our [general "writing exercises" page](https://github.com/Khan/khan-exercises/wiki/Writing-Exercises:-Home) or go to a specific resource page:
