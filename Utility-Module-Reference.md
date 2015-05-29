@@ -38,6 +38,8 @@ out *and* become more familiar with the modules is to help us expand the documen
 `cleanMath( expr )`
 
 > Simplify formulas before display by removing, eg, `+ -`, `- -`, and `^1`
+> That is, remove redundant + or - signs.
+> For example: "3 + -2^1" would become "3 - 2"
 
 `rand( num )`
 
@@ -51,19 +53,36 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `integerToDigits( n )`
 
-> Returns an array of the digits of a nonnegative integer
+> Returns an array of the digits of a nonnegative integer.
+> Returns an empty array if given a negative integer
 >
->     digits( 376 ) = [ 3, 7, 6 ]
+>     integerToDigits( 376 ) = [ 3, 7, 6 ]
+>     integerToDigits( -376 ) = [ ]
+
+
+`decimalDigits( n )`
+
+> Returns an array of the digits of a (positive or negative) decimal number in reverse order
+> The location of the decimal is lost, as well as the sign
+>
+>     decimalDigits ( -3.456 ) = [ 6, 5, 4, 3 ]
+
+`decimalPlaces( n )`
+
+> Returns the number of digits after the decimal place of a (positive or negative) number
+>
+>     decimalPlaces ( -3.456 ) = 3
 
 `digitsToInteger( digits )`
 
 > Returns an integer from an array of the digits
 >
->     digits([ 6, 7, 3 ]) = 673
+>     digitsToInteger([ 6, 7, 3 ]) = 673
 
 `padDigitsToNum( digits, num )`
 
 > Given an array of digits, returns a new one padded with enough 0's (at the end) to make the array of minimum length `num`.
+> Note that if "num" is less than the length of the array, the array will return unchanged, unless it already contained
 >
 >     padDigitsToNum([ 1, 2 ], 4) = [ 1, 2, 0, 0 ]
 >     padDigitsToNum([ 8, 7 ], 1) = [ 8, 7 ]
@@ -76,13 +95,14 @@ out *and* become more familiar with the modules is to help us expand the documen
 `placesRightOfDecimal`
 
 > Returns exactly this array:    
->     [ "one", "tenth", "hundredth", "thousandth" ]
+>     [ "one", "tenth", "hundredth", "thousandth", "ten thousandth" ]
 
 `powerToPlace( power )`
 
-> Returns the name of the place value as a string that corresponds to the given `power` of 10, where power is > expected to be between 1 and 4. 
+> Returns the name of the place value as a string that corresponds to the given `power` of 10.
 >
-> (So this function is limited to the data contained in `placesLeftOfDecimal` and `placesRightOfDecimal`)
+> Note that this function is limited to the data contained in `placesLeftOfDecimal` and `placesRightOfDecimal`
+> So it will give an error if power is larger than 3 or smaller than -4
 >
 >     powerToPlace( 2 ) = "hundred"
 >     powerToPlace( -1 ) = "tenth"
@@ -148,13 +168,14 @@ out *and* become more familiar with the modules is to help us expand the documen
 
 `getEvenComposite( min, max )`
 
-> Returns a random even composite number between min and max. Default values are `min` = 0 and `max` = 100. > Only returns 
-> numbers between 0 and 100, even if `min` < 0 or `max` > 100.
+> Returns a random even composite number between min and max. Default values are `min` = 0 and `max` = 100.
+> Only returns numbers between 0 and 100, even if `min` < 0 or `max` > 100.
 
 `getComposite()`
 
-> Returns a random composite number between 0 and 100. Unlike `getEvenComposite()` and `getOddComposite()`, `getComposite()` 
-> does not take any arguments.
+> Returns a random composite number between 0 and 100.
+> Unlike `getEvenComposite()` and `getOddComposite()`,
+> `getComposite()` does not take any arguments.
 
 `getPrimeFactorization( x )`
 
