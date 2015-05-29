@@ -82,7 +82,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 `padDigitsToNum( digits, num )`
 
 > Given an array of digits, returns a new one padded with enough 0's (at the end) to make the array of minimum length `num`.
-> Note that if "num" is less than the length of the array, the array will return unchanged, unless it already contained
+> Note that if "num" is less than the length of the array, the array will return unchanged
 >
 >     padDigitsToNum([ 1, 2 ], 4) = [ 1, 2, 0, 0 ]
 >     padDigitsToNum([ 8, 7 ], 1) = [ 8, 7 ]
@@ -102,7 +102,7 @@ out *and* become more familiar with the modules is to help us expand the documen
 > Returns the name of the place value as a string that corresponds to the given `power` of 10.
 >
 > Note that this function is limited to the data contained in `placesLeftOfDecimal` and `placesRightOfDecimal`
-> So it will give an error if power is larger than 3 or smaller than -4
+> So it will give an error if power is larger than 3 or smaller than -4.
 >
 >     powerToPlace( 2 ) = "hundred"
 >     powerToPlace( -1 ) = "tenth"
